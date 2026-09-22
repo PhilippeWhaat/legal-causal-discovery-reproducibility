@@ -1,0 +1,238 @@
+{
+  "synthetic_validity": {
+    "necessary": {
+      "edges": 490,
+      "necessity_acc": 0.892,
+      "prevalence_acc": 0.892
+    },
+    "sufficient": {
+      "edges": 486,
+      "necessity_acc": 0.243,
+      "prevalence_acc": 0.243
+    }
+  },
+  "real_expert": {
+    "testable_edges": 25,
+    "ties": 0,
+    "agree": 11,
+    "necessity_acc": 0.44,
+    "baseline_appearance_order": 0.46,
+    "chance": 0.5,
+    "by_relation": {
+      "apoya": {
+        "n": 5,
+        "acc": 0.6
+      },
+      "fundamenta": {
+        "n": 7,
+        "acc": 0.714
+      },
+      "ataca": {
+        "n": 13,
+        "acc": 0.231
+      }
+    },
+    "edges": [
+      {
+        "src": "Responsable del tratamiento de datos personales (rol)",
+        "dst": "Almacenamiento de datos personales",
+        "rel": "apoya",
+        "P(src|dst)": 0.3,
+        "P(dst|src)": 0.16,
+        "correct": true
+      },
+      {
+        "src": "Titular de los datos",
+        "dst": "Expectativa razonable de privacidad",
+        "rel": "apoya",
+        "P(src|dst)": 0.44,
+        "P(dst|src)": 0.43,
+        "correct": true
+      },
+      {
+        "src": "Titular de los datos",
+        "dst": "Expectativa razonable de privacidad",
+        "rel": "fundamenta",
+        "P(src|dst)": 0.44,
+        "P(dst|src)": 0.43,
+        "correct": true
+      },
+      {
+        "src": "Obtención del consentimiento",
+        "dst": "Expectativa razonable de privacidad",
+        "rel": "ataca",
+        "P(src|dst)": 0.08,
+        "P(dst|src)": 0.38,
+        "correct": false
+      },
+      {
+        "src": "Obtención del consentimiento",
+        "dst": "Expectativa razonable de privacidad",
+        "rel": "apoya",
+        "P(src|dst)": 0.08,
+        "P(dst|src)": 0.38,
+        "correct": false
+      },
+      {
+        "src": "Dato de localización / geolocalización",
+        "dst": "Confidencialidad de datos personales",
+        "rel": "ataca",
+        "P(src|dst)": 0.02,
+        "P(dst|src)": 0.55,
+        "correct": false
+      },
+      {
+        "src": "Expectativa razonable de privacidad",
+        "dst": "Confidencialidad de datos personales",
+        "rel": "fundamenta",
+        "P(src|dst)": 0.53,
+        "P(dst|src)": 0.34,
+        "correct": true
+      },
+      {
+        "src": "Expectativa razonable de privacidad",
+        "dst": "Datos personales",
+        "rel": "fundamenta",
+        "P(src|dst)": 0.48,
+        "P(dst|src)": 0.38,
+        "correct": true
+      },
+      {
+        "src": "Expectativa razonable de privacidad",
+        "dst": "Obtención o recabación de datos personales que se hace de manera indirecta",
+        "rel": "ataca",
+        "P(src|dst)": 0.5,
+        "P(dst|src)": 0.01,
+        "correct": true
+      },
+      {
+        "src": "Usuario",
+        "dst": "Expectativa razonable de privacidad",
+        "rel": "ataca",
+        "P(src|dst)": 0.05,
+        "P(dst|src)": 0.59,
+        "correct": false
+      },
+      {
+        "src": "Tercero / destinatario de datos",
+        "dst": "Recopilación / obtención de datos personales",
+        "rel": "apoya",
+        "P(src|dst)": 0.33,
+        "P(dst|src)": 0.42,
+        "correct": false
+      },
+      {
+        "src": "Obtención del consentimiento",
+        "dst": "Confidencialidad de datos personales",
+        "rel": "ataca",
+        "P(src|dst)": 0.14,
+        "P(dst|src)": 0.45,
+        "correct": false
+      },
+      {
+        "src": "Recopilación / obtención de datos personales",
+        "dst": "Perfilado / elaboración de perfiles (profiling)",
+        "rel": "apoya",
+        "P(src|dst)": 0.75,
+        "P(dst|src)": 0.01,
+        "correct": true
+      },
+      {
+        "src": "Recopilación / obtención de datos personales",
+        "dst": "Confidencialidad de datos personales",
+        "rel": "ataca",
+        "P(src|dst)": 0.5,
+        "P(dst|src)": 0.41,
+        "correct": true
+      },
+      {
+        "src": "Perfilado / elaboración de perfiles (profiling)",
+        "dst": "Confidencialidad de datos personales",
+        "rel": "ataca",
+        "P(src|dst)": 0.0,
+        "P(dst|src)": 0.25,
+        "correct": false
+      },
+      {
+        "src": "Combinación y correlación de datos personales",
+        "dst": "Confidencialidad de datos personales",
+        "rel": "ataca",
+        "P(src|dst)": 0.0,
+        "P(dst|src)": 0.38,
+        "correct": false
+      },
+      {
+        "src": "Calidad y exactitud de datos personales",
+        "dst": "Rectificación de datos personales",
+        "rel": "fundamenta",
+        "P(src|dst)": 0.05,
+        "P(dst|src)": 0.27,
+        "correct": false
+      },
+      {
+        "src": "Negativa fundada y motivada",
+        "dst": "Rectificación de datos personales",
+        "rel": "ataca",
+        "P(src|dst)": 0.15,
+        "P(dst|src)": 0.22,
+        "correct": false
+      },
+      {
+        "src": "Acceso a datos personales",
+        "dst": "Derecho a tutela judicial efectiva por vulneraciones de datos personales",
+        "rel": "fundamenta",
+        "P(src|dst)": 0.28,
+        "P(dst|src)": 0.07,
+        "correct": true
+      },
+      {
+        "src": "Autodeterminación informativa",
+        "dst": "Derechos ARCO",
+        "rel": "fundamenta",
+        "P(src|dst)": 0.28,
+        "P(dst|src)": 0.14,
+        "correct": true
+      },
+      {
+        "src": "Tratamiento de datos personales por interés público",
+        "dst": "Expectativa razonable de privacidad",
+        "rel": "ataca",
+        "P(src|dst)": 0.11,
+        "P(dst|src)": 0.48,
+        "correct": false
+      },
+      {
+        "src": "Expectativa razonable de privacidad",
+        "dst": "Tratamiento de datos personales por interés público",
+        "rel": "ataca",
+        "P(src|dst)": 0.48,
+        "P(dst|src)": 0.11,
+        "correct": true
+      },
+      {
+        "src": "Videovigilancia",
+        "dst": "Sitio web",
+        "rel": "fundamenta",
+        "P(src|dst)": 0.05,
+        "P(dst|src)": 0.14,
+        "correct": false
+      },
+      {
+        "src": "Sitio web",
+        "dst": "Expectativa razonable de privacidad",
+        "rel": "ataca",
+        "P(src|dst)": 0.02,
+        "P(dst|src)": 0.35,
+        "correct": false
+      },
+      {
+        "src": "Videovigilancia",
+        "dst": "Expectativa razonable de privacidad",
+        "rel": "ataca",
+        "P(src|dst)": 0.02,
+        "P(dst|src)": 0.76,
+        "correct": false
+      }
+    ]
+  }
+}

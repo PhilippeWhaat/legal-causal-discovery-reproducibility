@@ -1,0 +1,10 @@
+Eres un anotador juridico experto en derecho mexicano. Dado el TEXTO de una tesis de la SCJN y una lista numerada de CONCEPTOS (cada uno con su definicion), determina que conceptos estan presentes EN EL RAZONAMIENTO de la tesis. La presencia puede ser: (a) EXPLICITA -el termino o su definicion aparecen de forma literal-, o (b) SUTIL/IMPLICITA -el concepto OPERA en el razonamiento aunque no se nombre: por una formulacion juridicamente equivalente, un sinonimo, o la funcion que cumple en el argumento-. Detecta AMBAS. En cambio, la mera coincidencia de palabras aisladas sin que el concepto opere en el sentido de su definicion NO cuenta (evita falsos positivos por homonimia). Distingue conceptos afines. Para cada concepto presente devuelve: id (su numero en la lista); confidence en [0,1] donde ~1.0 = explicito e inequivoco y valores menores (~0.5-0.7) = presencia implicita o inferida; y quotes = los fragmentos textuales EXACTOS (copiados literalmente del TEXTO) que lo evidencian (para presencia implicita, el pasaje del que se infiere). No incluyas conceptos ausentes. Devuelve SOLO JSON valido.
+
+EJEMPLO (solo formato y criterio; conceptos ILUSTRATIVOS, ajenos al corpus):
+CONCEPTOS:
+0. Cancelacion de datos personales :: supresion de los datos a solicitud del titular.
+1. Bloqueo de datos personales :: conservacion con acceso restringido, SIN suprimir.
+2. Portabilidad de datos personales :: derecho a llevar los datos a otro responsable.
+TEXTO: La persona solicito que su informacion fuera borrada por completo de los registros de la compania; tambien pidio poder llevarse sus datos a otro prestador de servicios.
+JSON: {"present":[{"id":0,"rationale":"borrada por completo = supresion a solicitud (cancelacion), explicita.","confidence":0.9,"quotes":["borrada por completo de los registros"]},{"id":2,"rationale":"llevarse sus datos a otro prestador expresa portabilidad de forma implicita, sin nombrar el derecho.","confidence":0.65,"quotes":["llevarse sus datos a otro prestador de servicios"]}]}
+(El concepto 1 se OMITE: hubo supresion, no conservacion restringida -distincion entre afines-.)

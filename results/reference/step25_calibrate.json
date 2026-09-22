@@ -1,0 +1,163 @@
+{
+  "n_pairs": 200,
+  "human_positive": 57,
+  "human_negative": 143,
+  "llm_hard": {
+    "TP": 38,
+    "FP": 16,
+    "TN": 127,
+    "FN": 19,
+    "sensitivity": 0.6666666666666666,
+    "specificity": 0.8881118881118881,
+    "precision": 0.7037037037037037
+  },
+  "wilson_95_percent_intervals": {
+    "sensitivity": [
+      0.5372251158005144,
+      0.7750619392484925
+    ],
+    "specificity": [
+      0.8259716947868067,
+      0.929945611479814
+    ],
+    "positive_predictive_value": [
+      0.5717242709884697,
+      0.8086257486782021
+    ]
+  },
+  "implied_symmetric_error_e": 0.22261072261072262,
+  "auc_hard_detector": 0.7773892773892774,
+  "auc_hard_detector_ci95": [
+    0.708959929488386,
+    0.8414559469050316
+  ],
+  "auc_graded_confidence": 0.7955465587044535,
+  "auc_graded_confidence_ci95": [
+    0.7251367111706106,
+    0.8616745635377984
+  ],
+  "confidence_is_calibrated": {
+    "grid": [
+      0.6,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "reliability_table": [
+      {
+        "confidence": 0.6,
+        "n_pairs": 3,
+        "empirical_present_rate": 0.0
+      },
+      {
+        "confidence": 0.7,
+        "n_pairs": 1,
+        "empirical_present_rate": 1.0
+      },
+      {
+        "confidence": 0.75,
+        "n_pairs": 3,
+        "empirical_present_rate": 0.3333333333333333
+      },
+      {
+        "confidence": 0.8,
+        "n_pairs": 10,
+        "empirical_present_rate": 0.8
+      },
+      {
+        "confidence": 0.85,
+        "n_pairs": 13,
+        "empirical_present_rate": 0.46153846153846156
+      },
+      {
+        "confidence": 0.9,
+        "n_pairs": 9,
+        "empirical_present_rate": 0.8888888888888888
+      },
+      {
+        "confidence": 0.95,
+        "n_pairs": 13,
+        "empirical_present_rate": 0.9230769230769231
+      },
+      {
+        "confidence": 1.0,
+        "n_pairs": 2,
+        "empirical_present_rate": 1.0
+      }
+    ],
+    "mean_abs_calibration_gap": 0.3175925925925927,
+    "spearman_confidence_vs_correct": 0.39283442732378826,
+    "note": "Confidence sits on a coarse ordinal grid and its value does not track the empirical present-rate; it is NOT a posterior probability, so the correction uses estimated sensitivity/specificity, not the raw score."
+  },
+  "per_concept": [
+    {
+      "concept": "A/B testing",
+      "n_positive": 0,
+      "n_negative": 20,
+      "both_classes": false
+    },
+    {
+      "concept": "Acceso a datos personales",
+      "n_positive": 8,
+      "n_negative": 12,
+      "both_classes": true
+    },
+    {
+      "concept": "Cifrado homomórfico / cómputo multipartito seguro (MPC)",
+      "n_positive": 0,
+      "n_negative": 20,
+      "both_classes": false
+    },
+    {
+      "concept": "Derecho a la información",
+      "n_positive": 15,
+      "n_negative": 5,
+      "both_classes": true
+    },
+    {
+      "concept": "Due diligence en M&A respecto a pasivos por datos personales",
+      "n_positive": 0,
+      "n_negative": 20,
+      "both_classes": false
+    },
+    {
+      "concept": "Matrices RACI sobre responsabilidades en tratamientos de datos personales",
+      "n_positive": 0,
+      "n_negative": 20,
+      "both_classes": false
+    },
+    {
+      "concept": "Responsable del tratamiento",
+      "n_positive": 12,
+      "n_negative": 8,
+      "both_classes": true
+    },
+    {
+      "concept": "Titular de los datos",
+      "n_positive": 17,
+      "n_negative": 3,
+      "both_classes": true
+    },
+    {
+      "concept": "Transparencia en el tratamiento de datos personales",
+      "n_positive": 5,
+      "n_negative": 15,
+      "both_classes": true
+    },
+    {
+      "concept": "Zero-knowledge proofs aplicadas a privacidad",
+      "n_positive": 0,
+      "n_negative": 20,
+      "both_classes": false
+    }
+  ],
+  "salience_reference_docAUC": {
+    "mBERT": 0.575,
+    "BETO": 0.633,
+    "note": "from results/step09_paper1_compare.json"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "params": {
+    "conf": 0.6,
+    "min_pair_n": 10,
+    "keep_prevalence": 8
+  },
+  "corpus": {
+    "sentencias": 150,
+    "vocab_kept": 105,
+    "mean_seq_len": 20.87
+  },
+  "precedence_asymmetry": {
+    "pairs_tested": 2211,
+    "sig_real": 730,
+    "sig_real_frac": 0.33,
+    "sig_null": 54,
+    "sig_null_frac": 0.024,
+    "mean_abs_asym_real": 0.404,
+    "mean_abs_asym_null": 0.197
+  },
+  "corpus_precedence_vs_expert_direction": {
+    "testable": 19,
+    "agree": 11,
+    "agree_frac": 0.579,
+    "ties": 0,
+    "untestable": 7
+  },
+  "reactivation": {
+    "real_frac": 0.457,
+    "null_frac": 0.478,
+    "n_activations": 3131
+  },
+  "position_mi_bits": {
+    "real": 0.1643,
+    "null": 0.0563,
+    "max": 1.585
+  }
+}

@@ -1,0 +1,763 @@
+{
+  "n_sections": 2360,
+  "n_rulings": 150,
+  "n_nodes": 12,
+  "alpha": 0.01,
+  "max_conditioning": 2,
+  "channel": {
+    "sensitivity": 0.6666666666666666,
+    "specificity": 0.8881118881118881,
+    "validation_positives": 57,
+    "validation_negatives": 143
+  },
+  "analyses": {
+    "observed_iid": {
+      "edge_count": 34,
+      "edges": [
+        [
+          "Expectativa razonable de privacidad",
+          "Confidencialidad de datos personales"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Titular de los datos"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Tratamiento",
+          "Datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Titular de los datos"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Acceso a datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Titular de los datos",
+          "Datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Acceso a datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Titular de los datos",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Acceso a datos personales"
+        ],
+        [
+          "Datos personales",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Acceso a datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Acceso a datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Acceso a datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ]
+      ],
+      "tests": 2076,
+      "negative_reconstructions": 0
+    },
+    "observed_cluster_robust": {
+      "edge_count": 30,
+      "edges": [
+        [
+          "Expectativa razonable de privacidad",
+          "Confidencialidad de datos personales"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Titular de los datos"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Tratamiento",
+          "Datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Titular de los datos"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Acceso a datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Acceso a datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Titular de los datos",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Datos personales",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Acceso a datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Acceso a datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ]
+      ],
+      "tests": 1587,
+      "negative_reconstructions": 0
+    },
+    "corrected_cluster_known_channel": {
+      "edge_count": 59,
+      "edges": [
+        [
+          "Expectativa razonable de privacidad",
+          "Confidencialidad de datos personales"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Titular de los datos"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Datos personales"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Tratamiento"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Titular de los datos"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Tratamiento",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Tratamiento",
+          "Titular de los datos"
+        ],
+        [
+          "Tratamiento",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Tratamiento",
+          "Datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Acceso a datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Tratamiento",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Titular de los datos"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Acceso a datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Titular de los datos",
+          "Datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Acceso a datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Titular de los datos",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Datos personales"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Acceso a datos personales"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Datos personales",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Acceso a datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Acceso a datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Acceso a datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Derecho a la información sobre el tratamiento de datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Derecho a la información sobre el tratamiento de datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Tercero / destinatario de datos",
+          "Responsable del tratamiento de datos personales (rol)"
+        ]
+      ],
+      "tests": 3232,
+      "negative_reconstructions": 3210
+    },
+    "corrected_cluster_estimated_channel": {
+      "edge_count": 57,
+      "edges": [
+        [
+          "Expectativa razonable de privacidad",
+          "Confidencialidad de datos personales"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Titular de los datos"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Datos personales"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Expectativa razonable de privacidad",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Tratamiento"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Titular de los datos"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Confidencialidad de datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Tratamiento",
+          "Clasificación de la información con categoría “datos personales”"
+        ],
+        [
+          "Tratamiento",
+          "Titular de los datos"
+        ],
+        [
+          "Tratamiento",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Tratamiento",
+          "Datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Acceso a datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Tratamiento",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Tratamiento",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Titular de los datos"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Indemnización por daños y perjuicios / daño moral"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Acceso a datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Clasificación de la información con categoría “datos personales”",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Titular de los datos",
+          "Datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Acceso a datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Titular de los datos",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Titular de los datos",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Datos personales"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Acceso a datos personales"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Indemnización por daños y perjuicios / daño moral",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Datos personales",
+          "Recopilación / obtención de datos personales"
+        ],
+        [
+          "Datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Acceso a datos personales"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Recopilación / obtención de datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Acceso a datos personales",
+          "Derecho a la información sobre el tratamiento de datos personales"
+        ],
+        [
+          "Acceso a datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Acceso a datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Derecho a la información sobre el tratamiento de datos personales",
+          "Tercero / destinatario de datos"
+        ],
+        [
+          "Derecho a la información sobre el tratamiento de datos personales",
+          "Responsable del tratamiento de datos personales (rol)"
+        ],
+        [
+          "Tercero / destinatario de datos",
+          "Responsable del tratamiento de datos personales (rol)"
+        ]
+      ],
+      "tests": 3079,
+      "negative_reconstructions": 3057
+    }
+  }
+}

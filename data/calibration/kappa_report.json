@@ -1,0 +1,74 @@
+{
+  "kappa_by_concept": [
+    {
+      "annotation_label": "Acceso a datos personales",
+      "kappa_pre": 0.6095,
+      "kappa_post": 1.0,
+      "delta_kappa": 0.3905,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "Titular de los datos",
+      "kappa_pre": 0.94,
+      "kappa_post": 1.0,
+      "delta_kappa": 0.06,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "Transparencia en el tratamiento de datos personales",
+      "kappa_pre": 0.5429,
+      "kappa_post": 1.0,
+      "delta_kappa": 0.4571,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "Responsable del tratamiento",
+      "kappa_pre": 0.8575,
+      "kappa_post": 1.0,
+      "delta_kappa": 0.1425,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "Derecho a la información",
+      "kappa_pre": 0.8975,
+      "kappa_post": 1.0,
+      "delta_kappa": 0.1025,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "Cifrado homomórfico / cómputo multipartito seguro (MPC)",
+      "kappa_pre": null,
+      "kappa_post": null,
+      "delta_kappa": null,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "Zero-knowledge proofs aplicadas a privacidad",
+      "kappa_pre": null,
+      "kappa_post": null,
+      "delta_kappa": null,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "Matrices RACI sobre responsabilidades en tratamientos de datos personales",
+      "kappa_pre": null,
+      "kappa_post": null,
+      "delta_kappa": null,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "A/B testing",
+      "kappa_pre": null,
+      "kappa_post": null,
+      "delta_kappa": null,
+      "n_total_words": 7286
+    },
+    {
+      "annotation_label": "Due diligence en M&A respecto a pasivos por datos personales",
+      "kappa_pre": null,
+      "kappa_post": null,
+      "delta_kappa": null,
+      "n_total_words": 7286
+    }
+  ]
+}

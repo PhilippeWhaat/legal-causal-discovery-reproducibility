@@ -1,0 +1,255 @@
+{
+  "alpha": 0.01,
+  "replicates": 100,
+  "sample_size": 2360,
+  "validation_positives": 400,
+  "validation_negatives": 400,
+  "true_channel": [
+    0.9,
+    0.95
+  ],
+  "node_names": [
+    "Personal data",
+    "Data subject",
+    "Processing",
+    "Access",
+    "Confidentiality",
+    "Collection",
+    "Data controller",
+    "Data recipient"
+  ],
+  "true_edges": [
+    [
+      "Personal data",
+      "Data subject"
+    ],
+    [
+      "Personal data",
+      "Processing"
+    ],
+    [
+      "Data subject",
+      "Access"
+    ],
+    [
+      "Data subject",
+      "Confidentiality"
+    ],
+    [
+      "Processing",
+      "Collection"
+    ],
+    [
+      "Processing",
+      "Data controller"
+    ],
+    [
+      "Data controller",
+      "Data recipient"
+    ]
+  ],
+  "summary": {
+    "oracle": {
+      "true_positive": 7.0,
+      "false_positive": 0.03,
+      "false_negative": 0.0,
+      "precision": 0.9965277777777777,
+      "recall": 1.0,
+      "f1": 0.9980833333333333,
+      "structural_hamming_distance": 0.03,
+      "exact_recovery": 0.98
+    },
+    "observed": {
+      "true_positive": 7.0,
+      "false_positive": 3.67,
+      "false_negative": 0.0,
+      "precision": 0.6676249028749028,
+      "recall": 1.0,
+      "f1": 0.7973449432404539,
+      "structural_hamming_distance": 3.67,
+      "exact_recovery": 0.0
+    },
+    "covariance_true_channel": {
+      "true_positive": 7.0,
+      "false_positive": 0.08,
+      "false_negative": 0.0,
+      "precision": 0.9902777777777777,
+      "recall": 1.0,
+      "f1": 0.9947499999999999,
+      "structural_hamming_distance": 0.08,
+      "exact_recovery": 0.93
+    },
+    "covariance_estimated_channel": {
+      "true_positive": 7.0,
+      "false_positive": 0.09,
+      "false_negative": 0.0,
+      "precision": 0.9893055555555555,
+      "recall": 1.0,
+      "f1": 0.9941666666666665,
+      "structural_hamming_distance": 0.09,
+      "exact_recovery": 0.93
+    }
+  },
+  "estimated_channel": {
+    "mean_sensitivity": 0.9020500000000001,
+    "mean_specificity": 0.9503,
+    "minimum_sensitivity": 0.86,
+    "maximum_sensitivity": 0.9375,
+    "minimum_specificity": 0.9275,
+    "maximum_specificity": 0.9825
+  },
+  "mean_unresolved_test_fraction": 0.034632546875695384,
+  "representative": {
+    "replicate": 0,
+    "estimated_channel": [
+      0.895,
+      0.9625
+    ],
+    "edges": {
+      "oracle": [
+        [
+          "Personal data",
+          "Data subject"
+        ],
+        [
+          "Personal data",
+          "Processing"
+        ],
+        [
+          "Data subject",
+          "Access"
+        ],
+        [
+          "Data subject",
+          "Confidentiality"
+        ],
+        [
+          "Processing",
+          "Collection"
+        ],
+        [
+          "Processing",
+          "Data controller"
+        ],
+        [
+          "Data controller",
+          "Data recipient"
+        ]
+      ],
+      "observed": [
+        [
+          "Personal data",
+          "Data subject"
+        ],
+        [
+          "Personal data",
+          "Processing"
+        ],
+        [
+          "Personal data",
+          "Access"
+        ],
+        [
+          "Personal data",
+          "Confidentiality"
+        ],
+        [
+          "Personal data",
+          "Collection"
+        ],
+        [
+          "Data subject",
+          "Access"
+        ],
+        [
+          "Data subject",
+          "Confidentiality"
+        ],
+        [
+          "Processing",
+          "Collection"
+        ],
+        [
+          "Processing",
+          "Data controller"
+        ],
+        [
+          "Processing",
+          "Data recipient"
+        ],
+        [
+          "Access",
+          "Confidentiality"
+        ],
+        [
+          "Collection",
+          "Data controller"
+        ],
+        [
+          "Data controller",
+          "Data recipient"
+        ]
+      ],
+      "covariance_true_channel": [
+        [
+          "Personal data",
+          "Data subject"
+        ],
+        [
+          "Personal data",
+          "Processing"
+        ],
+        [
+          "Data subject",
+          "Access"
+        ],
+        [
+          "Data subject",
+          "Confidentiality"
+        ],
+        [
+          "Processing",
+          "Collection"
+        ],
+        [
+          "Processing",
+          "Data controller"
+        ],
+        [
+          "Data controller",
+          "Data recipient"
+        ]
+      ],
+      "covariance_estimated_channel": [
+        [
+          "Personal data",
+          "Data subject"
+        ],
+        [
+          "Personal data",
+          "Processing"
+        ],
+        [
+          "Data subject",
+          "Access"
+        ],
+        [
+          "Data subject",
+          "Confidentiality"
+        ],
+        [
+          "Processing",
+          "Collection"
+        ],
+        [
+          "Processing",
+          "Data controller"
+        ],
+        [
+          "Data controller",
+          "Data recipient"
+        ]
+      ]
+    }
+  }
+}

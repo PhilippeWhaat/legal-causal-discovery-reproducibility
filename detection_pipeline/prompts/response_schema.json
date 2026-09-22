@@ -1,0 +1,43 @@
+{
+ "type": "object",
+ "properties": {
+  "present": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "integer"
+     },
+     "rationale": {
+      "type": "string"
+     },
+     "confidence": {
+      "type": "number"
+     },
+     "quotes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "propertyOrdering": [
+     "id",
+     "rationale",
+     "confidence",
+     "quotes"
+    ],
+    "required": [
+     "id",
+     "rationale",
+     "confidence",
+     "quotes"
+    ]
+   }
+  }
+ },
+ "required": [
+  "present"
+ ]
+}

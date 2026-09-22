@@ -1,0 +1,6 @@
+# Reproduce raw -> Gemini concept detections
+# Tier A (regenerate inputs + verify detections, NO network):
+pandas>=2.0
+# Tier C (re-run detection against the Gemini API):
+aiohttp>=3.9
+# Python 3.10+  (standard library: json, csv, re, glob, asyncio, argparse, hashlib)

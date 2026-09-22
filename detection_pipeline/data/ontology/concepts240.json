@@ -1,0 +1,1442 @@
+[
+ {
+  "concept_id": 0,
+  "sha": "8b550f96154aa648f7552c5f4cd2468e2d8a24950e6a55d01365e3aac0380115",
+  "label": "A/B testing",
+  "definition": "Las pruebas A/B, también conocidas como pruebas divididas, son un método para comparar dos versiones de una página web, interfaz de aplicación, correo electrónico u otro componente de un producto con "
+ },
+ {
+  "concept_id": 1,
+  "sha": "fd1c3ad6fbd7552df9ef313ea2a93e9b7e0bb0e670ee5b483ecef0c974e7f9a5",
+  "label": "Acceso a datos personales",
+  "definition": "La obligación de acceso a los datos personales se dará por cumplida cuando se pongan a disposición de la persona titular los mismos; o bien, mediante la expedición de copias simples, documentos electr"
+ },
+ {
+  "concept_id": 2,
+  "sha": "ce4f7da1b8bd28d04a11cf064e74186315bd613af60d410c618fbfa2de3de5a3",
+  "label": "Acceso por terceros a datos personales",
+  "definition": "Cuando el responsable pretenda transferir los datos personales a terceros nacionales o extranjeros, distintos de la persona encargada deberá comunicar a éstos el aviso de privacidad y las finalidades "
+ },
+ {
+  "concept_id": 3,
+  "sha": "9ab9b776c8568e5b099861e437489cfff568e58efbafdff53fbd06d4a6b05d24",
+  "label": "Actualización de datos personales",
+  "definition": "Mediante interpretación del artículo 23 de la Ley Federal para la Protección de Datos Personales en Posesión de Particulares como el derecho que éstos tienen de solicitar la rectificación o corrección"
+ },
+ {
+  "concept_id": 4,
+  "sha": "e7cfb9cbdf9ce0267dc5b8be660476a11d96afe86708318bcf6d1272517b4a4e",
+  "label": "Acuerdo de encargo de tratamiento (DPA)",
+  "definition": "Un contrato por virtud del cual una parte denominada encargada del tratamiento (processor) e obliga a realizar operaciones de tratamiento  de datos personales por cuenta de otra parte denominada respo"
+ },
+ {
+  "concept_id": 5,
+  "sha": "e622c415244f750412c70c67707b628c274738cf7df4463e30303f84a5205d32",
+  "label": "Adaptación de datos personales",
+  "definition": "Si bien no tiene una definición expresa, sí menciona en su capítulo 4 artículo 2 la definición de \"processing\", que menciona expresamente la adaptación de información: <‘processing’ means any operatio"
+ },
+ {
+  "concept_id": 6,
+  "sha": "f1234326897276f2d5dbec1636851caf33d01c4a25c96468a59d922c1398f8cc",
+  "label": "Administración electrónica",
+  "definition": "...&nbsp;Este t&eacute;rmino hace referencia a aquellos mecanismos electr&oacute;nicos que permiten la prestaci&oacute;n de servicios p&uacute;blicos de la administraci&oacute;n, tanto a los ciudadano"
+ },
+ {
+  "concept_id": 7,
+  "sha": "cbf33f59d8d49ae7c4c12d13a1026075c446fbd73cbe6d3285ed30b36d2a2646",
+  "label": "Almacenamiento de datos personales",
+  "definition": "significa cualquier operación o conjunto de operaciones que se realice sobre datos personales o sobre conjuntos de datos personales, se efectúe o no por medios automatizados, como la recopilación, el "
+ },
+ {
+  "concept_id": 8,
+  "sha": "f51d468fe12f781f71b0e5afd4909b6a396544c8294c9cab3bd800c297c1802d",
+  "label": "Alteración de datos personales",
+  "definition": "significa una violación de la seguridad que conduce a la destrucción, pérdida, alteración, divulgación no autorizada o acceso accidental o ilícito a datos personales transmitidos, almacenados o proces"
+ },
+ {
+  "concept_id": 9,
+  "sha": "d9a096abea28c914a4ebf6464565a57d9cc1f5359d3c38043022b3812f0099ec",
+  "label": "Análisis de datos personales",
+  "definition": "Cualquier operación realizada sobre datos personales. Incluye la recopilación, el registro, la organización, la estructuración, el almacenamiento, la adaptación o modificación, la recuperación, la con"
+ },
+ {
+  "concept_id": 10,
+  "sha": "f97727934339112e45ae8e31308e07b73bb50500c1595a5e1d0a77da624763e8",
+  "label": "Aprendizaje federado",
+  "definition": "¨El aprendizaje federado (FL) es un tipo de aprendizaje automático donde múltiples fuentes de datos (dispositivos o servidores) colaboran para entrenar un modelo compartido, manteniendo los datos desc"
+ },
+ {
+  "concept_id": 11,
+  "sha": "5b53b1fd1ac2ea40bcf76ce393644bdcd1473c187eb57743330b12c14f9e18ff",
+  "label": "Auditoría de transferencias de datos personales",
+  "definition": "Artículo 54. La Secretaría verificará el cumplimiento de la presente Ley y de la normatividad que de ésta derive. La verificación podrá iniciarse de oficio o a petición de parte. La verificación de of"
+ },
+ {
+  "concept_id": 12,
+  "sha": "18fe865af451e3d02808eab304dc8e4c1806f19d371a5afceda095145f54c8e3",
+  "label": "Auditorías externas de privacidad para tratamientos de datos personales",
+  "definition": "Artículo 49.- Modelo de prevención de infracciones. Los responsables de datos podrán voluntariamente adoptar un modelo de prevención de infracciones consistente en un programa de cumplimiento.\nEl prog"
+ },
+ {
+  "concept_id": 13,
+  "sha": "a2b455e869c755d25855064482a6cfb16a6d5df6f4c71a7b47ca723e03b6af9b",
+  "label": "Auditorías internas sobre cumplimiento en tratamiento de datos personales",
+  "definition": "Artículo 47. Documento de Seguridad\n47.1 El responsable del tratamiento de datos personales debe contar con un documento de seguridad el cual debe ser aprobado formalmente y contar con fecha cierta. E"
+ },
+ {
+  "concept_id": 14,
+  "sha": "f1d2bc12d70320bdf70799971b1ddbe48612939c7c2d0c11ca6227c6e549866b",
+  "label": "Autenticación multifactor",
+  "definition": "¨Las Instituciones deberán permitir a sus Usuarios modificar el Monto Transaccional del Usuario mediante Medios Electrónicos de manera no presencial o mediante firma en Oficinas Bancarias. Cuando la m"
+ },
+ {
+  "concept_id": 15,
+  "sha": "3dcb93f7ce10b2a9fca7a2f958b4e83b44d538b1359134dc4148f3b72d3997ec",
+  "label": "Autodeterminación informativa",
+  "definition": "¨La autodeterminación informativa no es otra cosa más que el derecho de las personas para decidir, de manera libre e informada, sobre el uso de la información que les pertenece.¨ (la considero soft la"
+ },
+ {
+  "concept_id": 16,
+  "sha": "ec6695ee1bc9345a1c1c1a38c257cd28edac34446a5c8d243a41d929f658defa",
+  "label": "Autoridad de control en materia de datos personales",
+  "definition": "Cada Estado miembro establecerá que sea responsabilidad de una o varias autoridades públicas independientes (en adelante «autoridad de control») supervisar la aplicación del presente Reglamento, con e"
+ },
+ {
+  "concept_id": 17,
+  "sha": "3ed532504b50ff6cec401545a2a951ae35ed94571f0b6347f4cc5fba9c455d48",
+  "label": "Aviso por capas sobre tratamiento de datos personales",
+  "definition": "El Título III, dedicado a los derechos de las personas, adapta al Derecho español el\nprincipio de transparencia en el tratamiento del reglamento europeo, que regula el derecho\nde los afectados a ser i"
+ },
+ {
+  "concept_id": 18,
+  "sha": "a578729e48a459d96a7d641dd6a6c36ef70032b7802f59eaaf43389816566ac5",
+  "label": "Bases de datos",
+  "definition": "Las bases de datos contienen, desde luego, un esfuerzo de creación intelectual, que consiste en la determinación de criterios para seleccionar su contenido y en la disposición del mismo para acceder a"
+ },
+ {
+  "concept_id": 19,
+  "sha": "8d6341258d8d4cb6a91899ca1f704721e59a634b1723f775e382b6e48069d753",
+  "label": "Biblioteca",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nI. Biblioteca: Espacio dispuesto para la consulta de acervos de publicaciones impresas, digitales o virtuales, o una"
+ },
+ {
+  "concept_id": 20,
+  "sha": "542af8c99341a9f0618108bdea45ce4475d4b369fb0c0062522c954d0f6443b5",
+  "label": "Biblioteca Nacional de México",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nIV. Biblioteca Nacional de M&eacute;xico: Instituci&oacute;n que resguarda el acervo patrimonial y que tiene como fi"
+ },
+ {
+  "concept_id": 21,
+  "sha": "383fe5e63932e5d581747221a61014c4edf852fefbd056b89129c53f68d92715",
+  "label": "Biblioteca de México",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nII. Biblioteca de M&eacute;xico: Al conjunto de acervos y recursos que integran los repositorios de la Biblioteca de"
+ },
+ {
+  "concept_id": 22,
+  "sha": "709d9437d8430fe422db71e6f62ae85f57b07c87590cda775579752b17bb6ca1",
+  "label": "Biblioteca del Congreso de la Unión",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nIII. Biblioteca del Congreso de la Uni&oacute;n: Instituci&oacute;n que re&uacute;ne los fondos documentales y bibli"
+ },
+ {
+  "concept_id": 23,
+  "sha": "874f94a84a7d96a191b72a03a5fb4fabcfee0809c2dacd27893e7a055d85be33",
+  "label": "Biblioteca pública",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nV. Biblioteca p&uacute;blica: Biblioteca que presta servicios de consulta al p&uacute;blico en general, de forma gra"
+ },
+ {
+  "concept_id": 24,
+  "sha": "8e133e19f9bcdc034fa2ea1af34b47337eeb7d951ad4fb32ad502ccbaf4f8d52",
+  "label": "Bibliotecario",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nVI. Bibliotecario: Personas certificadas que administran las bibliotecas con base en su formaci&oacute;n, competenci"
+ },
+ {
+  "concept_id": 25,
+  "sha": "7565525bc4305f8410866b64cc8a184fd8c779425e011c29419c650605714504",
+  "label": "Bloqueo",
+  "definition": "Artículo 3. Para los efectos de esta Ley, se entenderá por:\n...\n\nBloqueo: La identificación y conservación de datos personales una vez cumplida la finalidad para la cual fueron recabados, con el único"
+ },
+ {
+  "concept_id": 26,
+  "sha": "c812337abd71898a6d3e73f3a61f9b261f81cd269c7da8b95670088c6081a15c",
+  "label": "Bloqueo y posterior supresión",
+  "definition": "Identificación y conservación de datos personales una vez cumplida la finalidad para la cual\nfueron recabados, con el único propósito de determinar posibles responsabilidades en relación con su tratam"
+ },
+ {
+  "concept_id": 27,
+  "sha": "1743e8008537bb5c4b5ca71634f11bf5d4881c782dfccf4476fa3030fb43f423",
+  "label": "Borrado seguro de soportes con datos personales",
+  "definition": "El borrado seguro es la medida de seguridad mediante la cual se establecen\nmétodos y técnicas para la eliminación definitiva de los datos, de modo que\nla probabilidad de recuperarlos sea mínima, el pr"
+ },
+ {
+  "concept_id": 28,
+  "sha": "7a730e85e5de0cec8e53d62196f3464c6d92a8cbfe1a15496caf88d593e46944",
+  "label": "Cadena de custodia de datos",
+  "definition": "La cadena de custodia es el sistema de control y registro que se aplica al indicio, evidencia, objeto, instrumento o producto del hecho delictivo, desde su localización, descubrimiento o aportación, e"
+ },
+ {
+  "concept_id": 29,
+  "sha": "3cd8145adc205798096fa0b5c4f6e9ef9216ab532a0b038508e90bae2479278b",
+  "label": "Calidad y exactitud de datos personales",
+  "definition": "Artículo 10. El responsable procurará que los datos personales contenidos en las bases de datos sean exactos, completos, correctos y actualizados para los fines para los cuales fueron recabados."
+ },
+ {
+  "concept_id": 30,
+  "sha": "1a816bb34ec06b2343a27486512f29c31bf2841de734b8d2130cd4def1feb1f6",
+  "label": "Cancelación de datos personales",
+  "definition": "Cancelación”: Es el cese del tratamiento de los datos personales por parte del responsable, a partir de un periodo de bloqueo y su posterior supresión."
+ },
+ {
+  "concept_id": 31,
+  "sha": "b5b855584d74fabaada607b399db2a8e55e6d04022494ae96c6d823487ea493f",
+  "label": "Catalogación",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nVII. Catalogaci&oacute;n: Registro t&eacute;cnico de los materiales que integran los acervos bibliotecarios con base"
+ },
+ {
+  "concept_id": 32,
+  "sha": "a885cc2da358018f99715ba56d908e81e6f29dda8e66840e8da3d043ac9f4d4b",
+  "label": "Catálogo nacional",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nVIII. Cat&aacute;logo nacional: Instrumento que compila los datos bibliogr&aacute;ficos de los libros y documentos c"
+ },
+ {
+  "concept_id": 33,
+  "sha": "90495361a22be632a63b2d0f50c46efd7c44cbcd429ed14687eec19864f50069",
+  "label": "Cifrado de extremo a extremo.",
+  "definition": "End-to-end encryption (E2EE) ensures that the contents of a message are unintelligible to anyone except the sender and the intended recipient, preventing service providers, government surveillance pro"
+ },
+ {
+  "concept_id": 34,
+  "sha": "69e41b71e1bfa1b43533882f16ada9ea2a168680bf460f97c96f97335b434fad",
+  "label": "Cifrado en tránsito y en reposo",
+  "definition": "Data in transit (i.e., network traffic) is susceptible to eavesdropping and can leak information through the following channels: • Payload: The packet payload contains the message transmitted (e.g., p"
+ },
+ {
+  "concept_id": 35,
+  "sha": "1a780ce2c88b917cce75d9af5bcdc41f214613f3ce9a9c55fe57ffe4520a203e",
+  "label": "Cifrado homomórfico / cómputo multipartito seguro (MPC)",
+  "definition": "Cifrado homomórfico\nUn sistema de cifrado es homomórfico si es capaz de realizar una operación algebraica concreta sobre un texto original, equivalente a otra operación algebraica (no necesariamente l"
+ },
+ {
+  "concept_id": 36,
+  "sha": "79dfccfc30383042e7a5380ce8c1d272d0e6e6339e80b401f77bfa5f664650f8",
+  "label": "Clasificación de la información con categoría “datos personales”",
+  "definition": "La clasificación de información como dato personal se determina cuando un elemento, por sí solo o en combinación con otros, permite identificar o hacer identificable a una persona física"
+ },
+ {
+  "concept_id": 37,
+  "sha": "e1a2db44caacfb7fb9ee78a9812be2d721f8d36463f8401d43bad9c1fdc107e4",
+  "label": "Clausura temporal o definitiva de operaciones de tratamiento",
+  "definition": "Artículo 70.- Las sanciones administrativas deberán estar previstas en las leyes respectivas y podrán consistir en: V. Clausura temporal o permanente, parcial o total; y"
+ },
+ {
+  "concept_id": 38,
+  "sha": "1e9722afd2dbe9374cd038de9c10d0f4a46f683c1d2920d853a03ec49d1b94e4",
+  "label": "Cláusulas contractuales estándar (SCC) para transferencias de datos personales",
+  "definition": "This includes model contract clauses – so-called standard contractual clauses (SCCs) – that have been ‘pre-approved’ by the European Commission."
+ },
+ {
+  "concept_id": 39,
+  "sha": "656fa45575a6bba40383fcff06f7de9b7f38c79fd9a40c952d403e10cea6edba",
+  "label": "Combinación y correlación de datos personales",
+  "definition": "Un único metadato no es un dato personal, pero al cruzarlo o combinarlo con otros metadatos de una actividad concreta permite identificar a una persona física y, además, conocer muchos detalles sobre "
+ },
+ {
+  "concept_id": 40,
+  "sha": "baecf9a6e115334c1a0f1c5625d8887e386d44ee32b8cc236b4c2a30ce97762c",
+  "label": "Comité de Transparencia",
+  "definition": "Segundo. Para efectos de los presentes Lineamientos Generales, se entenderá por:\r\nComité de Transparencia: La instancia a la que hace referencia el artículo 43 de la Ley General de Transparencia y Acc"
+ },
+ {
+  "concept_id": 41,
+  "sha": "6be5c56b1127d2e25646b17ef6205438d5cf64ad27e02b613fb5f744e69ce821",
+  "label": "Comité de privacidad dedicado a datos personales",
+  "definition": "Este comité debe ser conformado por las diferentes gerencias y sus equipos internos que están relacionadas directamente con el tratamiento, concentración de datos personales, decisiones del modelo de "
+ },
+ {
+  "concept_id": 42,
+  "sha": "64f14e001e8355359c1e58fe9498be4a51ac151c74dd05de5d6fd34a8380b9a5",
+  "label": "Comité de privacidad encargado de políticas sobre datos personales",
+  "definition": "Este comité debe ser conformado por las diferentes gerencias que están relacionadas directamente con el tratamiento, concentración de datos personales, decisiones del modelo de gestión de los datos pe"
+ },
+ {
+  "concept_id": 43,
+  "sha": "85e472a7efccb23cba66b3b7703a58d89a9d5861666a28b1fed9f8ce4c0cf751",
+  "label": "Computación en el borde (edge)",
+  "definition": "Punto 5.2.- La Computación en el borde es un tipo de computación distribuida en la que el procesamiento y almacenamiento de datos se realiza en nodos cercanos al borde de la red. El borde se define co"
+ },
+ {
+  "concept_id": 44,
+  "sha": "86c74a41fbd6c9048dd48d1648460861b85f4e8b9a806b609d399289ce501089",
+  "label": "Confidencialidad de datos personales",
+  "definition": "Los datos personales concernientes a una persona física identificada o identificable."
+ },
+ {
+  "concept_id": 45,
+  "sha": "88f37742ed997f30cd73df6185c4f11f02112246d4ea54a82e8a323e2c1a0bea",
+  "label": "Conservación de datos",
+  "definition": "Es el proceso de mantener y almacenar los datos de manera segura\ny protegida, asegurando su integridad y confidencialidad, de acuerdo\ncon las normas y regulaciones aplicables."
+ },
+ {
+  "concept_id": 46,
+  "sha": "78f84d2fc3ab9c687db3dd88d7256f5722472db1e8e73bcb5e2643a7956ac01e",
+  "label": "Conservación de datos por fines legales/auditoría",
+  "definition": "Identificación y conservación de datos personales una vez cumplida la finalidad para la cual \nfueron recabados, con el único propósito de determinar posibles responsabilidades en relación con su trata"
+ },
+ {
+  "concept_id": 47,
+  "sha": "0a1226b74397afb55c85925cd57f2b71908b4e6354d7f6ddec8e415a56175a88",
+  "label": "Consulta de datos personales",
+  "definition": "Cualquier operación o conjunto de operaciones efectuadas mediante procedimientos manuales o automatizados aplicados a cualquier información concerniente a una persona identificada o identificable (se "
+ },
+ {
+  "concept_id": 48,
+  "sha": "5ac4d3321e993a0426d5fa49cf0a1eb30d0735408c48ef928d0336593950db27",
+  "label": "Continuidad de negocio y recuperación ante desastres (BCP/DRP)",
+  "definition": "Capacidad de una organización para continuar suministrando productos y servicios dentro de plazos aceptables y con una capacidad predefinida durante una interrupción."
+ },
+ {
+  "concept_id": 49,
+  "sha": "512ace05ea65a32b67a31f7f132e7c079ab84c2e9c536fbdf34c8f7741d31f4e",
+  "label": "Contrato de arrendamiento de hardware",
+  "definition": "En este contrato, el arrendador o locador cede temporalmente un bien inform&aacute;tico, una computadora o conjunto de computadoras como regla y/o uno o m&aacute;s suministros, perif&eacute;ricos o re"
+ },
+ {
+  "concept_id": 50,
+  "sha": "9d074eaecbd3d26fc36cf59647f47754a1a88a6e71f9d43dbab1cba8ca4573c4",
+  "label": "Control de acceso (RBAC/ABAC, mínimo privilegio)",
+  "definition": "modelo para autorizar el acceso del usuario final a sistemas, aplicaciones y datos basado en el rol predefinido del usuario"
+ },
+ {
+  "concept_id": 51,
+  "sha": "7109f8dd6ed06896df0c08eb52e24bc65eb67146b3fa017aa524d78f1a914b67",
+  "label": "Corresponsable del tratamiento de datos personales (figura)",
+  "definition": "Encargado: prestador de servicios, que con el carácter de persona física o jurídica o\nautoridad pública, ajena a la organización del responsable, trata datos personales a\nnombre y por cuenta de éste."
+ },
+ {
+  "concept_id": 52,
+  "sha": "1a3446916b54d2be112d129b61d82fed63529e75cb4b5e51a7adba93cedd73f0",
+  "label": "Culpa in eligendo / culpa in vigilando (proveedores)",
+  "definition": "En el caso de las aseguradoras, cuando restringen a sus derechohabientes a la asistencia médica de los profesionistas de la red, su responsabilidad civil deriva de su culpa in eligendo y de su culpa i"
+ },
+ {
+  "concept_id": 53,
+  "sha": "2e413a471bde3d89f2c205231e00d62d2debaa84afeaff42be8d25695ec0dda1",
+  "label": "Códigos de conducta para transferencias de datos personales",
+  "definition": "Punto 2.4.- El artículo 46 del Reglamento General de Protección de Datos (RGPD) exige que el responsable o el encargado del tratamiento establezca garantías adecuadas para las transferencias de datos "
+ },
+ {
+  "concept_id": 54,
+  "sha": "f8f672e00558ee388dc8e27e8c0ed53e7f914e0e578779506b14e5d6bccee9ed",
+  "label": "Dato de localización / geolocalización",
+  "definition": "Es la ubicación aproximada en el momento en que se procesa una búsqueda de un equipo terminal móvil asociado a una línea telefónica determinada"
+ },
+ {
+  "concept_id": 55,
+  "sha": "ce1976338cd175444fb0dfcac95ca67851788e5cf8db43f35f9efe47f6cb4b18",
+  "label": "Dato patrimonial y financiero",
+  "definition": "Los datos financieros o patrimoniales requerirán el consentimiento expreso de la persona titular, salvo\nlas excepciones a que se refieren los artículos 9 y 36 de la presente Ley.\nEl consentimiento pod"
+ },
+ {
+  "concept_id": 56,
+  "sha": "7f9b7de418da81ae7584ffede7b618e3ffec230e09935b20a9be7aeee4dc94cb",
+  "label": "Datos personales",
+  "definition": "Artículo 3o.  Para los efectos de esta Ley se entenderá por:   Datos personales: Cualquier información concerniente a una persona física identificada o identificable;"
+ },
+ {
+  "concept_id": 57,
+  "sha": "fc443236ffde3e87bc28a988fe6f32ebbaeaa0de88cb2014169c5e3223e0a3b1",
+  "label": "Datos personales sensibles",
+  "definition": "Artículo 3. Para los efectos de esta Ley, se entenderá por:\n...\n\n\nDatos personales sensibles: Aquellos datos personales que afecten a la esfera más íntima de su titular, o cuya utilización indebida pu"
+ },
+ {
+  "concept_id": 58,
+  "sha": "40ac7e339bf15f2181a131cd29f1a762522185a47beec2be5e0041c1627fb859",
+  "label": "Datos sintéticos",
+  "definition": "Son un elemento clave para la innovación y la protección de datos en el desarrollo de sistemas y modelos de Inteligencia Artificial. Los datos sintéticos son generados artificialmente con el fin de si"
+ },
+ {
+  "concept_id": 59,
+  "sha": "461d176212b046a56daae2aedb45af86450f1bde00f371f73efa385cf536b311",
+  "label": "Decisiones individuales automatizadas",
+  "definition": "Artículo 22\nDecisiones individuales automatizadas, incluida la elaboración de perfiles\n1. Todo interesado tendrá derecho a no ser objeto de una decisión basada únicamente en el tratamiento automatizad"
+ },
+ {
+  "concept_id": 60,
+  "sha": "2a1978140c5c60f9c07908114a39ab3fb597a3379c9ab12de2b084c9a309d9c5",
+  "label": "Decisión de adecuación para transferencias de datos personales",
+  "definition": "Transferencias basadas en una decisión de adecuación\n1. Podrá realizarse una transferencia de datos personales a un tercer país u organización internacional cuando la Comisión haya decidido que el ter"
+ },
+ {
+  "concept_id": 61,
+  "sha": "b9823abdb31e61eec759ad4ad45f0b83183f69b7178bf5dd4e5af57830baa088",
+  "label": "Delegado de Protección de Datos (DPO) / Oficial de privacidad responsable de datos personales",
+  "definition": "Responsable de protección de datos: La persona encargada en la organización de garantizar el cumplimiento de la normativa de protección de datos, la formación, etc. \nA menudo es la persona de contacto"
+ },
+ {
+  "concept_id": 62,
+  "sha": "200c8c321391a272110a9291639794ce82eda49ca2caf2db0fc51060ea46c766",
+  "label": "Democracia electrónica",
+  "definition": "Son procesos electr&oacute;nicos o inform&aacute;ticos que permiten la participaci&oacute;n ciudadana en la vida pol&iacute;tica mediante el uso de las TIC, ya sea en forma directa en la toma de decis"
+ },
+ {
+  "concept_id": 63,
+  "sha": "47a9ef975fa289e2dad67fda97a2ee6fd92a886c37083c9516ced7467c8cbe04",
+  "label": "Derecho a la información sobre el tratamiento de datos personales",
+  "definition": "La persona titular tendrá derecho a acceder a sus datos personales que obren en\nposesión del responsable, así como conocer la información relacionada con las condiciones y generalidades de su tratamie"
+ },
+ {
+  "concept_id": 64,
+  "sha": "84e6737dbd247347d38e0307b09c096ef6cec8224415fbc0042ad9f09533d5ed",
+  "label": "Derecho a no ser sujeto de decisiones automatizadas basadas en datos personales",
+  "definition": "Derecho de oposición, por causa legítima, que tiene la persona titular de los datos personales que sean objeto de un tratamiento automatizado el cual le produzca efectos jurídicos no deseados o afecte"
+ },
+ {
+  "concept_id": 65,
+  "sha": "5f4af343425196de977282eece01070d63acdc3bad7cb4f7cb9132031f8a9314",
+  "label": "Derecho a presentar reclamación ante la autoridad de control por tratamiento de datos personales",
+  "definition": "Artículo 88. Cualquier persona podrá denunciar ante las Autoridades garantes la falta de publicación de las obligaciones de transparencia previstas en los artículos 63 a 80 de esta Ley y demás disposi"
+ },
+ {
+  "concept_id": 66,
+  "sha": "c298f67ba1888527d0c8bc716dcf37b611a3dd2cfb46d724834fa1748144c178",
+  "label": "Derecho a tutela judicial efectiva por vulneraciones de datos personales",
+  "definition": "La tutela judicial efectiva, que supone, en primer término, el acceso a la jurisdicción, es decir, que el gobernado pueda ser parte en un proceso judicial y, en segundo, el derecho que tiene a obtener"
+ },
+ {
+  "concept_id": 67,
+  "sha": "7a3c00e14add818b54ac74e55be239a7d959e481b8de4487d023fc5ca715d99d",
+  "label": "Derecho de la informática",
+  "definition": "...&nbsp;&quot;es el conjunto de leyes, normas y principios aplicables a los hechos y actos derivados de la inform&aacute;tica&quot;"
+ },
+ {
+  "concept_id": 68,
+  "sha": "3e309dcc537b504ddbbb005e12b2f77803950e02a0b1c282970c8446fcb596da",
+  "label": "Derechos ARCO",
+  "definition": "Derechos ARCO: Derechos de acceso, rectificación, cancelación y oposición al tratamiento de datos personales"
+ },
+ {
+  "concept_id": 69,
+  "sha": "da6cb26f4fae8a9cfdf9396808a207721b86f5c7225b8d3df585a6be840a0c7c",
+  "label": "Derechos reforzados sobre datos personales de niñas, niños y adolescentes",
+  "definition": "En todas las decisiones y actuaciones del Estado se velará y cumplirá con el principio del interés superior de la niñez, garantizando de manera plena sus derechos, [debiendo guiar] el diseño, ejecució"
+ },
+ {
+  "concept_id": 70,
+  "sha": "57d54bfc12cfcb751336b965beeb7c411da82cbaed73b3e7a8b9e2b28bdf4a87",
+  "label": "Descarte",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nX. Descarte: Proceso de depuraci&oacute;n de libros y documentos de los acervos de las bibliotecas p&uacute;blicas c"
+ },
+ {
+  "concept_id": 71,
+  "sha": "eee53a7f9b921c8dc147bcd60688cb3cc5fb79718bdd86289e5de4448d501b51",
+  "label": "Destrucción segura de datos personales",
+  "definition": "Se debe desarrollar un esquema de clasificación de información para asegurar que la información sea utilizada con un nivel adecuado de protección según la importancia que esta tenga para la organizaci"
+ },
+ {
+  "concept_id": 72,
+  "sha": "5023b6a56613134d2d55439717e28db009bd5566c28454b9efbdbb6aee2e74e4",
+  "label": "Detección y prevención de pérdida de datos (DLP)",
+  "definition": "La DLP es la solución tecnológica actual para proteger a una organización contra fugas de datos. La tecnología DLP aplica los criterios de cómo la información fluirá dentro y fuera de la red electróni"
+ },
+ {
+  "concept_id": 73,
+  "sha": "5f237aec7b8a49baae69865b5bc778a9f2dbaeb10cf1b633c267ff43102b1f3d",
+  "label": "Difusión de datos personales",
+  "definition": "Por su parte la difusión de datos personales es el quebrantamiento de la confidencialidad, es la exposición total de los datos que se saben fue-ron  entregados  con  un  fin  específico  y  se  han  d"
+ },
+ {
+  "concept_id": 74,
+  "sha": "f123c73efde397917365e24c0d29cc8dcb91ee091227b447ec20c465912e3904",
+  "label": "Disociación",
+  "definition": "Artículo 3. Para los efectos de esta Ley, se entenderá por:\n...\n\n\nDisociación: El procedimiento mediante el cual los datos personales no pueden asociarse al titular ni permitir, por su estructura, con"
+ },
+ {
+  "concept_id": 75,
+  "sha": "c5cc9332e7a62693cefb97c0cf363d22fc66eebc7351c811872753ae05d3413d",
+  "label": "Due diligence en M&A respecto a pasivos por datos personales",
+  "definition": "1. Cuando sea probable que un tipo de tratamiento, en particular si utiliza nuevas tecnologías, por su naturaleza,\nalcance, contexto o fines, entrañe un alto riesgo para los derechos y libertades de l"
+ },
+ {
+  "concept_id": 76,
+  "sha": "d315812bb706adb75abedb31b4fdd24dba75128e684508ed6e0226c2f9b70bb9",
+  "label": "Due diligence y evaluación de proveedores que procesan datos personales",
+  "definition": "Evaluación sistemática y exhaustiva de aspectos personales de personas físicas que se base en un tratamiento automatizado, como la elaboración de perfiles, y sobre cuya base se tomen decisiones que pr"
+ },
+ {
+  "concept_id": 77,
+  "sha": "2ba6170871918adbd3f7f20bb078cee048685363d946c99be74c150e1b44c33f",
+  "label": "Encargado del tratamiento de datos personales",
+  "definition": "Persona Encargada: Persona física o jurídica, pública o privada, ajena a la organización de la\npersona responsable, que sola o conjuntamente con otras trate datos personales a nombre y por\ncuenta de l"
+ },
+ {
+  "concept_id": 78,
+  "sha": "a255182d44ad7e1e2ca1df0e357baea5e05d89cc06432cf48450fa7e1ce64e87",
+  "label": "Estructuración de datos personales",
+  "definition": "Todo conjunto estructurado de datos personales, accesibles con arreglo a criterios determinados, ya sea centralizado, descentralizado o repartido de forma funcional o geográfica"
+ },
+ {
+  "concept_id": 79,
+  "sha": "99b812d789d15995eb6d07530302cc2a974ee31c6914fe736d8bd68e85b54f4c",
+  "label": "Evaluaciones de madurez en gestión de datos personales (privacy maturity model",
+  "definition": "Frameworks que permiten a una organización evaluar la madurez de su programa de privacidad a través de niveles progresivos que reflejan el grado de formalización, repetibilidad y optimización de sus p"
+ },
+ {
+  "concept_id": 80,
+  "sha": "0279f9c5469ef4cc8e4694cd098ccd5b35dab2a1762fe4e802045d2ce0a6f253",
+  "label": "Evaluaciones de madurez en gestión de datos personales (privacy maturity model)",
+  "definition": "Un modelo de madurez de privacidad es una herramienta estructurada que permite a las organizaciones evaluar el nivel de desarrollo y formalización de sus procesos de gestión de riesgos de privacidad, "
+ },
+ {
+  "concept_id": 81,
+  "sha": "d031cdf49fa534912c9ada8f86dc2e67577614a150f741b7b096490677edb664",
+  "label": "Evaluación de impacto algorítmico (AIA)",
+  "definition": "Ley (Canadá – AIA Obligatoria para sistemas automatizados, Directiva 2023):\nUna AIA es una evaluación previa que analiza los riesgos que un sistema algorítmico o de inteligencia artificial puede gener"
+ },
+ {
+  "concept_id": 82,
+  "sha": "9568e746d3d354b75293e758a7d6501f3142e26d9670a63187c98a71641fa31d",
+  "label": "Evaluación de impacto en la protección de datos personales (PIA/DPIA)",
+  "definition": "Evaluación de impacto a la protección de datos personales: documento mediante el cual se\nvaloran y determinan los impactos reales respecto de determinado tratamiento de datos\npersonales, a efecto de i"
+ },
+ {
+  "concept_id": 83,
+  "sha": "4cd5cc8be39828483811a2bc338ace851be32913f252d91b24700e56033875f0",
+  "label": "Evaluación de riesgo (cualitativa/cuantitativa)",
+  "definition": "La evaluación de riesgos es entendida como el análisis previo que debe realizar el responsable para determinar vulnerabilidades y amenazas que puedan comprometer la integridad, disponibilidad o confid"
+ },
+ {
+  "concept_id": 84,
+  "sha": "3cdf8291fddb14afef9f6ebd8ebb52742ce944ccdfa531cec52fda9ee181bea2",
+  "label": "Evaluación de transferencia internacional de datos personales (TIA)",
+  "definition": "Una TIA es la evaluación que el exportador de datos debe realizar para determinar si las leyes del país receptor garantizan una protección equivalente a la europea y verificar si las salvaguardas cont"
+ },
+ {
+  "concept_id": 85,
+  "sha": "e54d06ed1b4f85159a32329ab74281e678879115df58f0dac3fb91d61db8aabf",
+  "label": "Evidencias de rendición de cuentas (accountability evidence) sobre datos personales",
+  "definition": "El término accountability hace referencia a la responsabilidad en la implantación de los mecanismos adecuados para el cumplimiento y a la utilización de métodos de validación que aseguren la fiabilida"
+ },
+ {
+  "concept_id": 86,
+  "sha": "0bd27c08cbda29d540f097e5fe38414fd60c8feba8f4ca9bc3416bfdc23c01ff",
+  "label": "Excepciones aplicables a transferencias internacionales de datos personales",
+  "definition": "Artículo 36. Las transferencias nacionales o internacionales de datos podrán llevarse a cabo sin el consentimiento de la persona titular cuando se ubiquen en alguno de los supuestos siguientes: I. La "
+ },
+ {
+  "concept_id": 87,
+  "sha": "95c240652ea85d829547117ab666d986b9fb0b36cf1a038b0ad309536a5fecf6",
+  "label": "Exención de consentimiento para tratamiento de datos personales por información periodística",
+  "definition": "Artículo 9. El responsable no estará obligado a recabar el consentimiento de la persona titular para el\ntratamiento de los datos personales cuando:\nI. Una disposición jurídica así lo disponga;\nII. Los"
+ },
+ {
+  "concept_id": 88,
+  "sha": "5be91bb44a1e779615ec2ed56bbbb83e0ba206cb71787733d20fdaf987954308",
+  "label": "Eximentes y atenuantes por cumplimiento diligente",
+  "definition": "artículo 8 (Principio de culpabilidad) No podrá aplicarse pena alguna, si la acción o la omisión no se realizaron culpablemente al concretar el injusto de que se trate. La conducta típica dolosa y ant"
+ },
+ {
+  "concept_id": 89,
+  "sha": "6370c7700b2a894fdbaf4f3aff70071d3e87cda45061fc8d60f6b11fa0015f74",
+  "label": "Expectativa razonable de privacidad",
+  "definition": "Toda persona tiene derecho al respeto de su vida privada y familiar, de su domicilio y de su correspondencia. No podrá haber injerencia de una autoridad pública en el ejercicio de este derecho, salvo "
+ },
+ {
+  "concept_id": 90,
+  "sha": "1388d6463901dd5a243dd26f5911c54e966f7e141a92983bf1d7852ed0c0e4a3",
+  "label": "Explicabilidad algorítmica",
+  "definition": "Por «transparencia» se entiende que los sistemas de IA se desarrollan y utilizan de un modo que permita una trazabilidad y explicabilidad adecuadas, y que, al mismo tiempo, haga que las personas sean "
+ },
+ {
+  "concept_id": 91,
+  "sha": "ce9b16f194563d2d660404ca7a0cc069d0d4a5e4f88e6a06d9d7a2b44a5e1d25",
+  "label": "Finalidad en el tratamiento de datos personales",
+  "definition": "El tratamiento de datos personales será el que resulte necesario, adecuado y relevante \nen relación con las finalidades previstas en el aviso de privacidad, para los datos personales sensibles, el res"
+ },
+ {
+  "concept_id": 92,
+  "sha": "d65246355b2adfdd1097c6e159622731af9c1f061c3a28a13daf997e0f21bbb7",
+  "label": "Fingerprinting",
+  "definition": "La Lofoscopia (del griego λόφος-lofio que significa cresta, relieve, saliente,\npromontorio, cima y σκοπέω-skopein que significa observar, ver, estudiar, examinar,\nexplorar), es la ciencia encargada de"
+ },
+ {
+  "concept_id": 93,
+  "sha": "c50a144eba0985c70dd8f1ee3450bf6206fbc4517b6f608b36304753a80750c6",
+  "label": "Firmas digitales",
+  "definition": "Artículo 2. Para los efectos de este Código Nacional de Procedimientos Civiles y Familiares, se entenderá por: (...)\nXXI. Firma electrónica o firma electrónica simple. Los datos en forma electrónica c"
+ },
+ {
+  "concept_id": 94,
+  "sha": "1a593a150c2da8fdc372d3c0444a4a0fa9c3c1d98596f65a00534820c52454bc",
+  "label": "Fuente de acceso público",
+  "definition": "Artículo 3. Para los efectos de esta Ley, se entenderá por:\n...\n\n\nFuente de acceso público: Aquellas bases de datos cuya consulta puede ser realizada por cualquier persona, sin más requisito que, en s"
+ },
+ {
+  "concept_id": 95,
+  "sha": "915a715ce09759351c6fe259b5156d9820a3151d40b8805a593ff6ce963734e9",
+  "label": "Garantías apropiadas para transferencias de datos personales (SCC, BCR, códigos)",
+  "definition": "(...) debe entenderse la expresión «nivel de protección adecuado» en el sentido de que exige que ese tercer país garantice efectivamente, por su legislación interna o sus compromisos internacionales, "
+ },
+ {
+  "concept_id": 96,
+  "sha": "8ef6258bb6ef39242caad83c8d6cfa3f896371423901fc4da9865b027b62a790",
+  "label": "Geolocalización",
+  "definition": "“La geolocalización comprende el tratamiento de datos que permiten determinar la posición geográfica de una persona a través de dispositivos electrónicos. Su relevancia jurídica radica en que conviert"
+ },
+ {
+  "concept_id": 97,
+  "sha": "43f26f9f6a71b88bd2da7cc9f239266c62bb8c337ad320715631ab4aae3a9edc",
+  "label": "Gestión de claves",
+  "definition": "Sistema de gestión de claves significa un sistema para la generación, almacenamiento, distribución, revocación, eliminación, archivado, certificación o aplicación de claves criptográficas."
+ },
+ {
+  "concept_id": 98,
+  "sha": "eb73c8a54bb21dd3ecaef61cbb909d30b884ae8d30e9685ba3eea8111a9149b8",
+  "label": "Gestión de claves (KMS, HSM)",
+  "definition": "La gestión de claves comprende la administración y uso de la generación, registro, certificación, baja, distribución, instalación, almacenamiento, archivo, revocación, derivación y destrucción del mat"
+ },
+ {
+  "concept_id": 99,
+  "sha": "ff02feddd41d2f57b09c79544387de3b9bb073f391bf4ee104f6c247a8cb46e4",
+  "label": "Gestión de quejas ante autoridad / conciliación",
+  "definition": "Un mecanismo de quejas (CM por sus siglas en inglés) es un mecanismo formalizado que brinda a las víctimas y testigos de mala conducta por parte de una organización la oportunidad de denunciar casos, "
+ },
+ {
+  "concept_id": 100,
+  "sha": "57c28b697f9247dc4ef2f2febee89e8741700e350ef3305b6fd6b83e68c17cfc",
+  "label": "Gestión de vulnerabilidades",
+  "definition": "Una capacidad de ISCM que identifica vulnerabilidades [Exposiciones y Vulnerabilidades Comunes (CVEs, por sus siglas en inglés)] en dispositivos que probablemente serán usados por atacantes para compr"
+ },
+ {
+  "concept_id": 101,
+  "sha": "ab4966accabe646a9d863dccd8d261563214e283b55138fbf0adb2d7d11185d0",
+  "label": "Gestión de vulnerabilidades y parches",
+  "definition": "La notificación, identificación, despliegue, instalación y verificación sistemáticas de las revisiones del código del sistema operativo y del software de aplicación."
+ },
+ {
+  "concept_id": 102,
+  "sha": "3bed13eab5c62af1660bc11ddc1868566b197c31de96893b5c1295ef02b935d9",
+  "label": "Gobierno electrónico",
+  "definition": "El gobierno electr&oacute;nico (e-government) es un concepto de gesti&oacute;n que fusiona el empleo adecuado y acentuado de las tecnolog&iacute;as de la informaci&oacute;n y comunicaci&oacute;n, con "
+ },
+ {
+  "concept_id": 103,
+  "sha": "e365cd9c617713a54c6455f9d8998ba16e81e5078585f33a2ddca8f03a3e8593",
+  "label": "Hashing",
+  "definition": "Definición de conceptos\n\nArtículo 2. Para los efectos de las presentes Reglas, se entenderá, en singular o en plural, por:\n\n...\n\nVIII Bis. Huella Digital, a la representación numérica o forma comprimi"
+ },
+ {
+  "concept_id": 104,
+  "sha": "08e9abd1368995f347c5b8f58a1edcbafaca31ae406884757d12992567a3d28e",
+  "label": "Identidad digital descentralizada (DID) y verifiable credentials",
+  "definition": "Artículo 3\nDefiniciones\nA efectos del presente Reglamento, se aplicarán las siguientes definiciones:\n\n1) «identificación electrónica», el proceso de utilizar los datos de identificación de una persona"
+ },
+ {
+  "concept_id": 105,
+  "sha": "58c5bc6f94e12e4306808eed95d6d00fc1cd2081bb922bdfbc15a703af7649a4",
+  "label": "Identificador único / identificadores persistentes",
+  "definition": "Artículo 24. Los documentos electrónicos suscritos con firma electrónica avanzada emitidos por la Administración Pública al ser impresos, contendrán un identificador único y una cadena de caracteres a"
+ },
+ {
+  "concept_id": 106,
+  "sha": "c7475a9485a60c409cf14f7ddb287c3572ac113ac908df101f80daa878c94105",
+  "label": "Indemnización por daños y perjuicios / daño moral",
+  "definition": "Todo hecho del hombre que cause un daño a otro obliga a aquel por cuya culpa ocurrió a repararlo."
+ },
+ {
+  "concept_id": 107,
+  "sha": "3d473e8d29a16569d6b2e42156c392eb05e52c09bad30cac15f308eb70225939",
+  "label": "Indicadores (KPIs) de cumplimiento en tratamiento de datos personales",
+  "definition": "Teniendo en cuenta la naturaleza, el alcance, el contexto y los fines del tratamiento, así como los riesgos de diversa probabilidad y gravedad para los derechos y libertades de las personas físicas, e"
+ },
+ {
+  "concept_id": 108,
+  "sha": "b056550a386fa2213c5f7303a1e897db641090552ed268f4e8ae640776fbf45a",
+  "label": "Inferencia a partir de datos personales",
+  "definition": "En el marco de su actividad, Österreichische Post trató datos que, **mediante extrapolación estadística, la llevaron a inferir una elevada afinidad del demandante en el litigio principal con un determ"
+ },
+ {
+  "concept_id": 109,
+  "sha": "b8fa228806a90d77857b3ad14b46cfeff93884b6ec8dd2ae3e5ba51c76b75781",
+  "label": "Informática jurí­dica",
+  "definition": "La informática jurídica es un espacio cuya elaboración teórica e instrumental está reservada a los expertos en Computación, y al cual los juristas sólo aportan los datos inertes que con buena fortuna "
+ },
+ {
+  "concept_id": 110,
+  "sha": "a7e34dc77cbf62ed2dd902a3b5fa1310edea82c7e7df02512c524a27c238e467",
+  "label": "Infracciones administrativas",
+  "definition": "\"Artículo 6. La infracción administrativa, es el acto u omisión que afecta la integridad y \nlos derechos de las personas, así como las libertades, el orden y la paz pública, \nsancionados por la reglam"
+ },
+ {
+  "concept_id": 111,
+  "sha": "0c09128b6a09bc8a21aef29f629241b5a1af1d11dac559a76c6cb30fc067761e",
+  "label": "Infraestructura bibliotecaria",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXII. Infraestructura bibliotecaria: Espacios f&iacute;sicos e inmuebles dise&ntilde;ados, construidos o adaptados pa"
+ },
+ {
+  "concept_id": 112,
+  "sha": "02ae5070ad5423c14a143db2402a06b0d473b40a88702da865884bd0c3fce814",
+  "label": "Integridad de datos personales",
+  "definition": "Artículo 41. El deber de integridad consiste en que los datos personales no serán alterados de manera no autorizada."
+ },
+ {
+  "concept_id": 113,
+  "sha": "0a380e2d3a97625142260d439acb2166bba2acaea5eaf86285bd46ec273301e9",
+  "label": "Integridad de respaldos / cifrado de backups",
+  "definition": "Se realizarán copias de seguridad que permitan recuperar datos perdidos, accidental o intencionadamente. La periodicidad y los plazos de retención de estas copias de seguridad se determinarán en la no"
+ },
+ {
+  "concept_id": 114,
+  "sha": "54a0217b1582b168dc5c1f3a6f7e761ad73055b45d2554b395926cfe0bf8faf7",
+  "label": "Inteligencia artificial y aprendizaje automático (ML/LLM)",
+  "definition": "«sistema de IA»: un sistema basado en una máquina que está diseñado para funcionar con distintos niveles de autonomía y que puede mostrar capacidad de adaptación tras el despliegue, y que, para objeti"
+ },
+ {
+  "concept_id": 115,
+  "sha": "cd00db5b76170a2e587ebf50de10e4ebbb57ee77bb2f093e4a1d4fdefabe8846",
+  "label": "Interdicción de prueba obtenida con vulneración de derechos fundamentales",
+  "definition": "En todo tipo de procedimiento se respetarán las reglas de la buena fe. No surtirán efecto las pruebas obtenidas, directa o indirectamente, violentando los derechos o libertades fundamentales"
+ },
+ {
+  "concept_id": 116,
+  "sha": "b99b8bfc830ec4a18313f748e0c96455006919ff0cec62da4be2c22e0a40e45b",
+  "label": "Interoperabilidad de datos",
+  "definition": "La Interoperabilidad, al menos en su sentido más estricto, se entiende como “la capacidad de dos o más sistemas o componentes para intercambiar información y utilizar la información intercambiada."
+ },
+ {
+  "concept_id": 117,
+  "sha": "98b400a96cb84215f4ced0b9c9bd7298f44dd36d6fe19b8751bd745eac926369",
+  "label": "Inventario",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXIII. Inventario: Registro en donde son inscritos el mobiliario, equipos y fondos bibliogr&aacute;ficos."
+ },
+ {
+  "concept_id": 118,
+  "sha": "c533e669b7410f5dfe765a899b04d05800921dee8caca0c81bcef6348c424a9d",
+  "label": "Inventario de sistemas que contienen datos personales",
+  "definition": "Por “inventario de tratamientos de datos personales” se entenderá el control documentado que se llevará de los tratamientos que realizan las unidades administrativas, realizado con orden y precisión."
+ },
+ {
+  "concept_id": 119,
+  "sha": "d4ff5909d665ac6d53241f65d852aaa8dc2cda3d191f648847e82d9993461258",
+  "label": "Lealtad en el tratamiento de datos personales",
+  "definition": "El principio de lealtad establece la obligación de tratar los datos personales privilegiando\nla protección de los intereses del titular y la expectativa razonable de privacidad, en los términos establ"
+ },
+ {
+  "concept_id": 120,
+  "sha": "f9b97e7fc406f928347942dc5f4665465c82720c5a82f57d58cd3f9df864af7c",
+  "label": "Legislación informática",
+  "definition": "...&nbsp;la legislaci&oacute;n inform&aacute;tica es un conjunto de reglas jur&iacute;dicas de car&aacute;cter preventivo y correctivo derivadas del uso (fundamentalmente inadecuado) de la inform&aacu"
+ },
+ {
+  "concept_id": 121,
+  "sha": "4a1e8c16a9623653b40b46e3f682afba9fe2b34cbffa51742a4e1685dc50fd61",
+  "label": "Libro",
+  "definition": "Artículo 123. El libro es toda publicación unitaria, no periódica, de carácter literario, artístico, científico, técnico, educativo, informativo o recreativo, impresa en cualquier soporte, cuya edició"
+ },
+ {
+  "concept_id": 122,
+  "sha": "cf076999c1c81c32098ff8232dc397a165cf723f667cff0dcff4dd211d5bb31a",
+  "label": "Licitud en el tratamiento de datos personales",
+  "definition": "Los datos personales deberán recabarse y tratarse de manera lícita conforme a lo previsto por esta Ley y demás disposiciones jurídicas aplicables.\n\nEl responsable no deberá obtener y tratar datos pers"
+ },
+ {
+  "concept_id": 123,
+  "sha": "94e97a5cbd79f5bff2c2fade99d356f976e7ecf9cc99f49e99eca124909875e0",
+  "label": "Limitación del plazo de conservación de datos personales",
+  "definition": "Los datos personales serán mantenidos de forma que se permita la identificación de los interesados durante no más tiempo del necesario para los fines del tratamiento de los datos personales; los datos"
+ },
+ {
+  "concept_id": 124,
+  "sha": "9d3cfad289ed3d457d5e9b70e9ef1b098c6c1d9f12b022c66bd535f0d9aae9dd",
+  "label": "Limitación del tratamiento de datos personales",
+  "definition": "El tratamiento de datos personales deberá limitarse al cumplimiento de las finalidades previstas en el aviso de privacidad, sin embargo, si el responsable pretende tratar los datos para una finalidad "
+ },
+ {
+  "concept_id": 125,
+  "sha": "fecdd803d2a5cc14315a69b316cee5e6622c3c4a91db9502dbec87468f35bb89",
+  "label": "Localización/residencia de datos personales",
+  "definition": "“La localización o residencia de los datos personales se refiere al país o territorio en el que los datos se almacenan físicamente o se encuentran bajo control efectivo. Este elemento es determinante "
+ },
+ {
+  "concept_id": 126,
+  "sha": "4f72ed6fce0c18b1c552e3796b86e1db46f4e64e60238ab131dd84cfee1103aa",
+  "label": "Mapa de flujos de datos personales",
+  "definition": "El mapa de flujos de datos personales constituye un instrumento de compliance que permite visualizar el ciclo completo del dato: origen, recorridos, destinatarios, encargados y transferencias. Su elab"
+ },
+ {
+  "concept_id": 127,
+  "sha": "55e503a8a01195d94699da84502736ec2161d34816742fe99d77ea38d74571c1",
+  "label": "Matrices RACI sobre responsabilidades en tratamientos de datos personales",
+  "definition": "Matriz RACI es una herramienta esencial para especificar las responsabilidades de\nlos distintos roles en cada tarea del proyecto. Esta matriz es crucial para prevenir la superposición de tareas y gara"
+ },
+ {
+  "concept_id": 128,
+  "sha": "af3098c4f53b30cd26d812670489827f185b86ff2e97d2869f7213a1fc855a39",
+  "label": "Matriz de finalidades y bases legales para tratamiento de datos personales",
+  "definition": "Todo tratamiento de datos personales que efectúe el responsable deberá estar justificado por\nfinalidades concretas, lícitas, explícitas y legitimas, relacionadas con las atribuciones que la normativid"
+ },
+ {
+  "concept_id": 129,
+  "sha": "50be703159fa567b9b41daeb8b9ab76b5925547f506e5d49c268dca3cad58ff1",
+  "label": "Matriz de riesgos y controles (privacy risk register) relativa a datos personales",
+  "definition": "El Registro de Riesgos de Datos es un registro integral que describe todos los riesgos potenciales asociados con el manejo de datos de una organización. Es un documento vivo que se actualiza regularme"
+ },
+ {
+  "concept_id": 130,
+  "sha": "5e9221d09b60ebd8991da6983341f5684d1c5be83f5639742ab6b9a3dc2d6935",
+  "label": "Medios electrónicos seguros para solicitudes",
+  "definition": "Medios electrónicos seguros.- Son los medios electrónicos que emplean firmas y certificados digitales emitidos por Prestadores de Servicios de Certificación Digital acreditados, donde el intercambio d"
+ },
+ {
+  "concept_id": 131,
+  "sha": "cad9333fd393f02791acabcaff5800526ed03b68082cc33baa059de9b476d175",
+  "label": "Metadatos",
+  "definition": "Conjunto de datos que describen el contexto, contenido y estructura de los documentos de archivos y su administración, a través del tiempo, y que sirven para identificarlos, facilitar su búsqueda, adm"
+ },
+ {
+  "concept_id": 132,
+  "sha": "ff534132fc3a8803bf1d4d2734dfde1848201e8983a560e9fadf0a4dbdaa6e9d",
+  "label": "Minimización de datos personales",
+  "definition": "Personal data shall be adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed"
+ },
+ {
+  "concept_id": 133,
+  "sha": "3cb83fbc1a7bd23cd27a632d8a5d6c2cb1d6b8fbce1133dfbaea3563fbcaa6d7",
+  "label": "Modelado de amenazas / threat modeling",
+  "definition": "Medidas de seguridad técnicas (análoga al término): Conjunto de acciones y mecanismos que se valen de la tecnología relacionada con hardware y software para proteger el entorno digital de los datos pe"
+ },
+ {
+  "concept_id": 134,
+  "sha": "deafc22acc02a50df17b184eb0b63fdb8dc2fa21e83a58c036e98efa56dc0ba2",
+  "label": "Monitorización laboral",
+  "definition": "Los mecanismos, sistemas operativos y cualquier tecnología utilizada para supervisar el teletrabajo deberán ser proporcionales a su objetivo, garantizando el derecho a la intimidad de las personas tra"
+ },
+ {
+  "concept_id": 135,
+  "sha": "f7035900f2aebbd8097a42fb15a71cc71463134063a1842e8611bc35ec5bcdc3",
+  "label": "Multas y medidas correctivas",
+  "definition": "Artículo 18. Todo responsable deberá establecer y mantener medidas de seguridad administrativas, técnicas y físicas que permitan proteger los datos personales contra daño, pérdida, alteración, destruc"
+ },
+ {
+  "concept_id": 136,
+  "sha": "0c0065888bcb58414d0801f55b5b3020ca35a55cc274fa5a6fefba4d0efca15e",
+  "label": "Necesidad en el tratamiento de datos personales",
+  "definition": "“para obligar a una persona a proporcionar datos personales era necesario que el legislador haya determinado con claridad, en forma precisa y adecuada su finalidad, y que las informaciones sean adecua"
+ },
+ {
+  "concept_id": 137,
+  "sha": "0bd2a340acfc44dcd5660ab8954b800f00f4c9e0dc5840633978ee3c3695183c",
+  "label": "Negativa fundada y motivada",
+  "definition": "(Particulares) Artículo 33. Las causas en las que el ejercicio de los derechos ARCO no serán procedentes y por tanto el responsable podrá negar los mismos son:\n\nI. Cuando la persona titular o el repre"
+ },
+ {
+  "concept_id": 138,
+  "sha": "2765f367be41ce471f89a4e265845fead119f71eb0b962c53fcc3592e43e7384",
+  "label": "No discriminación en el uso de datos personales",
+  "definition": "Principio de no discriminación: sin perjuicio de los casos susceptibles de excepción, no deben ser recogidos datos que puedan dar origen a una discriminación ilegal o arbitraria, incluida la informaci"
+ },
+ {
+  "concept_id": 139,
+  "sha": "13e138fa582820afbfd5b89d2ae417d4be787a8e5e31b77b254bebf528d903ed",
+  "label": "Normas corporativas vinculantes (BCR) para datos personales",
+  "definition": "Artículo 47 del RGPD Reglas corporativas vinculantes: \n\n1. La autoridad supervisora ​​competente aprobará las normas corporativas vinculantes de conformidad con el mecanismo de coherencia establecido "
+ },
+ {
+  "concept_id": 140,
+  "sha": "bc1f65396f505e70882d9d03925793f1288abf966f4ea691ad8ab6730b27061a",
+  "label": "Obtención del consentimiento",
+  "definition": "Artículo 2, F.IV de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares: Consentimiento: Manifestación de la voluntad libre, específica e informada de la persona titular d"
+ },
+ {
+  "concept_id": 141,
+  "sha": "b8d9eea835ffa7daa963a28b4e9cdbe253dcb8f3d34d06aec1d21e568ef6f725",
+  "label": "Obtención o recabación de datos personales que se hace de manera indirecta",
+  "definition": "En caso que la obtención o recabación de datos personales se haya hecho de manera indirecta, el tratamiento de datos personales se hará lícito cuando el Responsable tome las medidas necesarias para in"
+ },
+ {
+  "concept_id": 142,
+  "sha": "9c5bbec595fa01898d1a7405335a6ed71b0306605a1b98f057bdd5e935d6fd1b",
+  "label": "Oficial de seguridad de la información (CISO)",
+  "definition": "Oficial de Seguridad de la Información El Oficial de Seguridad de la Información (OSI) [10], es un rol que en general es muy reciente en las organizaciones de Chile (muy pocas lo tienen) y corresponde"
+ },
+ {
+  "concept_id": 143,
+  "sha": "0e3c79c2318707e5b0561191ed9741d5aba5107202c7e699c79df8f9ced6bed8",
+  "label": "Oposición al tratamiento de datos personales",
+  "definition": "La persona titular tendrá derecho en todo momento y por causa legítima a oponerse al \ntratamiento de sus datos o exigir que se cese en el mismo..."
+ },
+ {
+  "concept_id": 144,
+  "sha": "7a8f85b1158d9d1a7d3c0efcbc056bd357cf3027ad7b198938a8e99acd4e0a7b",
+  "label": "Perfilado / elaboración de perfiles (profiling)",
+  "definition": "Art. 4.4.- Toda forma de tratamiento automatizado de datos personales consistente en utilizar datos personales para evaluar determinados aspectos personales de una persona física, en particular para a"
+ },
+ {
+  "concept_id": 145,
+  "sha": "645013ce700143d46f40035f816c209b2c43b2507fe5197481d9f17f555fd824",
+  "label": "Plan de respuesta a incidentes de datos personales",
+  "definition": "Medida de seguridad que permite establecer un plan para manejar, monitorear, reportar y responder a incidentes de seguridad."
+ },
+ {
+  "concept_id": 146,
+  "sha": "9d264621a43f4dea790325967e10ee118afe2d7008ba1f528b55923df6df0771",
+  "label": "Plan de respuesta a incidentes de datos personales.",
+  "definition": "Procedimientos para la identificación, contención, mitigación y notificación de incidentes de seguridad, en conformidad con los requisitos de la ANPD."
+ },
+ {
+  "concept_id": 147,
+  "sha": "6b52dddfaa92e2a7440b8e2770f4ed8fd875360791ad3e0d992ac0a5240273cd",
+  "label": "Planes de formación y concienciación en materia de datos personales",
+  "definition": "Artículo 61. A fin de establecer y mantener la seguridad de los datos personales, el responsable deberá considerar las siguientes acciones: VIII. Capacitar al personal que efectúe el tratamiento, y"
+ },
+ {
+  "concept_id": 148,
+  "sha": "922df5252af5c951f4de27a8f79f5bcef0d5647464e67cda663f1a68117891c7",
+  "label": "Plazos de respuesta a derechos ARCO",
+  "definition": "El responsable comunicará a la persona titular, en un plazo máximo de veinte días, contados desde la fecha en que se recibió la solicitud para el ejercicio de los derechos ARCO, la determinación adopt"
+ },
+ {
+  "concept_id": 149,
+  "sha": "d8113024f3dad96aaa5c955913698545f4f214478de9c9c077e858b01a789a66",
+  "label": "Política de cookies y consentimiento",
+  "definition": "Artículo 3 Fracción VIII. Consentimiento: Manifestación de la voluntad libre, específica e informada de la persona titular de los datos mediante la cual se efectúa el tratamiento de los mismos;"
+ },
+ {
+  "concept_id": 150,
+  "sha": "64671ac07d3f97b98a01755f9b0a06e19f59015af7002f9d56672c640a535ed2",
+  "label": "Política de escritorio limpio para protección de datos personales",
+  "definition": "To remove belongings: Addressed clearing theworkstation from personal and work-related belong-ings when finished, i.e. clean desk policy. Specifically,the rule addressed the duration for which the des"
+ },
+ {
+  "concept_id": 151,
+  "sha": "92151f5c3b2c6881fc574ddf2f9ad87ceb672479f296cb839dafbeffe87010a2",
+  "label": "Política interna de privacidad sobre datos personales",
+  "definition": "Datos personales: Cualquier información concerniente a una persona identificada o identificable. Se considera que una persona es identificable cuando su identidad pueda determinarse directa o indirect"
+ },
+ {
+  "concept_id": 152,
+  "sha": "a7fe0660ada927bb88bb9e82b6f3b8844f882d0e3a366657b53f668e9cf359cd",
+  "label": "Políticas de conservación y destrucción de datos personales (retention schedule)",
+  "definition": "La retención de datos es la práctica de almacenar documentos, registros y diversos tipos de datos durante un período específico. Por otro lado, la destrucción de datos es el proceso de clasificar y tr"
+ },
+ {
+  "concept_id": 153,
+  "sha": "f4d1d1b071b62e469e0e5964b8747ed7733d04f9ca46910bb79d95a0f416a356",
+  "label": "Portabilidad de datos personales",
+  "definition": "Portabilidad de datos personales: Prerrogativa del titular a que se refiere el artículo 57 de la Ley General o los que correspondan en las legislaciones estatales en la materia;"
+ },
+ {
+  "concept_id": 154,
+  "sha": "e4b4afb89cf54fd35d193b37eabb36a52c9f7d2810d01704edce8949558bf551",
+  "label": "Privacidad desde el diseño aplicado a datos personales",
+  "definition": "“En el diseño y gestión de trámites, servicios y demás actos jurídicos y administrativos digitales se adoptan las medidas preventivas de tipo tecnológico, organizacional, humano y procedimental que ga"
+ },
+ {
+  "concept_id": 155,
+  "sha": "c6a92217b983b4bc7e8567a31344c71c777f7081b5145380bb34f2b78e07e821",
+  "label": "Privacidad diferencial (differential privacy)",
+  "definition": "La privacidad diferencial es una definición matemáticamente rigurosa de la privacidad, donde las estadísticas de la población general están disponibles, mientras que la información a nivel individual "
+ },
+ {
+  "concept_id": 156,
+  "sha": "ccbc5227e7d6faf314738137e784c2194a5df893f929c7272e36c0a13a6b2763",
+  "label": "Privacidad por defecto aplicado a datos personales",
+  "definition": "\"El responsable del tratamiento aplicará las medidas técnicas у organizativas apropiadas para garantizar que, por defecto, solo sean objeto de tratamiento los datos personales que sean necesarios para"
+ },
+ {
+  "concept_id": 157,
+  "sha": "6f67284fe15eebb44fa1cc67d82932753a327ce154f03064cd45068e93872e8f",
+  "label": "Privacy champion en unidades de negocio que manejan datos personales",
+  "definition": "El BPC es un rol que parte de un/a empleado/a de la empresa, cuya misión es colaborar con la oficina de privacidad en el mantenimiento del programa de privacidad, así como en la creación de una cultur"
+ },
+ {
+  "concept_id": 158,
+  "sha": "0d2f3a188195399c5ae3ce6357662069b376fabdb3f2be3bc5e40ecc6898067d",
+  "label": "Procedimientos ARCO para datos personales (formatos y protocolos)",
+  "definition": "El procedimiento ARCO es el proceso administrativo que garantiza al titular la posibilidad de conocer, corregir, cancelar u oponerse al tratamiento de su información mediante una solicitud formal y pl"
+ },
+ {
+  "concept_id": 159,
+  "sha": "6969442400c7d2dfc458c34d9a9f34e64e2b9a807949988690e4b6f5a7eb4836",
+  "label": "Programa de auditorías sobre tratamiento de datos personales",
+  "definition": "El sistema de gestión de riesgos para la protección de datos tiene como finalidad última cumplir y demostrar el cumplimiento de la diligencia debida. Por esa razón sería deseable que fuera verifi"
+ },
+ {
+  "concept_id": 160,
+  "sha": "d196175633d13254e58171bfe2d394c085c99e5577e87ab4fa25b6888b12c48b",
+  "label": "Programa de formación sobre tratamiento de datos personales",
+  "definition": "Programa de Capacitación en Protección de Datos Personales, específico para la CONANP, con la finalidad de que todos y cada uno de las personas servidoras públicas involucradas en el tratamiento de da"
+ },
+ {
+  "concept_id": 161,
+  "sha": "c5e44c97709d3badfdd3f2587291e635bcebf885f4130e44fdd6691421109adb",
+  "label": "Programa integral de privacidad para protección de datos personales",
+  "definition": "Sistema informático para materializar un Sistema de Gestión para la Protección de los Datos Personales (SG–PDP) que permite a las áreas/órganos emprender acciones y consultar insumos en materia de pro"
+ },
+ {
+  "concept_id": 162,
+  "sha": "b05cedc8c67614fb6ac56eeb9331eab45a0d015b3a86452fd05a25fafa887ccb",
+  "label": "Proporcionalidad en el tratamiento de datos personales",
+  "definition": "Los principios de protección de datos personales constituyen el conjunto de reglas fundamentales que deben observar los responsables para el tratamiento adecuado de los datos personales, tales como la"
+ },
+ {
+  "concept_id": 163,
+  "sha": "ba72dc529a8ce6f5802ba220b2fbcb0b9024a82549736271e7a46691740fb9b6",
+  "label": "Proveedor de servicios en la nube",
+  "definition": "El proveedor de servicios en la nube es la entidad que pone a disposición del usuario capacidades informáticas —como almacenamiento, infraestructura o aplicaciones— mediante servicios remotos accesibl"
+ },
+ {
+  "concept_id": 164,
+  "sha": "5d3cc9505a39cdb8f165b5e648a5888977bfa9ae3323c564a2441370334a8798",
+  "label": "Prueba de balance para interés legítimo en tratamiento de datos personales",
+  "definition": "1. El tratamiento solo será lícito si se cumple al menos una de las siguientes condiciones:\n\n(a)\n\nel interesado dio su consentimiento para el tratamiento de sus datos personales para uno o varios fine"
+ },
+ {
+  "concept_id": 165,
+  "sha": "b8da30c85dc9083787871bf0b602302ad763b04939c793ccf119566f7fc0972b",
+  "label": "Prueba de daño",
+  "definition": "Segundo. Para efectos de los presentes Lineamientos Generales, se entenderá por:Prueba de daño: La argumentación fundada y motivada que deben realizar los sujetos obligados tendiente a acreditar que l"
+ },
+ {
+  "concept_id": 166,
+  "sha": "0785e31e6f8d05877db555d31f96b812b520cfe23d63f1ec1f68db2bb436fe98",
+  "label": "Prueba de interés púbico",
+  "definition": "Segundo. Para efectos de los presentes Lineamientos Generales, se entenderá por:\r\nPrueba de interés público: La argumentación y fundamentación realizada por los organismos garantes, mediante un ejerci"
+ },
+ {
+  "concept_id": 167,
+  "sha": "631db327cc72acd85069a2c817e67ab078696eca1260bff246a6d4350e4307c5",
+  "label": "Prueba ilícita por violación de datos personales",
+  "definition": "Fuentes de acceso público: Aquellas bases de datos, sistemas o archivos que por disposición de ley puedan ser consultadas públicamente cuando no exista impedimento por una norma limitativa y sin más e"
+ },
+ {
+  "concept_id": 168,
+  "sha": "da3091100b195f46c90c15c09cea2112cc88d57eef3e8570e92ae4a16dd36b90",
+  "label": "Pruebas de penetración y hardening",
+  "definition": "Las pruebas de penetración son un elemento de seguridad de TIC para tomar medidas preventivas que permiten la detección proactiva y remediación de vulnerabilidades tecnológicas.\nA través de metodologí"
+ },
+ {
+  "concept_id": 169,
+  "sha": "d4c2a7e14f2587ac3ddc07488081e6697efe5b855891925b7143e79c69962d14",
+  "label": "Publicación electrónica",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXVI. Publicaci&oacute;n electr&oacute;nica: Toda informaci&oacute;n unitaria, no peri&oacute;dica, de car&aacute;cte"
+ },
+ {
+  "concept_id": 170,
+  "sha": "51705a0088e22bc8d865cd4c99442a1e22726edd8cdaffa8704b594ee34d91d1",
+  "label": "Publicación periódica",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXVII. Publicaci&oacute;n peri&oacute;dica: Toda publicaci&oacute;n que se edita en forma continua con una periodicid"
+ },
+ {
+  "concept_id": 171,
+  "sha": "685b35eea1c9b0c73c9cee79172b3595a55c44b4f67bbd76fcba0d509d962fb0",
+  "label": "Publicidad conductual",
+  "definition": "(Ley Particulares) Artículo 2. Para los efectos de esta Ley, se entenderá por:\n\nXIX. Tratamiento: Cualquier operación o conjunto de operaciones efectuadas mediante procedimientos manuales o automatiza"
+ },
+ {
+  "concept_id": 172,
+  "sha": "fbd4ff9173c5972e6e921d563d62f529de9183ce7ca73b4bf5beb8735c28636b",
+  "label": "Real-Time Bidding",
+  "definition": "RTB is a form of programmatic advertising, where advertising placements are determined by algorithmic systems, rather than in human-mediated ways, such as through traditional negotiation and contracts"
+ },
+ {
+  "concept_id": 173,
+  "sha": "94d5e2b1de9a3c8ac4ac0bb58eccc14b24956d56d71345ea71e2adc9df61999f",
+  "label": "Reconocimiento facia",
+  "definition": "El reconocimiento facial es una de las técnicas utilizadas por los diferentes sistemas biométricos, el cual permite verificar o identificar a una persona mediante los datos biométricos de su rostro, l"
+ },
+ {
+  "concept_id": 174,
+  "sha": "189528619e311810e208a0306cb4c2e21e98f878bdd90eac66cff9f35bd7b22b",
+  "label": "Reconocimiento facial",
+  "definition": "Se entiende como el reconocimiento automatizado de individuos basado en sus características conductuales o biológicas, como el iris, la marcha, las huellas dactilares o la topografía facial"
+ },
+ {
+  "concept_id": 175,
+  "sha": "4f5d48100db961e07bda72d7401106266b3227c0a3c083bae2105c6a1f388c19",
+  "label": "Recopilación / obtención de datos personales",
+  "definition": "Tratamiento: La obtención, uso, divulgación o almacenamiento de datos personales, por cualquier medio. El uso abarca cualquier acción de acceso, manejo, aprovechamiento, transferencia o disposición de"
+ },
+ {
+  "concept_id": 176,
+  "sha": "da1ff211409ae7323d1c6d521ca86b31bab9285644a5aa38064e8583a34cf05e",
+  "label": "Rectificación de datos personales",
+  "definition": "Es la facultad de solicitar a la SFP la corrección de los datos personales en su posesión, cuando éstos sean inexactos o incompletos o no se encuentren actualizados."
+ },
+ {
+  "concept_id": 177,
+  "sha": "97cff3a84cae08f3b82bb86018986fc7d4a8c1722aa24217d53bceb8c730649d",
+  "label": "Red Nacional de Bibliotecas Públicas",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXX. Red Nacional de Bibliotecas P&uacute;blicas: Conjunto de bibliotecas de los tres &oacute;rdenes de gobierno arti"
+ },
+ {
+  "concept_id": 178,
+  "sha": "aa3185163e48f75384797ced1c2bdf7c86ab034f060366d9591fd1f66f786c3e",
+  "label": "Registro Público",
+  "definition": "Segundo. Para efectos de los presentes Lineamientos Generales, se entenderá por:\r\nRegistros Públicos: Los organismos de naturaleza pública que tienen como función, la inscripción de determinados actos"
+ },
+ {
+  "concept_id": 179,
+  "sha": "80999c0e0001b4bdf817e16d71ede50e628f2d1f9fda4f11d85a33a5bcf5369a",
+  "label": "Registro de actividades de tratamiento de datos personales (RoPA)",
+  "definition": "Todo conjunto de operaciones estructuradas sobre datos personales o conjuntos de datos personales, accesibles con arreglo a criterios determinados, ya sea centralizado, descentralizado o repartido de "
+ },
+ {
+  "concept_id": 180,
+  "sha": "e562c71f6d3c00789e07b554882fa08c06376e675f69ecf9c30d6d6d91eac91e",
+  "label": "Registro de datos personales",
+  "definition": "Recolección y almacenamiento de cualquier información concerniente a una persona identificada o identificable. Se considera que una persona es identificable cuando su identidad pueda determinarse dire"
+ },
+ {
+  "concept_id": 181,
+  "sha": "6e5d5bb185ad46539bf4773addbb091d33bdb48c4694dd5c4e9e9b13241cb7e1",
+  "label": "Registro y bitácora de incidentes de seguridad de datos personales",
+  "definition": "instrumento interno de gestión de riesgos mediante el cual el responsable documenta, de forma estructurada y continua, todos los incidentes o brechas de seguridad que afecten datos personales, haciend"
+ },
+ {
+  "concept_id": 182,
+  "sha": "ce517a23e469d6b1eb553914b54ceca6e6ede08d948b7e0dfba18dd45af56de8",
+  "label": "Registro y monitoreo (logging, SIEM)",
+  "definition": "La gestión de eventos e información de seguridad, o SIEM, es una solución de seguridad que ayuda a las organizaciones a reconocer y abordar posibles amenazas y vulnerabilidades de seguridad antes de t"
+ },
+ {
+  "concept_id": 183,
+  "sha": "72c3c3b79c69aea6445f854bc4564610012fe56f6b32cf649388c2f0fc880ae7",
+  "label": "Reidentificación / riesgo de reidentificación",
+  "definition": "The ability for an interested adversary to use reasonable effort to match details in the de-identified dataset to distinct persons sufficiently to contact them."
+ },
+ {
+  "concept_id": 184,
+  "sha": "471504fe8d17e2cfa633ee2c97d89fe3b22fffbc5368c05323828246910ea68c",
+  "label": "Remisión de datos personales a encargados y subencargados",
+  "definition": "Comunicación de datos personales que el responsable proporciona a un encargado, y que este, en su caso, puede poner a disposición de subencargados, para su tratamiento por cuenta del propio responsabl"
+ },
+ {
+  "concept_id": 185,
+  "sha": "dec9c4de030550255444df0d950d397aa8ad102ab6069840f19257b512758482",
+  "label": "Representante del responsable para datos personales en jurisdicción extranjera",
+  "definition": "persona física o jurídica establecida en la Unión que, habiendo sido designada por escrito por el responsable o el encargado del tratamiento con arreglo al artículo 27, represente al responsable o al "
+ },
+ {
+  "concept_id": 186,
+  "sha": "cd1bab661c4c7baf1635ea773fc40a8d8b858d67c32dd0a5fa7b0e366df233dc",
+  "label": "Responsabilidad proactiva (accountability) en materia de datos personales",
+  "definition": "Doctrina: “Principio de responsabilidad demostrada (Accountability Principle): un responsable del tratamiento de datos personales debe poder demostrar el cumplimiento efectivo de los principios arriba"
+ },
+ {
+  "concept_id": 187,
+  "sha": "8feba207ac92e20ecbe38d47499634684c6656a172095e1f27bec42d91aa434d",
+  "label": "Responsable del tratamiento de datos personales (rol)",
+  "definition": "Responsable: Aquellos sujetos regulados a que se refiere la fracción XVI entendiéndose por éstos como: aquellas personas físicas o morales de carácter privado que llevan a cabo el tratamiento de datos"
+ },
+ {
+  "concept_id": 188,
+  "sha": "78d011129c4157e074c5339be8023e8ea9650e273753d5a329f22a510d4a1f9a",
+  "label": "Restricción del tratamiento de datos personales",
+  "definition": "La persona titular de los datos tendrá derecho a obtener del responsable la restricción del tratamiento cuando se aplique alguno de los siguientes supuestos:\n\nImpugnación de la exactitud: Cuando la ex"
+ },
+ {
+  "concept_id": 189,
+  "sha": "154f8c9592fa22fd3baa1f974f098df45670dd4286459fab08cb7f9347f96f3f",
+  "label": "Retención de datos",
+  "definition": "La retención de datos es una parte importante, pero a menudo pasada por alto, del ciclo de vida de los datos. Los datos que se almacenan durante demasiado tiempo pueden generar problemas de seguridad,"
+ },
+ {
+  "concept_id": 190,
+  "sha": "4e55033bd137621a43acd58a284f857bb57d9ec255cec2031a872283c3c034cc",
+  "label": "Revocación del consentimiento al tratamiento de datos personales",
+  "definition": "Revoking the right to hold might be implemented by marking a particular record as no\nlonger “being live” or may require the deletion of records and, in extreme cases, it might require deleting data fr"
+ },
+ {
+  "concept_id": 191,
+  "sha": "bade8d107bed23cc80f23c47d940db0ea444e0992db6c9c81eec67fe1037d995",
+  "label": "Scraping de datos personales (raspado de datos personales)",
+  "definition": "Extraer datos en Internet y almacenarlos en una base de datos. El método de extracción puede ser manual (el tradicional \"copy-paste\") o automatizado (a través de tecnologías como \"crawlers\" y \"parsers"
+ },
+ {
+  "concept_id": 192,
+  "sha": "3aa3bc144c368e84b2cd25fb66eaa3fbe7a090b567b7565f6fd994d79bb8ef98",
+  "label": "Segmentación de datos personales",
+  "definition": "División de características similares la cual permite una mayor organización de los grupos de consumidores que poseen dichas características."
+ },
+ {
+  "concept_id": 193,
+  "sha": "df46a0ce85643e76313878d2f7c22ae6fdc68dcb8f6c9347bbae78f6710fc5bb",
+  "label": "Segregación de funciones / separación de ambientes",
+  "definition": "Segregación de funciones\nLa Administración debe dividir o segregar las atribuciones y funciones principales entre los diferentes servidores públicos para reducir el riesgo de error, mal uso, corrupció"
+ },
+ {
+  "concept_id": 194,
+  "sha": "3f4c9d77e0dfa5d2a1a31d6eae866d222c0d24492612fae0c88d057acc3cb126",
+  "label": "Seguridad de endpoints y moviles",
+  "definition": "La seguridad de endpoint se centra en proteger dispositivos como ordenadores portátiles, teléfonos inteligentes, tabletas y equipos IoT frente a amenazas cibernéticas, ataques y accesos no autorizados"
+ },
+ {
+  "concept_id": 195,
+  "sha": "da6c7dd619fa4a4d5724f06939315f45c7c928f39a3df5b7b677370c95c72b9c",
+  "label": "Seguridad de endpoints y móviles",
+  "definition": "Endpoints include a multitude of additional digital devices from laptops, tablets and mobile phones through to network printers, IoT devices and point-of-sale systems.\nSecuring this ever-expanding por"
+ },
+ {
+  "concept_id": 196,
+  "sha": "6c0a21c5e65253553be25757a4648deeea08551952fb3f998f7da22f2af9a3e1",
+  "label": "Seguridad de la información ( relacionado con datos)",
+  "definition": "¿Qué es la seguridad física? Es la aplicación de barreras físicas y procedimientos de control, como medidas de prevención y contramedidas ante amenazas a los recursos e información confidencial"
+ },
+ {
+  "concept_id": 197,
+  "sha": "4fba298cc3e23292908b8c015332a13632c71399bcf5080b922acb7869f47c89",
+  "label": "Seguridad fisica / control de acceso fisco",
+  "definition": "Por definición de seguridad física, dentro de la seguridad informática hace referencia a las barreras físicas y mecanismos de control en el entorno de un sistema informático, para proteger el hardware"
+ },
+ {
+  "concept_id": 198,
+  "sha": "613133b58424be5aab147cf94bb5735bbc350649e7254da7df8499472920d42b",
+  "label": "Seguridad física/ control de acceso fisico",
+  "definition": "La seguridad física es aquella encaminada a proteger a las personas, unidades, material y equipos e información contra cualquier tipo de acción antisocial."
+ },
+ {
+  "concept_id": 199,
+  "sha": "cd19329b6c250cb1dd67a2401eb6a840864e4f60d5fe46a6fdc682c6b8113d98",
+  "label": "Seguridad por diseño",
+  "definition": "Privacy by Default seeks to deliver the maximum degree of privacy by ensuring that personal data are automatically protected in any given IT system or business practice. If an individual does nothing,"
+ },
+ {
+  "concept_id": 200,
+  "sha": "70aa0c9a2c9fd6ac45d0bea9a298fa4772b44312d74562c83fac2b24c5779762",
+  "label": "Seguridad por diseño /seguridad por defensa",
+  "definition": "Es el conjunto de técnicas y procedimientos que tienen por objeto evitar, eliminar o minimizar los riesgos que pueden conducir a la materialización de accidentes con ocasión del trabajo"
+ },
+ {
+  "concept_id": 201,
+  "sha": "70cf2427fbf6f28e874b48651898554cc6a1eac63d8d54386c3161cdefc0a6aa",
+  "label": "Seguridad por diseño: seguridad por defecto",
+  "definition": "Con independencia del tipo de sistema en el que se encuentren los datos personales o el tipo de tratamiento que se efectúe, el responsable deberá establecer y mantener las medidas de seguridad de cará"
+ },
+ {
+  "concept_id": 202,
+  "sha": "482b2009fae15c1cc7632aae2db0fd8a2ca0be7db8ccb0a7e4351a369d8a645a",
+  "label": "Servicios bibliotecarios",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXXII. Servicios bibliotecarios: Conjunto de actividades desarrolladas en una biblioteca, con el fin de facilitar y p"
+ },
+ {
+  "concept_id": 203,
+  "sha": "d405496c9f7d8cc11245d81961aedc85ac762595536a295810efc0e81ac1a6f6",
+  "label": "Sesgos algorítmicos",
+  "definition": "Estos ejemplos ilustran un fenómeno conocido como «sesgo algorítmico»: sistemas cuyas predicciones benefician sistemáticamente a un grupo de individuos frente a otro, resultando así injustas o desigua"
+ },
+ {
+  "concept_id": 204,
+  "sha": "a5f093d846fd988c719492c894e6bb5635c2f140d514dad162252b998e2fc377",
+  "label": "Sistema Nacional de Bibliotecas",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXXIV. Sistema Nacional de Bibliotecas: Conjunto de bibliotecas de los sectores p&uacute;blico, social y privado que,"
+ },
+ {
+  "concept_id": 205,
+  "sha": "18843564b0842569a157e7edc7d2518019270db2bb45690a775c91c57b5a1ad7",
+  "label": "Sitio web",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXXV. Sitio web: Punto de acceso electr&oacute;nico formado por una o varias p&aacute;ginas electr&oacute;nicas agrup"
+ },
+ {
+  "concept_id": 206,
+  "sha": "e3f5d831ecfd7bb63133d2dff50b0db35b324d918fc47e85be49e7d1bd4f1c50",
+  "label": "Soporte no tangible",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXXVI. Soporte no tangible: Soporte virtual de una obra o contenido difundidos a trav&eacute;s de redes electr&oacute"
+ },
+ {
+  "concept_id": 207,
+  "sha": "773cae4de9d258037affb3e2dadd9f906e95ec9cc599acf24b2c82f09e9136d2",
+  "label": "Subencargado del tratamiento de datos personales",
+  "definition": "Cuando un encargado recurra a otro encargado para llevar a cabo actividades específicas de tratamiento por cuenta del responsable, deberán imponerse a ese otro encargado, mediante un contrato u otro a"
+ },
+ {
+  "concept_id": 208,
+  "sha": "535bcb4eab3c8bc6bcb29bf654d1eac70a761419a9934624c1b7404469d73d83",
+  "label": "Subprocesamiento en la cadena de tratamiento de datos personales",
+  "definition": "Artículo 61.\nEl encargado podrá, a su vez, subcontratar servicios que impliquen el tratamiento de datos personales por cuenta del responsable, siempre y cuando medie la autorización expresa de este úl"
+ },
+ {
+  "concept_id": 209,
+  "sha": "911d42eb1c812c18c316060f1ed4d7c2780faee1313596b212000a369f3e3e86",
+  "label": "Subsidiariedad en el tratamiento de datos personales",
+  "definition": "\"En cualquier caso, primero debe evaluarse si el tratamiento para estos fines es necesario y si la aplicación efectiva cumple los principios de proporcionalidad y subsidiariedad\" Aplicado a la geoloca"
+ },
+ {
+  "concept_id": 210,
+  "sha": "42e61cbca01496d06a8b39aac9010394e5a16d7275e379b43da9e5f489e14bee",
+  "label": "Supresión de datos personales (derecho al olvido)",
+  "definition": "\"El interesado tendrá derecho a obtener sin dilación indebida del responsable del tratamiento la supresión de los datos personales que le conciernan, el cual estará obligado a suprimir sin dilación in"
+ },
+ {
+  "concept_id": 211,
+  "sha": "54e64a45bb0f3bc6bf6a329c907d8ea1f37d1e1273aaf7328817ec61186986c9",
+  "label": "Supresión definitiva de datos personales",
+  "definition": "La cancelación de datos personales dará lugar a un periodo de bloqueo tras el cual se procederá a la supresión del dato, el responsable podrá conservarlos exclusivamente para efectos de las\nresponsabi"
+ },
+ {
+  "concept_id": 212,
+  "sha": "25504d442ac52d07bfe05c075383028b546ff4e2276602e6a030dc1992e9921a",
+  "label": "Telemetría",
+  "definition": "Telemetría. La técnica de las comunicaciones que permite realizar en lugares distantes, mediciones y obtención de información; regularmente utiliza transmisión inalámbrica de información que, ayuda a "
+ },
+ {
+  "concept_id": 213,
+  "sha": "8d019d40b6a588ea9262d92f899ab5c5da58ced0887f0e4f8698a3c53a5a5b79",
+  "label": "Tercero / destinatario de datos",
+  "definition": "Tercero: Persona física o moral, nacional o extranjera, distinta de la persona titular o del responsable de los datos;"
+ },
+ {
+  "concept_id": 214,
+  "sha": "48fdcb0d50826f876d9487d31e03124846b735f756914df7b6aa2cb70c4a68c9",
+  "label": "Testar",
+  "definition": "Segundo. Para efectos de los presentes Lineamientos Generales, se entenderá por:XVII.   Testar: La omisión o supresión de la información clasificada como reservada o confidencial, empleando sistemas o"
+ },
+ {
+  "concept_id": 215,
+  "sha": "080cdccd60d675f3429888145f0899167997719bd99148b785d34f217566ea2a",
+  "label": "Titular de los datos",
+  "definition": "Titular: Persona a quien corresponden los datos personales"
+ },
+ {
+  "concept_id": 216,
+  "sha": "2cd43a678bfaf749a38f36e1f961153cf025d1dbc405d1b933b4cbfb9e235861",
+  "label": "Transferencia",
+  "definition": "Incluye los egresos en favor de personas o empresas que corresponden a transacciones que no suponen una contraprestación en bienes o servicios, por ejemplo: pensiones, gratificaciones, subsidios, apor"
+ },
+ {
+  "concept_id": 217,
+  "sha": "9f38e3f3ed29eb4242d24d41af711fea16dbcc5d48695b72b6bae4b64652b457",
+  "label": "Transferencia de datos / remisión de datos",
+  "definition": "Transferencia: Toda comunicación de datos personales dentro o fuera del territorio\nmexicano, realizada a persona distinta de la titular, del responsable o de la persona\nencargada del tratamiento."
+ },
+ {
+  "concept_id": 218,
+  "sha": "b29d60a87a201bcc12ae38facc0618756369ad113564e98fbe74c0334719799e",
+  "label": "Transferencia ulterior de datos",
+  "definition": "Las transferencias posteriores son transferencias sucesivas de datos personales desde los responsables del tratamiento, los encargados del tratamiento u otros destinatarios en el tercer país o la orga"
+ },
+ {
+  "concept_id": 219,
+  "sha": "2623331ba379b4de1fb292bbae46b3278825eea305ee7d8143694ef933c355ac",
+  "label": "Transferencias y flujos internacionales",
+  "definition": "...una declaración de adecuación supone reconocer que en otros países los datos personales tendrán una protección similar a la que reciben en la Unión Europea, por tanto, puede establecerse una libre "
+ },
+ {
+  "concept_id": 220,
+  "sha": "8c7c94e39c513c295295f5c21c51524c7867aed55afa995c052a0e390d5580e0",
+  "label": "Transparencia en el tratamiento de datos personales",
+  "definition": "(a) tratados de manera lícita, leal y transparente en relación con el interesado («licitud, lealtad y transparencia»);"
+ },
+ {
+  "concept_id": 221,
+  "sha": "b6de21264f2ba6f0a6b7694853e218d8f40015ed3038d10ba55224b665560443",
+  "label": "Tratamiento",
+  "definition": "Art&iacute;culo 2. Para los efectos de esta Ley, se entender&aacute; por:\r\n\r\n...\r\n\r\nXIX. Tratamiento: Cualquier operaci&oacute;n o conjunto de operaciones efectuadas mediante procedimientos manuales o"
+ },
+ {
+  "concept_id": 222,
+  "sha": "5555b84931bd3156dd997fbadcc1de9a5ae0d6f59e232509d3023f456ebb6912",
+  "label": "Tratamiento de datos personales en ensayos clínicos",
+  "definition": "Tratamiento de datos personales en ensayos clínicos: el promotor o, según proceda,\nel investigador registrará, procesará, tratará y conservará toda la información del ensayo clínico de modo que ésta s"
+ },
+ {
+  "concept_id": 223,
+  "sha": "9651dcea5b8f068a4c0bac864ac0af01a71dcab847da239a4c08d42dc2ba7289",
+  "label": "Tratamiento de datos personales en plataformas educativas",
+  "definition": "mi definicion es una sitesis doctrinal, no una cita textual de el documento, le adjunto mi definicion: El tratamiento de datos personales en plataformas educativas se refiere al conjunto de operacione"
+ },
+ {
+  "concept_id": 224,
+  "sha": "fcddcc009bf87da487d63307b10f5f443606992e12819559544cd1b26db36efe",
+  "label": "Tratamiento de datos personales para investigación científica, histórica o estadística",
+  "definition": "El tratamiento de datos personales para investigación científica, histórica o estadística constituye una base de legitimación especial que permite el procesamiento de información personal sin consenti"
+ },
+ {
+  "concept_id": 225,
+  "sha": "d6bba45a513888f5bcdeaabf0693eab1cef71dd30f4c2652b23dda7ff2216675",
+  "label": "Tratamiento de datos personales para la ejecución de un contrato",
+  "definition": "Artículo 16, fracción V :\n\"El responsable no estará obligado a recabar el consentimiento de la persona titular para el tratamiento de sus datos personales en los siguientes casos: [...] V. Cuando los "
+ },
+ {
+  "concept_id": 226,
+  "sha": "77824965e5d935eb54503d777b0914789cf66b36931fd81052b5d24bd8c7c2d1",
+  "label": "Tratamiento de datos personales para medidas precontractuales",
+  "definition": "El tratamiento solo podrá acogerse al artículo 6, apartados 1, letra b), como necesario para medidas precontractuales cuando se realice a petición del interesado antes de celebrar un contrato.\nEjemplo"
+ },
+ {
+  "concept_id": 227,
+  "sha": "d511c6aca77a24d310807c20a4b3c647cd5b2cb74fc91aac2f22faa735b3a871",
+  "label": "Tratamiento de datos personales por cumplimiento de obligación legal",
+  "definition": "Artículo 6. Los datos personales deberán recabarse y tratarse de manera lícita conforme a lo previsto\npor esta Ley y demás disposiciones jurídicas aplicables.\nEl responsable no deberá obtener y tratar"
+ },
+ {
+  "concept_id": 228,
+  "sha": "b670d80d58f24b17e3fc3ac49e160a3fac23a59eee5e4e142d3b5989ec3fd8a9",
+  "label": "Tratamiento de datos personales por ejercicio de poderes públicos",
+  "definition": "Tratamiento de datos personales por ejercicio de poderes públicos: En cuanto cualquier autoridad, entidad, órgano y organismo de los poderes ejecutivo, legislativo y judicial, órganos autónomos, parti"
+ },
+ {
+  "concept_id": 229,
+  "sha": "5bcf53d036d2e429eeadeed68fa84882c7506dd9cf750dde008e9cb202012648",
+  "label": "Tratamiento de datos personales por interés legítimo del responsable",
+  "definition": "Cualquier operación o conjunto de operaciones que se realicen sobre cualquier información relativa a una persona física identificada o identificable («interesado»); una persona física identificable es"
+ },
+ {
+  "concept_id": 230,
+  "sha": "0e871c83a039ddededb151ac1e007b79630835794522e34b57a8fd120b240103",
+  "label": "Tratamiento de datos personales por interés público",
+  "definition": "El interés público como fundamento del tratamiento de datos personales representa una excepción al principio de consentimiento que debe interpretarse de manera restrictiva, limitándose a situaciones d"
+ },
+ {
+  "concept_id": 231,
+  "sha": "9c20390826e513b0639dcd6fcb0c70f5898bbc3322a9ef5b880ba0629bf67eaf",
+  "label": "Tratamiento de datos personales por interés vital del titular u otra persona",
+  "definition": "Artículo 9. El responsable no estará obligado a recabar el consentimiento de la persona titular para el tratamiento de los datos personales cuando:\n...\nV. Exista una situación de emergencia que potenc"
+ },
+ {
+  "concept_id": 232,
+  "sha": "744947f5930a70064995b8887c041f27470be20caf4139ccb1cce22e36a5b071",
+  "label": "Unidad de transparencia en gestión de datos personales del sector público",
+  "definition": "En México, la Unidad de Transparencia es un área sustantiva que tiene como objetivo promover, respetar, proteger y garantizar los derechos humanos del acceso a la información pública y de la protecció"
+ },
+ {
+  "concept_id": 233,
+  "sha": "c2bea1eaeddc102a843ae16003cb429e573ab043dcddd444ae600603039b45ea",
+  "label": "Uso de datos personales",
+  "definition": "El Tratamiento del uso de datos personales se define en el Artículo 2 - XIX de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, en el Capítulo I de Disposiciones Gener"
+ },
+ {
+  "concept_id": 234,
+  "sha": "9250e222c4c71f0c58d4c54b50a880a312e9f9fed55d5c3aa0b0e860ded99165",
+  "label": "Usuario",
+  "definition": "Art&iacute;culo 2. Para los efectos de la presente Ley, se entender&aacute; por:\r\n\r\nXXVII. Usuario: Persona que requiere alguna informaci&oacute;n bibliogr&aacute;fica o documental."
+ },
+ {
+  "concept_id": 235,
+  "sha": "647bd162fdb431931626a6a0038dcc26fc78ff73c720add46079369759186df5",
+  "label": "Verificación de identidad del solicitante",
+  "definition": "Artículo 89. Los derechos ARCO se ejercerán: I. Por el titular, previa acreditación de su identidad, a través de la presentación de copia de su documento de identificación y habiendo exhibido el origi"
+ },
+ {
+  "concept_id": 236,
+  "sha": "5321f4288e1b67d06bf62d0dae40f2bd786f639e26cc49b48eca37329e0c90ae",
+  "label": "Versión pública",
+  "definition": "Segundo. Para efectos de los presentes Lineamientos Generales, se entenderá por:XVIII.  Versión pública: El documento a partir del que se otorga acceso a la información, en el que se testan partes o s"
+ },
+ {
+  "concept_id": 237,
+  "sha": "cc81b661b4fae8515d37c32796011054233997f174ca30a3f6add911f04b0b91",
+  "label": "Videovigilancia",
+  "definition": "La videovigilancia es uno de los instrumentos más implementados en los países para combatir la criminalidad y la inseguridad en las ciudades, la cual se fundamenta en la Criminología, desde las llamad"
+ },
+ {
+  "concept_id": 238,
+  "sha": "013f5c54e9fe0304f088f4377d98ae0929d746ac9500820093dbad072f326722",
+  "label": "Zero-knowledge proofs aplicadas a privacidad",
+  "definition": "Mediante una prueba de conocimiento cero, se certifica que las respuestas se evaluaron adecuadamente frente a un conjunto válido de restricciones"
+ },
+ {
+  "concept_id": 239,
+  "sha": "1f88b43f21cd55796bf77cfa4e090cf4f0b77d563843502c4c985e6566d2eda2",
+  "label": "Órdenes de cese y prohibición de tratamiento",
+  "definition": "Suspender o prohibir una transferencia de datos personales a un tercer país o a una organización internacional."
+ }
+]

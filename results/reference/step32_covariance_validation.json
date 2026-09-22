@@ -1,0 +1,1453 @@
+{
+  "alpha": 0.01,
+  "replicates": 500,
+  "marginal_grid": [
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.05,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.106,
+      "wald": 0.016,
+      "wald_admitted": 0.004,
+      "negative": 0.33
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.05,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.128,
+      "wald": 0.016,
+      "wald_admitted": 0.006,
+      "negative": 0.136
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.05,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.12,
+      "wald": 0.004,
+      "wald_admitted": 0.0,
+      "negative": 0.032
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.05,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.134,
+      "wald": 0.016,
+      "wald_admitted": 0.0,
+      "negative": 0.124
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.05,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.108,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.362
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.2,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.124,
+      "wald": 0.012,
+      "wald_admitted": 0.0,
+      "negative": 0.134
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.2,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.042,
+      "wald": 0.012,
+      "wald_admitted": 0.01,
+      "negative": 0.002
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.2,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.02,
+      "wald": 0.008,
+      "wald_admitted": 0.008,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.2,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.048,
+      "wald": 0.006,
+      "wald_admitted": 0.006,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.2,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.132,
+      "wald": 0.008,
+      "wald_admitted": 0.004,
+      "negative": 0.124
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.5,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.148,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.04
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.5,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.022,
+      "wald": 0.01,
+      "wald_admitted": 0.01,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.5,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.01,
+      "wald": 0.01,
+      "wald_admitted": 0.01,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.5,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.018,
+      "wald": 0.014,
+      "wald_admitted": 0.014,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.5,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.11,
+      "wald": 0.01,
+      "wald_admitted": 0.004,
+      "negative": 0.036
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.8,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.154,
+      "wald": 0.018,
+      "wald_admitted": 0.002,
+      "negative": 0.158
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.8,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.042,
+      "wald": 0.008,
+      "wald_admitted": 0.008,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.8,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.01,
+      "wald": 0.006,
+      "wald_admitted": 0.006,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.8,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.042,
+      "wald": 0.002,
+      "wald_admitted": 0.002,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.8,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.148,
+      "wald": 0.016,
+      "wald_admitted": 0.004,
+      "negative": 0.094
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.95,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.1,
+      "wald": 0.01,
+      "wald_admitted": 0.002,
+      "negative": 0.374
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.95,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.13,
+      "wald": 0.016,
+      "wald_admitted": 0.004,
+      "negative": 0.13
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.95,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.12,
+      "wald": 0.01,
+      "wald_admitted": 0.004,
+      "negative": 0.028
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.95,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.128,
+      "wald": 0.008,
+      "wald_admitted": 0.002,
+      "negative": 0.106
+    },
+    {
+      "channel": [
+        0.9,
+        0.9
+      ],
+      "px": 0.95,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.11,
+      "wald": 0.014,
+      "wald_admitted": 0.0,
+      "negative": 0.33
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.05,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.016,
+      "wald": 0.032,
+      "wald_admitted": 0.0,
+      "negative": 0.398
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.05,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.008,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.132
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.05,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.062,
+      "wald": 0.008,
+      "wald_admitted": 0.0,
+      "negative": 0.048
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.05,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.03,
+      "wald": 0.006,
+      "wald_admitted": 0.0,
+      "negative": 0.2
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.05,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.104,
+      "wald": 0.01,
+      "wald_admitted": 0.002,
+      "negative": 0.434
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.2,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.01,
+      "wald": 0.02,
+      "wald_admitted": 0.002,
+      "negative": 0.17
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.2,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.004,
+      "wald": 0.014,
+      "wald_admitted": 0.014,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.2,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.014,
+      "wald": 0.016,
+      "wald_admitted": 0.016,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.2,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.046,
+      "wald": 0.014,
+      "wald_admitted": 0.008,
+      "negative": 0.01
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.2,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.096,
+      "wald": 0.004,
+      "wald_admitted": 0.0,
+      "negative": 0.32
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.5,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.066,
+      "wald": 0.026,
+      "wald_admitted": 0.002,
+      "negative": 0.06
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.5,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.006,
+      "wald": 0.008,
+      "wald_admitted": 0.008,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.5,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.002,
+      "wald": 0.004,
+      "wald_admitted": 0.004,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.5,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.028,
+      "wald": 0.016,
+      "wald_admitted": 0.016,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.5,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.248,
+      "wald": 0.014,
+      "wald_admitted": 0.0,
+      "negative": 0.248
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.8,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.024,
+      "wald": 0.012,
+      "wald_admitted": 0.004,
+      "negative": 0.206
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.8,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.042,
+      "wald": 0.016,
+      "wald_admitted": 0.004,
+      "negative": 0.014
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.8,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.048,
+      "wald": 0.016,
+      "wald_admitted": 0.016,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.8,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.112,
+      "wald": 0.004,
+      "wald_admitted": 0.002,
+      "negative": 0.024
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.8,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.174,
+      "wald": 0.006,
+      "wald_admitted": 0.0,
+      "negative": 0.426
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.95,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.13,
+      "wald": 0.012,
+      "wald_admitted": 0.002,
+      "negative": 0.446
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.95,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.086,
+      "wald": 0.012,
+      "wald_admitted": 0.002,
+      "negative": 0.34
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.95,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.204,
+      "wald": 0.012,
+      "wald_admitted": 0.0,
+      "negative": 0.268
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.95,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.154,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.378
+    },
+    {
+      "channel": [
+        0.7,
+        0.95
+      ],
+      "px": 0.95,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.25,
+      "wald": 0.006,
+      "wald_admitted": 0.0,
+      "negative": 0.556
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.05,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.228,
+      "wald": 0.018,
+      "wald_admitted": 0.0,
+      "negative": 0.566
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.05,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.168,
+      "wald": 0.014,
+      "wald_admitted": 0.004,
+      "negative": 0.35
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.05,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.23,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.284
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.05,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.108,
+      "wald": 0.004,
+      "wald_admitted": 0.0,
+      "negative": 0.32
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.05,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.11,
+      "wald": 0.01,
+      "wald_admitted": 0.004,
+      "negative": 0.482
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.2,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.17,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.406
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.2,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.1,
+      "wald": 0.01,
+      "wald_admitted": 0.004,
+      "negative": 0.032
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.2,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.042,
+      "wald": 0.012,
+      "wald_admitted": 0.012,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.2,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.048,
+      "wald": 0.008,
+      "wald_admitted": 0.004,
+      "negative": 0.012
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.2,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.05,
+      "wald": 0.02,
+      "wald_admitted": 0.004,
+      "negative": 0.212
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.5,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.23,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.278
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.5,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.034,
+      "wald": 0.012,
+      "wald_admitted": 0.012,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.5,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.006,
+      "wald": 0.006,
+      "wald_admitted": 0.006,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.5,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.008,
+      "wald": 0.016,
+      "wald_admitted": 0.016,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.5,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.048,
+      "wald": 0.008,
+      "wald_admitted": 0.002,
+      "negative": 0.056
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.8,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.106,
+      "wald": 0.006,
+      "wald_admitted": 0.002,
+      "negative": 0.308
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.8,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.05,
+      "wald": 0.014,
+      "wald_admitted": 0.012,
+      "negative": 0.01
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.8,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.004,
+      "wald": 0.006,
+      "wald_admitted": 0.006,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.8,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.01,
+      "wald": 0.014,
+      "wald_admitted": 0.014,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.8,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.014,
+      "wald": 0.014,
+      "wald_admitted": 0.0,
+      "negative": 0.16
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.95,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.104,
+      "wald": 0.014,
+      "wald_admitted": 0.002,
+      "negative": 0.424
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.95,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.02,
+      "wald": 0.012,
+      "wald_admitted": 0.004,
+      "negative": 0.226
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.95,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.05,
+      "wald": 0.016,
+      "wald_admitted": 0.004,
+      "negative": 0.056
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.95,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.01,
+      "wald": 0.014,
+      "wald_admitted": 0.002,
+      "negative": 0.154
+    },
+    {
+      "channel": [
+        0.95,
+        0.7
+      ],
+      "px": 0.95,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.006,
+      "wald": 0.026,
+      "wald_admitted": 0.0,
+      "negative": 0.358
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.05,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.084,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.502
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.05,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.048,
+      "wald": 0.016,
+      "wald_admitted": 0.0,
+      "negative": 0.298
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.05,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.068,
+      "wald": 0.018,
+      "wald_admitted": 0.0,
+      "negative": 0.28
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.05,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.084,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.364
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.05,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.148,
+      "wald": 0.018,
+      "wald_admitted": 0.002,
+      "negative": 0.562
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.2,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.044,
+      "wald": 0.002,
+      "wald_admitted": 0.0,
+      "negative": 0.336
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.2,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.028,
+      "wald": 0.012,
+      "wald_admitted": 0.004,
+      "negative": 0.03
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.2,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.018,
+      "wald": 0.018,
+      "wald_admitted": 0.018,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.2,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.066,
+      "wald": 0.018,
+      "wald_admitted": 0.008,
+      "negative": 0.062
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.2,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.122,
+      "wald": 0.016,
+      "wald_admitted": 0.002,
+      "negative": 0.438
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.5,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.05,
+      "wald": 0.004,
+      "wald_admitted": 0.0,
+      "negative": 0.272
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.5,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.02,
+      "wald": 0.014,
+      "wald_admitted": 0.014,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.5,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.004,
+      "wald": 0.014,
+      "wald_admitted": 0.014,
+      "negative": 0.0
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.5,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.054,
+      "wald": 0.014,
+      "wald_admitted": 0.012,
+      "negative": 0.004
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.5,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.13,
+      "wald": 0.014,
+      "wald_admitted": 0.0,
+      "negative": 0.39
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.8,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.08,
+      "wald": 0.014,
+      "wald_admitted": 0.0,
+      "negative": 0.386
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.8,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.05,
+      "wald": 0.01,
+      "wald_admitted": 0.008,
+      "negative": 0.038
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.8,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.04,
+      "wald": 0.006,
+      "wald_admitted": 0.006,
+      "negative": 0.002
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.8,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.104,
+      "wald": 0.006,
+      "wald_admitted": 0.002,
+      "negative": 0.086
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.8,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.17,
+      "wald": 0.008,
+      "wald_admitted": 0.0,
+      "negative": 0.536
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.95,
+      "py": 0.05,
+      "n": 800,
+      "scalar": 0.152,
+      "wald": 0.014,
+      "wald_admitted": 0.0,
+      "negative": 0.546
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.95,
+      "py": 0.2,
+      "n": 800,
+      "scalar": 0.112,
+      "wald": 0.008,
+      "wald_admitted": 0.0,
+      "negative": 0.428
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.95,
+      "py": 0.5,
+      "n": 800,
+      "scalar": 0.182,
+      "wald": 0.018,
+      "wald_admitted": 0.0,
+      "negative": 0.436
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.95,
+      "py": 0.8,
+      "n": 800,
+      "scalar": 0.13,
+      "wald": 0.02,
+      "wald_admitted": 0.0,
+      "negative": 0.514
+    },
+    {
+      "channel": [
+        0.667,
+        0.888
+      ],
+      "px": 0.95,
+      "py": 0.95,
+      "n": 800,
+      "scalar": 0.23,
+      "wald": 0.01,
+      "wald_admitted": 0.0,
+      "negative": 0.646
+    }
+  ],
+  "conditional_grid": [
+    {
+      "pz": 0.1,
+      "strength": 0.6,
+      "n": 2000,
+      "scalar": 0.01,
+      "wald": 0.006,
+      "wald_admitted": 0.002,
+      "negative": 0.244
+    },
+    {
+      "pz": 0.1,
+      "strength": 0.8,
+      "n": 2000,
+      "scalar": 0.036,
+      "wald": 0.01,
+      "wald_admitted": 0.006,
+      "negative": 0.55
+    },
+    {
+      "pz": 0.5,
+      "strength": 0.6,
+      "n": 2000,
+      "scalar": 0.0,
+      "wald": 0.006,
+      "wald_admitted": 0.006,
+      "negative": 0.0
+    },
+    {
+      "pz": 0.5,
+      "strength": 0.8,
+      "n": 2000,
+      "scalar": 0.03,
+      "wald": 0.008,
+      "wald_admitted": 0.002,
+      "negative": 0.174
+    },
+    {
+      "pz": 0.9,
+      "strength": 0.6,
+      "n": 2000,
+      "scalar": 0.054,
+      "wald": 0.004,
+      "wald_admitted": 0.002,
+      "negative": 0.316
+    },
+    {
+      "pz": 0.9,
+      "strength": 0.8,
+      "n": 2000,
+      "scalar": 0.08,
+      "wald": 0.006,
+      "wald_admitted": 0.002,
+      "negative": 0.638
+    }
+  ],
+  "real_compatibility": {
+    "sensitivity": 0.6666666666666666,
+    "specificity": 0.8881118881118881,
+    "false_positive_floor": 0.11188811188811187,
+    "rows": [
+      {
+        "concept": "Expectativa razonable de privacidad",
+        "observed": 0.27161016949152544,
+        "implied_latent": 0.28790236433556476,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Confidencialidad de datos personales",
+        "observed": 0.2038135593220339,
+        "implied_latent": 0.1656975502065233,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Tratamiento",
+        "observed": 0.1309322033898305,
+        "implied_latent": 0.03432737501780373,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Clasificación de la información con categoría “datos personales”",
+        "observed": 0.25677966101694916,
+        "implied_latent": 0.2611700612448369,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Titular de los datos",
+        "observed": 0.338135593220339,
+        "implied_latent": 0.4078158381996866,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Indemnización por daños y perjuicios / daño moral",
+        "observed": 0.1419491525423729,
+        "implied_latent": 0.054185657313773,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Datos personales",
+        "observed": 0.24322033898305084,
+        "implied_latent": 0.23672909841902862,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Recopilación / obtención de datos personales",
+        "observed": 0.24364406779661016,
+        "implied_latent": 0.2374928785073351,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Acceso a datos personales",
+        "observed": 0.2114406779661017,
+        "implied_latent": 0.17944559179604044,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Derecho a la información sobre el tratamiento de datos personales",
+        "observed": 0.1038135593220339,
+        "implied_latent": -0.014554550633812818,
+        "compatible_marginal": false
+      },
+      {
+        "concept": "Tercero / destinatario de datos",
+        "observed": 0.2093220338983051,
+        "implied_latent": 0.1756266913545079,
+        "compatible_marginal": true
+      },
+      {
+        "concept": "Responsable del tratamiento de datos personales (rol)",
+        "observed": 0.11059322033898306,
+        "implied_latent": -0.002334069220908668,
+        "compatible_marginal": false
+      }
+    ]
+  },
+  "summary": {
+    "marginal_scalar_max": 0.25,
+    "marginal_wald_max": 0.032,
+    "marginal_admitted_wald_max": 0.018,
+    "marginal_scalar_cases_over_0_025": 76,
+    "marginal_wald_cases_over_0_025": 3,
+    "marginal_admitted_wald_cases_over_0_025": 0,
+    "conditional_scalar_max": 0.08,
+    "conditional_wald_max": 0.01,
+    "conditional_admitted_wald_max": 0.006,
+    "real_marginal_incompatibilities": 2
+  }
+}

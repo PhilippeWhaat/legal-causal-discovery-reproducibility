@@ -1,0 +1,52 @@
+[
+ {
+  "concept_id": 0,
+  "label": "A/B testing",
+  "definition": "Las pruebas A/B, también conocidas como pruebas divididas, son un método para comparar dos versiones de una página web, interfaz de aplicación, correo electrónico u otro componente de un producto con el fin de determinar cuál funciona mejor."
+ },
+ {
+  "concept_id": 1,
+  "label": "Acceso a datos personales",
+  "definition": "La obligación de acceso a los datos personales se dará por cumplida cuando se pongan a disposición de la persona titular los mismos; o bien, mediante la expedición de copias simples, documentos electrónicos o cualquier otro medio que determine el responsable en el aviso de privacidad."
+ },
+ {
+  "concept_id": 2,
+  "label": "Cifrado homomórfico / cómputo multipartito seguro (MPC)",
+  "definition": "Cifrado homomórfico\nUn sistema de cifrado es homomórfico si es capaz de realizar una operación algebraica concreta sobre un texto original, equivalente a otra operación algebraica (no necesariamente la misma) sobre el resultado cifrado de ese texto original. De gran utilidad en sistemas de 'deep learning' de manera que el sistema llega, con el conjunto de datos cifrados, a las mismas conclusiones, que se descifran, pero sin que haya vinculación con las personas origen.\nEjemplo del análisis predictivo de datos médicos: El cifrado homomórfico se puede utilizar para analizar datos médicos confide"
+ },
+ {
+  "concept_id": 3,
+  "label": "Derecho a la información",
+  "definition": "Derecho al acceso a la información pública y protección de datos personales. Es el derecho de toda persona a buscar, difundir, investigar, recabar, recibir y solicitar información pública generada obtenida, adquirida, transformada, administrada o en posesión de cualquier autoridad del Estado, en los términos y condiciones que establezca la normatividad aplicable, con excepción de aquella clasificada como reservada temporalmente por razones de interés público y seguridad nacional.\n\nEn el análisis de este derecho, destaca el correlativo a la protección y confidencialidad de datos personales, al "
+ },
+ {
+  "concept_id": 4,
+  "label": "Due diligence en M&A respecto a pasivos por datos personales",
+  "definition": "1. Cuando sea probable que un tipo de tratamiento, en particular si utiliza nuevas tecnologías, por su naturaleza,\nalcance, contexto o fines, entrañe un alto riesgo para los derechos y libertades de las personas físicas, el responsable del\ntratamiento realizará, antes del tratamiento, una evaluación del impacto de las operaciones de tratamiento en la\nprotección de datos personales. Una única evaluación podrá abordar una serie de operaciones de tratamiento similares\nque entrañen altos riesgos similares.\n2. El responsable del tratamiento recabará el asesoramiento del delegado de protección de da"
+ },
+ {
+  "concept_id": 5,
+  "label": "Matrices RACI sobre responsabilidades en tratamientos de datos personales",
+  "definition": "Matriz RACI es una herramienta esencial para especificar las responsabilidades de\nlos distintos roles en cada tarea del proyecto. Esta matriz es crucial para prevenir la superposición de tareas y garantizar que todos los involucrados comprendan sus deberes específicos facilitando la colaboración efectiva y eficiente entre todos los participantes del proyecto"
+ },
+ {
+  "concept_id": 6,
+  "label": "Responsable del tratamiento",
+  "definition": "Responsable: Aquellos sujetos regulados a que se refiere la fracción XVI entendiéndose por éstos como: aquellas personas físicas o morales de carácter privado que llevan a cabo el tratamiento de datos personales.México. (2019). Ley Federal de Protección de Datos Personales en Posesión de los Particulares, Artículo 2, fracción XIV y XVI.Diario Oficial de la Federación."
+ },
+ {
+  "concept_id": 7,
+  "label": "Titular de los datos",
+  "definition": "Titular: Persona a quien corresponden los datos personales"
+ },
+ {
+  "concept_id": 8,
+  "label": "Transparencia en el tratamiento de datos personales",
+  "definition": "(a) tratados de manera lícita, leal y transparente en relación con el interesado («licitud, lealtad y transparencia»);"
+ },
+ {
+  "concept_id": 9,
+  "label": "Zero-knowledge proofs aplicadas a privacidad",
+  "definition": "Mediante una prueba de conocimiento cero, se certifica que las respuestas se evaluaron adecuadamente frente a un conjunto válido de restricciones"
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "stage": "raw SCJN documents -> LLM concept detections",
+ "model": {
+  "id_used_at_runtime": "gemini-3.5-flash-lite",
+  "provider": "Google Generative Language API (v1beta)",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+  "version_note": "The run used the explicit stable model identifier gemini-3.5-flash-lite. The shipped detections are the authoritative artifacts of the run."
+ },
+ "generation_config": {
+  "response_mime_type": "application/json",
+  "response_schema": "see prompts/response_schema.json",
+  "temperature": 0.0
+ },
+ "batching": {
+  "concepts_per_call": 10,
+  "concept_order": "concepts240.json order (concept_id 0..239)",
+  "calls_per_unit": 24,
+  "rationale_field": true
+ },
+ "corpus": {
+  "tesis_units": 446,
+  "section_units": 2360,
+  "total_units": 2806,
+  "concepts": 240,
+  "total_api_calls": 67344
+ },
+ "detections": {
+  "total_present_records": 16430,
+  "mean_concepts_per_unit": 5.86
+ },
+ "token_accounting_ESTIMATE": {
+  "note": "per-run token counts were not logged; these are heuristic (~4 chars/token)",
+  "input_tokens_approx": 111278932,
+  "output_tokens_approx": 985800,
+  "price_in_per_Mtok_usd": 0.3,
+  "price_out_per_Mtok_usd": 2.5,
+  "cost_estimate_usd": 35.85
+ },
+ "run_date": "NOT LOGGED (unknown) - record the exact date/time on the next frozen re-run",
+ "reproducibility_tiers": {
+  "A_no_network": "build_sections.py --verify ; verify_offsets.py  (regenerate inputs + verify detections, no API)",
+  "C_full_rerun": "run_detection.py  (needs GEMINI_API_KEY; writes outputs/predictions_new)"
+ }
+}

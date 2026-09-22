@@ -1,0 +1,47 @@
+# EXAMPLE OF ONE REAL ASSEMBLED PROMPT (verbatim input to Gemini)
+# unit doc_id = S_00f9faac8a2b_w0 (kind=section, parent=00f9faac8a2b)
+# concept batch = ids 0..9 of concepts240.json (batch size 10)
+# One such call is made per (unit x 10-concept batch); 240 concepts => 24 calls per unit.
+######################################################################
+
+Eres un anotador juridico experto en derecho mexicano. Dado el TEXTO de una tesis de la SCJN y una lista numerada de CONCEPTOS (cada uno con su definicion), determina que conceptos estan presentes EN EL RAZONAMIENTO de la tesis. La presencia puede ser: (a) EXPLICITA -el termino o su definicion aparecen de forma literal-, o (b) SUTIL/IMPLICITA -el concepto OPERA en el razonamiento aunque no se nombre: por una formulacion juridicamente equivalente, un sinonimo, o la funcion que cumple en el argumento-. Detecta AMBAS. En cambio, la mera coincidencia de palabras aisladas sin que el concepto opere en el sentido de su definicion NO cuenta (evita falsos positivos por homonimia). Distingue conceptos afines. Para cada concepto presente devuelve: id (su numero en la lista); confidence en [0,1] donde ~1.0 = explicito e inequivoco y valores menores (~0.5-0.7) = presencia implicita o inferida; y quotes = los fragmentos textuales EXACTOS (copiados literalmente del TEXTO) que lo evidencian (para presencia implicita, el pasaje del que se infiere). No incluyas conceptos ausentes. Devuelve SOLO JSON valido.
+
+EJEMPLO (solo formato y criterio; conceptos ILUSTRATIVOS, ajenos al corpus):
+CONCEPTOS:
+0. Cancelacion de datos personales :: supresion de los datos a solicitud del titular.
+1. Bloqueo de datos personales :: conservacion con acceso restringido, SIN suprimir.
+2. Portabilidad de datos personales :: derecho a llevar los datos a otro responsable.
+TEXTO: La persona solicito que su informacion fuera borrada por completo de los registros de la compania; tambien pidio poder llevarse sus datos a otro prestador de servicios.
+JSON: {"present":[{"id":0,"rationale":"borrada por completo = supresion a solicitud (cancelacion), explicita.","confidence":0.9,"quotes":["borrada por completo de los registros"]},{"id":2,"rationale":"llevarse sus datos a otro prestador expresa portabilidad de forma implicita, sin nombrar el derecho.","confidence":0.65,"quotes":["llevarse sus datos a otro prestador de servicios"]}]}
+(El concepto 1 se OMITE: hubo supresion, no conservacion restringida -distincion entre afines-.)
+
+CONCEPTOS:
+0. A/B testing :: Las pruebas A/B, también conocidas como pruebas divididas, son un método para comparar dos versiones de una página web, interfaz de aplicación, correo electrónico u otro componente de un producto con 
+1. Acceso a datos personales :: La obligación de acceso a los datos personales se dará por cumplida cuando se pongan a disposición de la persona titular los mismos; o bien, mediante la expedición de copias simples, documentos electr
+2. Acceso por terceros a datos personales :: Cuando el responsable pretenda transferir los datos personales a terceros nacionales o extranjeros, distintos de la persona encargada deberá comunicar a éstos el aviso de privacidad y las finalidades 
+3. Actualización de datos personales :: Mediante interpretación del artículo 23 de la Ley Federal para la Protección de Datos Personales en Posesión de Particulares como el derecho que éstos tienen de solicitar la rectificación o corrección
+4. Acuerdo de encargo de tratamiento (DPA) :: Un contrato por virtud del cual una parte denominada encargada del tratamiento (processor) e obliga a realizar operaciones de tratamiento  de datos personales por cuenta de otra parte denominada respo
+5. Adaptación de datos personales :: Si bien no tiene una definición expresa, sí menciona en su capítulo 4 artículo 2 la definición de "processing", que menciona expresamente la adaptación de información: <‘processing’ means any operatio
+6. Administración electrónica :: ...&nbsp;Este t&eacute;rmino hace referencia a aquellos mecanismos electr&oacute;nicos que permiten la prestaci&oacute;n de servicios p&uacute;blicos de la administraci&oacute;n, tanto a los ciudadano
+7. Almacenamiento de datos personales :: significa cualquier operación o conjunto de operaciones que se realice sobre datos personales o sobre conjuntos de datos personales, se efectúe o no por medios automatizados, como la recopilación, el 
+8. Alteración de datos personales :: significa una violación de la seguridad que conduce a la destrucción, pérdida, alteración, divulgación no autorizada o acceso accidental o ilícito a datos personales transmitidos, almacenados o proces
+9. Análisis de datos personales :: Cualquier operación realizada sobre datos personales. Incluye la recopilación, el registro, la organización, la estructuración, el almacenamiento, la adaptación o modificación, la recuperación, la con
+
+TEXTO DE LA TESIS:
+CONCURSOS MERCANTILES. LA VISITA DE VERIFICACIÓN QUE PREVÉN LOS ARTÍCULOS 29 A 41 DE LA LEY RELATIVA, NO CONSTITUYE UN ACTO PRIVATIVO, POR LO QUE NO SE RIGE POR LA GARANTÍA DE PREVIA AUDIENCIA.
+
+INSTITUTO FEDERAL DE ESPECIALISTAS DE CONCURSOS MERCANTILES. EL ARTÍCULO 311, FRACCIÓN XIII, DE LA LEY RELATIVA, QUE LO FACULTA PARA DICTAR REGLAS TÉCNICO-OPERATIVAS DE OBSERVANCIA GENERAL, NO VIOLA EL ARTÍCULO 100 DE LA CONSTITUCIÓN FEDERAL.
+
+INSTITUTO FEDERAL DE ESPECIALISTAS DE CONCURSOS MERCANTILES. LA FACULTAD QUE LE CONFIERE EL ARTÍCULO 311, FRACCIÓN XIII, DE LA LEY RELATIVA, PARA DICTAR REGLAS TÉCNICO-OPERATIVAS DE OBSERVANCIA GENERAL, NO CONSTITUYE UN ACTO DELEGATORIO DEL CONGRESO DE LA UNIÓN.
+
+CONCURSOS MERCANTILES. AL SER LA ORDEN DE VISITA QUE PREVÉN LOS ARTÍCULOS 29 A 41 DE LA LEY RELATIVA UNA CONSECUENCIA LEGAL DE LA ADMISIÓN DE LA DEMANDA, SATISFECHOS LOS REQUISITOS PARA ELLO, SE CUMPLE CON LA GARANTÍA DE MOTIVACIÓN DE AQUÉLLA.
+
+CONCURSOS MERCANTILES. LA VISITA DE VERIFICACIÓN QUE PREVÉN LOS ARTÍCULOS 29 A 41 DE LA LEY RELATIVA, NO VIOLA EL DERECHO A LA PRIVACIDAD DEL COMERCIANTE.
+
+CONCURSOS MERCANTILES. PARA LA ADMISIÓN DE SU SOLICITUD, NO BASTA CON LA PRESENTACIÓN DE  LA  DEMANDA  Y  CON  LA SIMPLE  AFIRMACIÓN  DE   UNA   PERSONA,   SINO QUE SE REQUIERE DEMOSTRAR PRESUNTIVAMENTE EL INCUMPLIMIENTO GENERALIZADO DE LAS OBLIGACIONES DE PAGO DEL COMERCIANTE. AMPARO EN REVISIÓN 1030/2004. CORPORACIÓN DE NOTICIAS E INFORMACIÓN, S.A. DE C.V.
+
+CONSIDERANDO:
+
+PRIMERO. Esta Primera Sala de la Suprema Corte de Justicia de la Nación es legalmente competente para conocer del presente recurso de revisión, en términos de lo dispuesto por los artículos 107, fracción IX, de la Constitución Política de los Estados Unidos Mexicanos; 84, fracción II, de la Ley de Amparo; 21, fracción III, inciso a), de la Ley Orgánica del Poder Judicial Federal, en relación con los puntos segundo, tercero y cuarto transitorios del Acuerdo General Número 5/2001, emitido por el Pleno 
+
+JSON:

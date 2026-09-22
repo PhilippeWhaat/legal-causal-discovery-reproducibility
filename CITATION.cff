@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying article."
+title: "Covariance-Aware Causal Skeleton Recovery from Classifier-Derived Binary Variables"
+type: software
+authors:
+  - family-names: "Prince Tritto"
+    given-names: "Philippe"
+  - family-names: "Ponce"
+    given-names: "Hiram"
+date-released: 2026-09-22
+version: 1.0.0
+

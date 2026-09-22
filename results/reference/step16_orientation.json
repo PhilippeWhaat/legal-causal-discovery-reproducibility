@@ -1,0 +1,50 @@
+{
+  "within_tesis_order_orientation": {
+    "directed_edges": 26,
+    "concordant": 12,
+    "discordant": 12,
+    "ties": 2,
+    "concordance_excl_ties": 0.5,
+    "binomial_p_vs_0.5": 1.0,
+    "per_tesis": [
+      {
+        "doc_id": "T_0145901072e0",
+        "concordant": 6,
+        "discordant": 10,
+        "ties": 1
+      },
+      {
+        "doc_id": "T_17db4f0c47ca",
+        "concordant": 2,
+        "discordant": 1,
+        "ties": 1
+      },
+      {
+        "doc_id": "T_53e676d2c703",
+        "concordant": 1,
+        "discordant": 1,
+        "ties": 0
+      },
+      {
+        "doc_id": "T_0095781cd3b6",
+        "concordant": 0,
+        "discordant": 0,
+        "ties": 0
+      },
+      {
+        "doc_id": "T_041c84486573",
+        "concordant": 3,
+        "discordant": 0,
+        "ties": 0
+      }
+    ]
+  },
+  "corpus_precedence_order_orientation": {
+    "testable": 19,
+    "agree": 11,
+    "agree_frac": 0.579,
+    "ties": 0,
+    "untestable": 7
+  },
+  "interpretation": "Appearance/redactional order recovers expert arrow direction at ~chance (within-tesis 12/24=50%; corpus 11/19=58%). Order works on the linear causal-chain ruling and inverts on the dialectical one (title=holding, recite-then-reject). Orientation therefore cannot be inferred from observational text order; PC/FCI leave the skeleton unoriented -> the honest object stays a Pearl level-1 unoriented dependence graph."
+}

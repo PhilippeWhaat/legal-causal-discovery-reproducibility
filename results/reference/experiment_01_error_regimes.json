@@ -1,0 +1,74 @@
+{
+  "endpoint_attenuation": {
+    "nodes": 12,
+    "edges": 10,
+    "sample_size": 30000,
+    "latent_mean_mutual_information": 0.12072908636380139,
+    "rows": [
+      {
+        "balanced_accuracy": 0.55,
+        "observed_to_latent_mutual_information": 0.00029708617004866483,
+        "local_fourth_power_prediction": 0.00010000000000000036
+      },
+      {
+        "balanced_accuracy": 0.6,
+        "observed_to_latent_mutual_information": 0.0007657126999477944,
+        "local_fourth_power_prediction": 0.0015999999999999986
+      },
+      {
+        "balanced_accuracy": 0.65,
+        "observed_to_latent_mutual_information": 0.004889781980824637,
+        "local_fourth_power_prediction": 0.008100000000000005
+      },
+      {
+        "balanced_accuracy": 0.7,
+        "observed_to_latent_mutual_information": 0.016664336964320313,
+        "local_fourth_power_prediction": 0.025599999999999977
+      },
+      {
+        "balanced_accuracy": 0.8,
+        "observed_to_latent_mutual_information": 0.09216470183879096,
+        "local_fourth_power_prediction": 0.12960000000000008
+      },
+      {
+        "balanced_accuracy": 0.9,
+        "observed_to_latent_mutual_information": 0.33446378269929916,
+        "local_fourth_power_prediction": 0.4096000000000001
+      },
+      {
+        "balanced_accuracy": 1.0,
+        "observed_to_latent_mutual_information": 1.0,
+        "local_fourth_power_prediction": 1.0
+      }
+    ]
+  },
+  "conditioner_error": {
+    "sample_size": 400000,
+    "rows": [
+      {
+        "symmetric_error_rate": 0.0,
+        "conditional_mutual_information_nats": 7.542098090354496e-07
+      },
+      {
+        "symmetric_error_rate": 0.05,
+        "conditional_mutual_information_nats": 0.0044897108729763935
+      },
+      {
+        "symmetric_error_rate": 0.1,
+        "conditional_mutual_information_nats": 0.013174600915843939
+      },
+      {
+        "symmetric_error_rate": 0.2,
+        "conditional_mutual_information_nats": 0.03379074799640511
+      },
+      {
+        "symmetric_error_rate": 0.3,
+        "conditional_mutual_information_nats": 0.05106772404574536
+      },
+      {
+        "symmetric_error_rate": 0.4,
+        "conditional_mutual_information_nats": 0.06208135647458516
+      }
+    ]
+  }
+}
