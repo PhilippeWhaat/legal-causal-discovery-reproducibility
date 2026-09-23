@@ -92,7 +92,5 @@ concept-detection-gemini/
     └── run_metadata.json
 ```
 
-Domain: privacy law in Mexico (SCJN jurisprudence). Doctoral thesis *"Inferencia Causal en
-Generación de Textos Jurídicos"* (Philippe Prince, Universidad Panamericana; advisor Hiram
-Ponce). These detections are the high-reliability nodes used downstream by the causal-discovery
-paper (`../paper3/`).
+Domain: privacy law in Mexico (SCJN jurisprudence). These detections are the high-reliability nodes used downstream by the causal-discovery
+paper.
