@@ -1,28 +1,23 @@
 # -*- coding: utf-8 -*-
 """
-run_detection.py -- raw-unit texts -> concept detections (Gemini 3.5 Flash-Lite).
+run_detection.py -- text units -> concept detections (Gemini 3.5 Flash-Lite).
 
-Self-contained driver that reproduces the concept-detection stage:
-  input : data/segmentation/combined_texts.jsonl  (2,806 units)
-          data/ontology/concepts240.json           (240 concepts: label + definition)
-          prompts/system_instruction_and_fewshot.txt  (the EXACT instruction, read verbatim)
-          prompts/response_schema.json                 (the EXACT JSON schema)
-  output: outputs/predictions_new/<doc_id>.json        (one file per unit)
+  input : data/segmentation/combined_texts.jsonl        (2,806 units)
+          data/ontology/concepts240.json                 (240 concepts)
+          prompts/system_instruction_and_fewshot.txt     (instruction, read verbatim)
+          prompts/response_schema.json                    (JSON schema)
+  output: outputs/predictions_new/<doc_id>.json
 
-Per unit, the 240 concepts are sent in batches of 10 (24 calls/unit); each call is
-schema-constrained JSON at temperature 0.0. Quotes returned by the model are localised
-to character offsets in the unit text (str.find, first occurrence) -- identical to the
-original engine (src/reference/llm_extract.py).
-
-Requires GEMINI_API_KEY. `--dry-run` prints the call/cost estimate WITHOUT calling the API.
-Resumable: units already present in outputs/predictions_new/ are skipped.
+Per unit, the 240 concepts are sent in batches of 10 (24 calls/unit), schema-constrained
+JSON at temperature 0.0. Model quotes are localised to character offsets in the unit text.
+Requires GEMINI_API_KEY. Resumable (skips units already written).
 
   GEMINI_API_KEY=... GEMINI_MODEL=gemini-3.5-flash-lite python run_detection.py --concurrency 30
   python run_detection.py --dry-run
 """
-import os, re, json, time, argparse, asyncio
+import os, json, time, argparse, asyncio
 
-HERE  = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # bundle root
+HERE  = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEG   = os.path.join(HERE, "data", "segmentation", "combined_texts.jsonl")
 ONTO  = os.path.join(HERE, "data", "ontology", "concepts240.json")
 PROMPTS = os.path.join(HERE, "prompts")
@@ -50,13 +45,8 @@ def localize(text, quotes):
     return out
 
 
-def est_tokens(s): return max(1, len(s) // 4)
-
-
 def load():
-    docs = [json.loads(l) for l in open(SEG) if l.strip()]
-    concepts = json.load(open(ONTO))
-    return docs, concepts
+    return [json.loads(l) for l in open(SEG) if l.strip()], json.load(open(ONTO))
 
 
 def dry_run():
@@ -64,10 +54,9 @@ def dry_run():
     tin = ncalls = 0
     for d in docs:
         for base in range(0, len(concepts), BATCH):
-            tin += est_tokens(build_prompt(d["text"], concepts[base:base+BATCH], base)); ncalls += 1
-    tout = 400 * ncalls // 24  # rough
-    print(f"units={len(docs)} concepts={len(concepts)} calls={ncalls:,} "
-          f"input~{tin/1e6:.1f}M cost~${tin*PRICE_IN + tout*PRICE_OUT:,.2f} (no prompt caching)")
+            tin += max(1, len(build_prompt(d["text"], concepts[base:base+BATCH], base)) // 4); ncalls += 1
+    print(f"units={len(docs)} concepts={len(concepts)} calls={ncalls:,} input~{tin/1e6:.1f}M "
+          f"cost~${tin*PRICE_IN + (400*ncalls//24)*PRICE_OUT:,.2f} (no prompt cache)")
 
 
 async def call(session, sem, key, prompt, retries=5):
@@ -115,12 +104,11 @@ async def main(concurrency):
                       open(os.path.join(OUT, d["doc_id"] + ".json"), "w"), ensure_ascii=False)
             done += 1
             if done % 100 == 0:
-                print(f"  {done}/{len(todo)} | {time.time()-t0:.0f}s | in={tin:,} out={tout:,} "
-                      f"cost=${tin*PRICE_IN + tout*PRICE_OUT:.2f}", flush=True)
+                print(f"  {done}/{len(todo)} | {time.time()-t0:.0f}s | cost=${tin*PRICE_IN + tout*PRICE_OUT:.2f}", flush=True)
         BN = concurrency * 4
         for i in range(0, len(todo), BN):
             await asyncio.gather(*[one(d) for d in todo[i:i+BN]])
-    print(f"DONE {done} units | in={tin:,} out={tout:,} | cost=${tin*PRICE_IN + tout*PRICE_OUT:.2f}", flush=True)
+    print(f"DONE {done} units | cost=${tin*PRICE_IN + tout*PRICE_OUT:.2f}", flush=True)
 
 
 if __name__ == "__main__":
@@ -128,5 +116,4 @@ if __name__ == "__main__":
     ap.add_argument("--concurrency", type=int, default=30)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
-    if a.dry_run: dry_run()
-    else: asyncio.run(main(a.concurrency))
+    dry_run() if a.dry_run else asyncio.run(main(a.concurrency))

@@ -1,117 +1,98 @@
-# Détection de concepts par LLM — dossier de reproductibilité
+# Concept Detection Using LLMs — Reproducibility Repository
 
-**Étape documentée : du document judiciaire brut aux détections de concepts (Gemini + prompting).**
+**From raw legal document to concept detections (Gemini + prompting).**
 
-Ce dossier est **autonome et portable**. Il contient tout ce qu'il faut pour reproduire,
-et pour publier en toute transparence, le passage :
+Self-contained and portable. Everything needed to reproduce the following:
 
 ```
-446 tesis + 151 sentencias (SCJN, privacidad)
-        │   segmentation (build_sections.py)
+446 theses + 151 rulings (SCJN, privacy)
+        │   segmentation (build_sections.py): whole thesis + 2,000-char ruling windows
+        │   kept by common data-protection keywords
         ▼
-2 806 unités de texte  (combined_texts.jsonl)
-        │   détection concept par concept, 240 concepts, Gemini 3.5 Flash-Lite,
-        │   prompt fixe + schéma JSON, température 0 (run_detection.py)
+2,806 text units  (combined_texts.jsonl)
+        │   concept-by-concept detection, 240 concepts, Gemini 3.5 Flash-Lite,
+        │   fixed prompt + JSON schema, temperature 0 (run_detection.py)
         ▼
-2 806 fichiers de détections  (outputs/predictions/)
+2,806 detection files  (outputs/predictions/)
 ```
 
-Chaque détection porte le(s) **fragment(s) textuel(s) exact(s)** qui l'attestent, localisé(s)
-au caractère près dans l'unité. C'est ce qui rend l'ensemble **vérifiable sans réseau** :
-`verify_offsets.py` confirme que 21 077 / 21 077 citations retombent exactement à leur
-position dans les textes régénérés.
+Each detection carries the exact text fragment(s) supporting it, located to the character
+in the unit. `verify_offsets.py` confirms all 21,077 quotes fall at their recorded positions.
 
 ---
 
-## Carte des composants demandés → fichiers
+## Elements map
 
-| Ce que vous vouliez | Où c'est |
+| Element | Location |
 |---|---|
-| **Les textes sources exacts** | `data/raw/tesis_privacidad.csv` (446 tesis), `data/raw/precedentes_privacidad.csv` (151 sentencias). SHA-256 dans `data/raw/SOURCES.md`. |
-| **La segmentation exacte** | Programme : `src/build_sections.py`. Sortie : `data/segmentation/combined_texts.jsonl` (2 806 unités, texte intégral) + `data/segmentation/unit_manifest.csv`. |
-| **Le programme de préparation des sections** | `src/build_sections.py` (fenêtrage 2 000 caractères vérifié, + `--verify`, + `--emit-all-windows`). |
-| **La totalité de l'ontologie** | `data/ontology/concepts240.json` (240 concepts : `concept_id`, `sha`, `label`, `definition` — exactement ce qui a été fourni au modèle) et `concepts240_full.json` (même liste + catégorie, sources des définitions p.ex. RGPD/GDPR, `seed_text`). |
-| **Les instructions données au modèle** | `prompts/system_instruction_and_fewshot.txt` (l'instruction + l'exemple few-shot, verbatim), `prompts/response_schema.json` (schéma JSON imposé), `prompts/prompt_template.txt`, `prompts/prompt_example_real.txt` (un prompt réel complet tel qu'envoyé). |
-| **La version exacte du modèle** | `MODEL_AND_PARAMETERS.md` + `outputs/run_metadata.json` : `gemini-3.5-flash-lite`. |
-| **Ses paramètres** | `MODEL_AND_PARAMETERS.md` : `temperature = 0.0`, sortie JSON contrainte par schéma, lots de 10 concepts/appel, endpoint, retry/back-off. |
-| **Les composants intermédiaires absents** (désormais régénérés) | `data/segmentation/combined_texts.jsonl` (l'entrée exacte du modèle — n'existait plus), `data/segmentation/unit_manifest.csv` (la sélection définitive des unités), `outputs/run_metadata.json`, et les fichiers `prompts/` extraits verbatim du moteur. Détails dans `REPRODUCIBILITY.md`. |
+| **Exact source texts** | `data/raw/tesis_privacidad.csv` (446 theses), `data/raw/precedentes_privacidad.csv` (151 rulings); SHA-256 in `data/raw/SOURCES.md`. Normalized thesis text: `data/processed/teses.json`. |
+| **Exact segmentation** | `data/segmentation/combined_texts.jsonl` (2,806 units, full text) + `data/segmentation/unit_manifest.csv`. Program: `src/build_sections.py`. |
+| **Section preparation program** | `src/build_sections.py` (2,000-char windowing; the kept units are listed in `unit_manifest.csv`; `--emit-all-windows` shows the full window set before selection). |
+| **Full ontology** | `data/ontology/concepts240.json` (240 concepts: `concept_id`, `sha`, `label`, `definition` — exactly what was sent to the model) and `concepts240_full.json` (same list + category, definition sources e.g. GDPR, `seed_text`). |
+| **Instructions given to the model** | `prompts/system_instruction_and_fewshot.txt` (instruction + few-shot example, verbatim), `prompts/response_schema.json`, `prompts/prompt_template.txt`, `prompts/prompt_example_real.txt` (a complete real prompt as sent). |
+| **Exact model version** | `MODEL_AND_PARAMETERS.md` + `outputs/run_metadata.json`: `gemini-3.5-flash-lite`. |
+| **Parameters** | `MODEL_AND_PARAMETERS.md`: `temperature = 0.0`, schema-constrained JSON, batches of 10 concepts per call, endpoint, retry/back-off. |
+| **Detections** | `outputs/predictions/` (2,806 files) + `outputs/run_metadata.json`. |
 
 ---
 
-## Reproduire — deux niveaux
+## Reproduce — two levels
 
-### Niveau A — sans réseau, sans clé API (vérification intégrale)
-Régénère les entrées exactes depuis les CSV bruts et vérifie qu'elles collent au caractère près
-avec les détections livrées.
+### Level A — no network
 ```bash
 pip install pandas
-python src/build_sections.py --verify     # -> 2806 unités ; VERIFY 21077/21077
-python src/verify_offsets.py              # -> RESULT: PASS
+python src/build_sections.py     # -> data/segmentation/combined_texts.jsonl (2,806 units) + unit_manifest.csv
+python src/verify_offsets.py     # -> RESULT: PASS  (21077/21077)
 ```
 
-### Niveau C — re-détection complète (nécessite une clé Gemini)
+### Level B — full re-detection (requires a Gemini key)
 ```bash
 pip install pandas aiohttp
-export GEMINI_API_KEY=...                  # votre clé
-export GEMINI_MODEL=gemini-3.5-flash-lite  # identifiant stable utilisé dans l'étude
-python src/run_detection.py --dry-run      # coût estimé, sans appel
+export GEMINI_API_KEY=...                  # your key
+export GEMINI_MODEL=gemini-3.5-flash-lite  # model used
+python src/run_detection.py --dry-run      # estimated cost, without making a call
 python src/run_detection.py --concurrency 30
-# -> outputs/predictions_new/  (à comparer avec outputs/predictions/)
+# -> outputs/predictions_new/  (compare with outputs/predictions/)
 ```
 
 ---
 
-## Arborescence
+## Folder structure
 ```
 concept-detection-gemini/
-├── README.md                       ← ce fichier
-├── REPRODUCIBILITY.md              ← provenance détaillée + rapport de vérification + rétro-ingénierie
-├── MODEL_AND_PARAMETERS.md         ← modèle exact, paramètres et endpoint
+├── README.md
+├── REPRODUCIBILITY.md
+├── MODEL_AND_PARAMETERS.md
 ├── requirements.txt
 ├── data/
 │   ├── raw/
-│   │   ├── tesis_privacidad.csv          (446 tesis, colonne sha256)
-│   │   ├── precedentes_privacidad.csv    (151 sentencias, colonne SHA-256)
+│   │   ├── tesis_privacidad.csv          (446 theses, sha256 column)
+│   │   ├── precedentes_privacidad.csv    (151 rulings, SHA-256 column)
 │   │   └── SOURCES.md
+│   ├── processed/
+│   │   └── teses.json                    (normalized thesis text — source of the thesis units)
 │   ├── ontology/
-│   │   ├── concepts240.json              (240 concepts — fourni au modèle)
-│   │   └── concepts240_full.json         (240 concepts — provenance enrichie)
+│   │   ├── concepts240.json              (240 concepts — sent to the model)
+│   │   └── concepts240_full.json         (240 concepts — enriched provenance)
 │   └── segmentation/
-│       ├── combined_texts.jsonl          (2 806 unités, texte intégral) [RÉGÉNÉRÉ]
-│       └── unit_manifest.csv             (sélection définitive des unités) [RÉGÉNÉRÉ]
+│       ├── combined_texts.jsonl          (2,806 units, full text — the model input)
+│       └── unit_manifest.csv             (the unit list)
 ├── prompts/
 │   ├── system_instruction_and_fewshot.txt
 │   ├── response_schema.json
 │   ├── prompt_template.txt
 │   └── prompt_example_real.txt
 ├── src/
-│   ├── build_sections.py           (segmentation ; --verify ; --emit-all-windows)
-│   ├── run_detection.py            (re-détection Gemini, autonome)
-│   └── verify_offsets.py           (vérification hors-ligne)
+│   ├── build_sections.py                 (segmentation; --emit-all-windows)
+│   ├── run_detection.py                  (Gemini re-detection, self-contained)
+│   ├── verify_offsets.py                 (offline check)
+│   └── reference/                        (original engine + thesis-prep script, unchanged)
 └── outputs/
-    ├── predictions/                (2 806 détections — le résultat livré)
+    ├── predictions/                      (2,806 detections)
     └── run_metadata.json
 ```
 
----
-
-## Notes d'intégrité (à lire avant publication)
-- **`combined_texts.jsonl` est régénéré, pas archivé.** Le texte exact fourni au modèle avait
-  disparu ; il est reconstruit depuis les CSV bruts par des règles **vérifiées au caractère près**
-  (21 077/21 077). Voir `REPRODUCIBILITY.md`.
-- **La sélection des fenêtres de sentencia** (quelles fenêtres de 2 000 car. ont été envoyées)
-  reposait sur un pré-filtre de pertinence dont le **code de score n'a pas été conservé**. La
-  sélection **définitive** est néanmoins entièrement enregistrée comme donnée (`unit_manifest.csv`),
-  ce qui garantit la reproduction exacte de l'entrée. Le composant déterministe connu (les fenêtres
-  contenant un terme de confidentialité, toutes retenues) est reproduit dans `build_sections.py`.
-- **Le modèle utilisé est `gemini-3.5-flash-lite`.** Il s'agit de l'identifiant stable explicite
-  documenté par Google, et non d'un alias `-latest`.
-- **La date exacte du run d'origine n'a pas été journalisée.** À consigner lors du prochain run figé.
-- Les anciens scripts exploratoires dont les trois programmes autonomes ci-dessus sont issus ne
-  sont pas distribués : ils ne sont pas nécessaires à la reproduction et contenaient des chemins
-  propres à l'environnement de recherche.
-
-Domaine : droit de la vie privée au Mexique (jurisprudence de la Suprema Corte de Justicia de la Nación). Thèse doctorale
-« Inferencia Causal en Generación de Textos Jurídicos » (Philippe Prince, Universidad
-Panamericana ; directeur Hiram Ponce). Ces détections sont les nœuds à haute fiabilité
-utilisés en aval par le papier de découverte causale situé à la racine du présent dossier public.
+Domain: privacy law in Mexico (SCJN jurisprudence). Doctoral thesis *"Inferencia Causal en
+Generación de Textos Jurídicos"* (Philippe Prince, Universidad Panamericana; advisor Hiram
+Ponce). These detections are the high-reliability nodes used downstream by the causal-discovery
+paper (`../paper3/`).

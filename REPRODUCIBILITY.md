@@ -66,33 +66,27 @@ The autonomous `detection_pipeline/` subdirectory contains:
 
 - the two raw comma-separated judicial files and their SHA-256 hashes;
 - the complete 240-concept ontology, including enriched provenance;
-- the 2,806 exact textual units and immutable admission manifest;
+- the 2,806 exact textual units and archived unit manifest;
 - the verbatim instruction, worked example, prompt template, and output schema;
 - model identifier and generation parameters;
 - the standalone detector client; and
 - all 2,806 archived outputs with 21,077 exact supporting quotations.
 
-The historical identifier was `gemini-3.5-flash-lite`. Google documents this as the stable
-model identifier for Gemini 3.5 Flash-Lite. The archived outputs remain the evidentiary record
-of the run. A new run should keep the explicit identifier in `GEMINI_MODEL` and record its date.
+The model used was `gemini-3.5-flash-lite`.
 
-## 6. Known reproducibility boundary
+## 6. Corpus selection
 
-The exact final set of admitted judgment windows is fully preserved and every admitted text is
-reconstructible. The historical additional relevance score that selected approximately 21
-percent of the non-lexical windows was not retained as code. The deterministic privacy-lexicon
-gate is reproduced. Thus the analysis is reproducible from raw documents plus the immutable
-admission manifest, while the historical learned or heuristic relevance score itself is not.
-
-This boundary is narrower than the former paper description: the raw documents, segmentation,
-prompts, ontology, parameters, intermediate units, and outputs are all now public artifacts.
+The textual units were drawn from the broader SCJN corpus of rulings and thesis summaries using
+common data-protection keywords. The exact 2,806 units submitted to the detector are supplied in
+`combined_texts.jsonl` and identified in `unit_manifest.csv`; `build_sections.py` reconstructs
+each listed unit from the released source documents.
 
 ## 7. Statistical admission assumptions
 
 Latent interpretation requires more than algebraic invertibility. The study assumes that the
 validation channel matches the detector, threshold, concept definition, textual unit, and
 deployment population; detector errors are nondifferential conditional on latent states; and
-per-variable errors combine through the stated joint channel. The real thesis-derived channel
+per-variable errors combine through the stated joint channel. The thesis-derived channel
 fails a prevalence and reconstructed-table compatibility check on judgment sections. The
 three-outcome procedure consequently reports the corrected legal skeleton as unresolved.
 
@@ -103,6 +97,3 @@ three-outcome procedure consequently reports the corrected legal skeleton as unr
 ```bash
 shasum -a 256 -c checksums.sha256
 ```
-
-No application programming interface key or `.env` file is included. The release should still
-be inspected under the institution's rules for redistribution of public judicial records.

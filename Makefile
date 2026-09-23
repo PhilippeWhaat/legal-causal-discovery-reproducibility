@@ -3,7 +3,7 @@ PYTHON ?= python3
 .PHONY: verify-detection test reproduce verify
 
 verify-detection:
-	cd detection_pipeline && $(PYTHON) src/build_sections.py --verify
+	cd detection_pipeline && $(PYTHON) src/build_sections.py
 	cd detection_pipeline && $(PYTHON) src/verify_offsets.py
 
 test:
