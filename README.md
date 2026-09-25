@@ -1,9 +1,8 @@
 # Covariance-aware causal skeleton recovery
 
 This is the publication-ready companion to **"Covariance-Aware Causal Skeleton
-Recovery from Classifier-Derived Binary Variables."** It contains the Overleaf source,
-the four manuscript figures, the exact legal inputs and archived concept detections,
-the five hypothesis-oriented analyses, and the reference results.
+Recovery from Classifier-Derived Binary Variables."** It contains the exact legal inputs and archived concept detections,
+the five hypothesis-oriented analyses, figure-generation scripts, and the reference results.
 
 ## Start here
 
@@ -45,8 +44,6 @@ matches. See `detection_pipeline/README.md` for the optional external re-detecti
 
 | Path | Purpose |
 |---|---|
-| `paper/paper.tex` | Final manuscript |
-| `paper/figures/` | The figures cited by the manuscript |
 | `src/measurement_error.py` | Scalar inverse-matrix comparator |
 | `src/covariance_test.py` | Proposed full-covariance conditional-independence test |
 | `src/graph_search.py` | Stable-order skeleton search and graph metrics |
