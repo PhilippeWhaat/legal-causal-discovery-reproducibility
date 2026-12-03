@@ -1,7 +1,6 @@
 """Figures for power, graph recovery, successful calibration, and real graphs."""
 import json
 import os
-import textwrap
 
 import matplotlib
 matplotlib.use("Agg")
@@ -20,33 +19,41 @@ COLORS = {
 }
 
 
+CHANNEL_TICKS = ["Se 0.95\nSp 0.95", "Se 0.90\nSp 0.90", "Se 0.80\nSp 0.95",
+                 "Se 0.667\nSp 0.888"]
+plt.rcParams.update({"font.size": 7, "axes.titlesize": 7.5, "axes.labelsize": 7,
+                     "xtick.labelsize": 6.5, "ytick.labelsize": 6.5,
+                     "axes.spines.top": False, "axes.spines.right": False})
+
+
 def operating_region():
     power = json.load(open(os.path.join(C.RESULTS, "step34_power_validation.json")))
     recovery = json.load(open(os.path.join(C.RESULTS, "step35_graph_recovery.json")))
-    fig, axes = plt.subplots(1, 3, figsize=(14.5, 4.2))
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.6))
 
     ax = axes[0]
     labels = {
-        "high symmetric": "Sensitivity 0.95, specificity 0.95",
-        "moderate symmetric": "Sensitivity 0.90, specificity 0.90",
-        "asymmetric": "Sensitivity 0.80, specificity 0.95",
-        "legal calibration": "Sensitivity 0.667, specificity 0.888",
+        "high symmetric": "Se 0.95, Sp 0.95",
+        "moderate symmetric": "Se 0.90, Sp 0.90",
+        "asymmetric": "Se 0.80, Sp 0.95",
+        "legal calibration": "Se 0.667, Sp 0.888",
     }
     for index, channel in enumerate(labels):
         rows = sorted([row for row in power["rows"]
                        if row["channel_name"] == channel and row["effect"] == "moderate"],
                       key=lambda row: row["sample_size"])
         ax.plot([row["sample_size"] for row in rows],
-                [row["covariance"] for row in rows], marker="o", linewidth=2,
-                label=labels[channel])
+                [row["covariance"] for row in rows], marker="o", markersize=3,
+                linewidth=1.2, label=labels[channel])
     ax.set_xscale("log")
+    ax.minorticks_off()
     ax.set_xticks([250, 500, 1000, 2500])
     ax.set_xticklabels(["250", "500", "1,000", "2,500"])
     ax.set_ylim(-.03, 1.04)
     ax.set_xlabel("Sample size")
-    ax.set_ylabel("Probability of detecting dependence")
-    ax.set_title("A. Power under moderate dependence")
-    ax.legend(frameon=False, fontsize=7, loc="lower right")
+    ax.set_ylabel("Power")
+    ax.set_title("A. Power, moderate dependence")
+    ax.legend(frameon=False, fontsize=6, loc="lower right", handlelength=1.5)
 
     selected = [row for row in recovery["rows"] if row["sample_size"] == 2500]
     channels = ["high", "moderate", "asymmetric", "legal calibration"]
@@ -62,12 +69,10 @@ def operating_region():
         ax.bar(x + (offset - 1.5) * width, values, width, label=label,
                color=COLORS[method])
     ax.set_xticks(x)
-    ax.set_xticklabels(["0.95 / 0.95", "0.90 / 0.90", "0.80 / 0.95", "0.667 / 0.888"],
-                       rotation=20, ha="right")
+    ax.set_xticklabels(CHANNEL_TICKS)
     ax.set_ylim(0, 1.05)
-    ax.set_ylabel("Exact skeleton recovery rate")
-    ax.set_xlabel("Sensitivity / specificity")
-    ax.set_title("B. Exact recovery at 2,500 observations")
+    ax.set_ylabel("Exact recovery rate")
+    ax.set_title("B. Exact recovery, n = 2,500")
     method_handles, method_legend = ax.get_legend_handles_labels()
 
     ax = axes[2]
@@ -75,19 +80,19 @@ def operating_region():
         values = [next(row["f1"] for row in selected
                        if row["channel_name"] == channel and row["method"] == method)
                   for channel in channels]
-        ax.plot(x, values, marker="o", linewidth=2, label=label,
+        ax.plot(x, values, marker="o", markersize=3, linewidth=1.2, label=label,
                 color=COLORS[method])
     ax.set_xticks(x)
-    ax.set_xticklabels(["0.95 / 0.95", "0.90 / 0.90", "0.80 / 0.95", "0.667 / 0.888"],
-                       rotation=20, ha="right")
+    ax.set_xticklabels(CHANNEL_TICKS)
+    ax.set_xlim(-.4, len(channels) - .6)
     ax.set_ylim(0, 1.05)
-    ax.set_ylabel("Harmonic mean of precision and recall")
-    ax.set_xlabel("Sensitivity / specificity")
-    ax.set_title("C. Overall skeleton accuracy")
-    fig.legend(method_handles, method_legend, frameon=False, fontsize=8,
-               ncol=4, loc="lower center", bbox_to_anchor=(.66, -.01))
-    fig.tight_layout(rect=(0, .09, 1, 1))
-    fig.savefig(os.path.join(C.FIGURES, "fig_positive_operating_region.png"), dpi=240)
+    ax.set_ylabel("Harmonic mean")
+    ax.set_title("C. Harmonic mean, n = 2,500")
+    fig.legend(method_handles, method_legend, frameon=False, fontsize=6.5,
+               ncol=4, loc="lower center", bbox_to_anchor=(.5, 0.0),
+               handlelength=1.2, columnspacing=1.2)
+    fig.tight_layout(pad=0.3, w_pad=1.2, rect=(0, .07, 1, 1))
+    fig.savefig(os.path.join(C.FIGURES, "fig_positive_operating_region.png"), dpi=400)
     plt.close(fig)
 
 
@@ -97,6 +102,15 @@ def graph_from_edges(edges, directed=False):
     return graph
 
 
+def draw_labels(ax, position, labels, placement, fontsize):
+    """Place each label beside its node without crossing incident edges."""
+    for name, (x, y) in position.items():
+        dx, dy, ha, va = placement[name]
+        ax.text(x + dx, y + dy, labels[name], ha=ha, va=va, fontsize=fontsize,
+                linespacing=1.0, zorder=4,
+                bbox=dict(boxstyle="square,pad=0.05", facecolor="white", edgecolor="none"))
+
+
 def successful_benchmark():
     result = json.load(open(os.path.join(C.RESULTS, "step36_calibrated_legal_scale.json")))
     names = result["node_names"]
@@ -104,33 +118,42 @@ def successful_benchmark():
                       ((0, 1), (0, 2), (1, 3), (1, 4), (2, 5), (2, 6), (6, 7))]
     observed = result["representative"]["edges"]["observed"]
     corrected = result["representative"]["edges"]["covariance_estimated_channel"]
+    # Leaves alternate between two rows so that every label fits on one line.
     position = {
-        names[0]: (0, 2), names[1]: (-1.4, 1), names[2]: (1.4, 1),
-        names[3]: (-2.2, 0), names[4]: (-.7, 0), names[5]: (.7, 0),
-        names[6]: (2.2, 0), names[7]: (2.2, -1.1),
+        names[0]: (0, 2.2), names[1]: (-1.5, 1.1), names[2]: (1.5, 1.1),
+        names[3]: (-2.3, 0), names[4]: (-.75, -.75), names[5]: (.75, 0),
+        names[6]: (2.3, -.75), names[7]: (2.3, -1.85),
     }
-    fig, axes = plt.subplots(1, 3, figsize=(14.5, 4.8))
+    labels = {name: name for name in names}
+    below = (0, -.2, "center", "top")
+    placement = {
+        names[0]: (0, .2, "center", "bottom"), names[1]: (-.27, 0, "right", "center"),
+        names[2]: (.27, 0, "left", "center"), names[3]: below, names[4]: below,
+        names[5]: below, names[6]: (.27, 0, "left", "center"), names[7]: below,
+    }
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.9))
     panels = [
-        (truth_directed, True, "A. Planted causal graph", "#2f4858"),
-        (observed, False, "B. Naive observed skeleton\n13 edges", "#a93d40"),
-        (corrected, False, "C. Corrected skeleton\n7 of 7 edges, no extras", "#17705b"),
+        (truth_directed, True, "A. Planted causal graph\n7 directed edges", "#2f4858"),
+        (observed, False, f"B. Observed-label skeleton\n{len(observed)} edges", "#a93d40"),
+        (corrected, False, "C. Covariance-aware skeleton\n7 of 7 edges, no extras", "#17705b"),
     ]
+    node_size = 55
     for ax, (edges, directed, title, color) in zip(axes, panels):
         graph = graph_from_edges(edges, directed)
         graph.add_nodes_from(names)
-        nx.draw_networkx_nodes(graph, position, ax=ax, node_color="#eef4f4",
-                               edgecolors=color, node_size=1150, linewidths=1.5)
-        edge_options = {"edge_color": color, "width": 1.8}
+        edge_options = {"edge_color": color, "width": 1.0, "node_size": node_size}
         if directed:
-            edge_options.update(arrows=True, arrowsize=18,
-                                connectionstyle="arc3,rad=0.02")
+            edge_options.update(arrows=True, arrowstyle="-|>", arrowsize=7)
         nx.draw_networkx_edges(graph, position, ax=ax, **edge_options)
-        wrapped = {name: "\n".join(textwrap.wrap(name, 13)) for name in names}
-        nx.draw_networkx_labels(graph, position, labels=wrapped, ax=ax, font_size=7)
-        ax.set_title(title, fontsize=11)
+        nx.draw_networkx_nodes(graph, position, ax=ax, node_color="#eef4f4",
+                               edgecolors=color, node_size=node_size, linewidths=1.0)
+        draw_labels(ax, position, labels, placement, 6.5)
+        ax.set_title(title, fontsize=7.5)
+        ax.set_xlim(-3.15, 3.55)
+        ax.set_ylim(-2.25, 2.6)
         ax.axis("off")
-    fig.tight_layout()
-    fig.savefig(os.path.join(C.FIGURES, "fig_successful_calibrated_graph.png"), dpi=240)
+    fig.tight_layout(pad=0.3, w_pad=0.6)
+    fig.savefig(os.path.join(C.FIGURES, "fig_successful_calibrated_graph.png"), dpi=400)
     plt.close(fig)
 
 
@@ -160,30 +183,37 @@ def empirical_graphs():
         ("observed_cluster_robust", "B. Ruling-cluster covariance", "#547aa5"),
         ("corrected_cluster_estimated_channel", "C. Corrected search: unresolved", "#d08b3e"),
     ]
-    fig, axes = plt.subplots(1, 3, figsize=(15, 6.4))
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 3.35))
     for ax, (key, title, color) in zip(axes, panels):
         analysis = analyses[key]
         graph = graph_from_edges(analysis["edges"])
         graph.add_nodes_from(all_names)
-        nx.draw_networkx_nodes(graph, position, ax=ax, node_color="#f7fafb",
-                               edgecolors=color, node_size=480, linewidths=1.4)
         nx.draw_networkx_edges(
             graph, position, ax=ax, edge_color=color,
-            alpha=.55 if key == "corrected_cluster_estimated_channel" else .72,
-            width=.9, style="dashed" if key == "corrected_cluster_estimated_channel" else "solid")
+            alpha=.6 if key == "corrected_cluster_estimated_channel" else .75,
+            width=.6, style="dashed" if key == "corrected_cluster_estimated_channel" else "solid")
+        nx.draw_networkx_nodes(graph, position, ax=ax, node_color="#f7fafb",
+                               edgecolors=color, node_size=120, linewidths=.9)
         nx.draw_networkx_labels(graph, position, labels=number, ax=ax,
-                                font_size=7.5, font_weight="bold")
+                                font_size=5.5, font_weight="bold")
         subtitle = f"{analysis['edge_count']} retained edges"
         if key == "corrected_cluster_estimated_channel":
             fraction = analysis["negative_reconstructions"] / analysis["tests"]
-            subtitle += f"; {100 * fraction:.1f}% tests infeasible"
-        ax.set_title(title + "\n" + subtitle, fontsize=10)
+            subtitle += f"; {100 * fraction:.1f}% of tests infeasible"
+        ax.set_title(title + "\n" + subtitle, fontsize=7.5)
+        ax.set_xlim(-1.18, 1.18)
+        ax.set_ylim(-1.18, 1.18)
+        ax.set_aspect("equal")
         ax.axis("off")
     legend = [f"{number[name]}  {translation[name]}" for name in all_names]
-    fig.text(.5, .015, "    |    ".join(legend[:6]) + "\n" + "    |    ".join(legend[6:]),
-             ha="center", va="bottom", fontsize=7)
-    fig.tight_layout(rect=(0, .10, 1, 1))
-    fig.savefig(os.path.join(C.FIGURES, "fig_empirical_graph_comparison.png"), dpi=240)
+    columns = 3
+    rows = int(np.ceil(len(legend) / columns))
+    for index, text in enumerate(legend):
+        column, row = divmod(index, rows)
+        fig.text(.07 + .33 * column, .165 - .04 * row, text, ha="left", va="top",
+                 fontsize=6.5)
+    fig.subplots_adjust(left=.01, right=.99, top=.87, bottom=.2, wspace=.06)
+    fig.savefig(os.path.join(C.FIGURES, "fig_empirical_graph_comparison.png"), dpi=400)
     plt.close(fig)
 
 

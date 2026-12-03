@@ -18,6 +18,7 @@ FILES = (
     "step14_seq_diagnostic.json",
     "step16_orientation.json",
     "step20_necessity_orient.json",
+    "experiment_06_robustness.json",
 )
 
 

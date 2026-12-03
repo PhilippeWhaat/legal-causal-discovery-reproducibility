@@ -18,6 +18,7 @@ SCRIPTS = (
     "orientation_01_sequence.py",
     "orientation_02_appearance.py",
     "orientation_03_necessity.py",
+    "experiment_06_robustness.py",
     "make_conceptual_figure.py",
     "make_result_figures.py",
 )
