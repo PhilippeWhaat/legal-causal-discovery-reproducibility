@@ -48,7 +48,7 @@ def operating_region():
     ax.set_xscale("log")
     ax.minorticks_off()
     ax.set_xticks([250, 500, 1000, 2500])
-    ax.set_xticklabels(["250", "500", "1,000", "2,500"])
+    ax.set_xticklabels(["250", "500", "1000", "2500"])
     ax.set_ylim(-.03, 1.04)
     ax.set_xlabel("Sample size")
     ax.set_ylabel("Power")
@@ -72,7 +72,7 @@ def operating_region():
     ax.set_xticklabels(CHANNEL_TICKS)
     ax.set_ylim(0, 1.05)
     ax.set_ylabel("Exact recovery rate")
-    ax.set_title("B. Exact recovery, n = 2,500")
+    ax.set_title("B. Exact recovery, n = 2500")
     method_handles, method_legend = ax.get_legend_handles_labels()
 
     ax = axes[2]
@@ -87,7 +87,7 @@ def operating_region():
     ax.set_xlim(-.4, len(channels) - .6)
     ax.set_ylim(0, 1.05)
     ax.set_ylabel("Harmonic mean")
-    ax.set_title("C. Harmonic mean, n = 2,500")
+    ax.set_title("C. Harmonic mean, n = 2500")
     fig.legend(method_handles, method_legend, frameon=False, fontsize=6.5,
                ncol=4, loc="lower center", bbox_to_anchor=(.5, 0.0),
                handlelength=1.2, columnspacing=1.2)
