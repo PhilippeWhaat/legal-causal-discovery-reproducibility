@@ -47,7 +47,10 @@ copy of those detections is shipped.
 6. `experiment_05_legal_deployment.py` — the clustered Mexican legal deployment.
 7. `orientation_01_sequence.py`, `orientation_02_appearance.py`, and
    `orientation_03_necessity.py` — the three orientation diagnostics.
-8. Figure scripts and `verify_release.py`.
+8. `experiment_06_robustness.py` — significance levels 0.001, 0.01, and 0.05; random graphs
+   with 8, 16, and 32 nodes; correlated and differential classifier errors; errors in the
+   reference labels; and an audit of negative reconstructed cells near zero.
+9. Figure scripts and `verify_release.py`.
 
 The random seeds, sample sizes, channels, thresholds, and replication counts are declared in
 the corresponding scripts and summarized in Appendix A of the manuscript.
@@ -56,7 +59,8 @@ the corresponding scripts and summarized in Appendix A of the manuscript.
 
 `src/verify_release.py` parses generated and reference JSON and requires exact object equality.
 The verified set covers detector calibration, both error-regime analyses, null calibration,
-power, full graph recovery, estimated-channel recovery, the real legal graph, and orientation.
+power, full graph recovery, estimated-channel recovery, the real legal graph, orientation, and
+the sensitivity and robustness analyses.
 Figures are regenerated from those JSON objects; binary image equality is not required because
 font rendering can differ across operating systems.
 

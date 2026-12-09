@@ -13,7 +13,7 @@ ALPHA = 0.01
 MAX_COND = 2
 
 
-def skeleton(binary, groups, channels, channel_cov=None):
+def skeleton(binary, groups, channels, channel_cov=None, alpha=ALPHA):
     p = binary.shape[1]
     adjacency = np.ones((p, p), dtype=bool)
     np.fill_diagonal(adjacency, False)
@@ -40,7 +40,7 @@ def skeleton(binary, groups, channels, channel_cov=None):
                     diagnostics["negative_reconstructions"] += not result["feasible"]
                     # An infeasible reconstruction is unresolved, not evidence
                     # of independence.  It therefore cannot delete an edge.
-                    if result["feasible"] and result["p_value"] > ALPHA:
+                    if result["feasible"] and result["p_value"] > alpha:
                         cuts.append((i, j))
                         break
         for i, j in cuts:

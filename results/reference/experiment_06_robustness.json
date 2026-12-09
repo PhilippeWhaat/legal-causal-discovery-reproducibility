@@ -1,0 +1,3069 @@
+{
+  "significance_levels": [
+    0.001,
+    0.01,
+    0.05
+  ],
+  "alpha_other_analyses": 0.01,
+  "significance_level": {
+    "null": [
+      {
+        "alpha": 0.001,
+        "marginal": {
+          "scenarios": 100,
+          "scalar_max": 0.18,
+          "scalar_mean": 0.031740000000000004,
+          "scalar_cases_over_2_5_alpha": 78,
+          "covariance_max": 0.004,
+          "covariance_mean": 0.00032,
+          "covariance_cases_over_2_5_alpha": 4,
+          "rounding_tolerance_covariance_max": 0.004,
+          "rounding_tolerance_cases_over_2_5_alpha": 5,
+          "rounding_tolerance_changed_scenarios": 1
+        },
+        "conditional": {
+          "scenarios": 6,
+          "scalar_max": 0.036,
+          "scalar_mean": 0.011999999999999999,
+          "scalar_cases_over_2_5_alpha": 4,
+          "covariance_max": 0.0,
+          "covariance_mean": 0.0,
+          "covariance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_covariance_max": 0.0,
+          "rounding_tolerance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_changed_scenarios": 0
+        }
+      },
+      {
+        "alpha": 0.01,
+        "marginal": {
+          "scenarios": 100,
+          "scalar_max": 0.25,
+          "scalar_mean": 0.08390000000000003,
+          "scalar_cases_over_2_5_alpha": 76,
+          "covariance_max": 0.018,
+          "covariance_mean": 0.0041600000000000005,
+          "covariance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_covariance_max": 0.018,
+          "rounding_tolerance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_changed_scenarios": 1
+        },
+        "conditional": {
+          "scenarios": 6,
+          "scalar_max": 0.08,
+          "scalar_mean": 0.035,
+          "scalar_cases_over_2_5_alpha": 4,
+          "covariance_max": 0.006,
+          "covariance_mean": 0.003333333333333334,
+          "covariance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_covariance_max": 0.006,
+          "rounding_tolerance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_changed_scenarios": 0
+        }
+      },
+      {
+        "alpha": 0.05,
+        "marginal": {
+          "scenarios": 100,
+          "scalar_max": 0.41,
+          "scalar_mean": 0.17906000000000002,
+          "scalar_cases_over_2_5_alpha": 63,
+          "covariance_max": 0.07,
+          "covariance_mean": 0.025539999999999997,
+          "covariance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_covariance_max": 0.07,
+          "rounding_tolerance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_changed_scenarios": 7
+        },
+        "conditional": {
+          "scenarios": 6,
+          "scalar_max": 0.168,
+          "scalar_mean": 0.11,
+          "scalar_cases_over_2_5_alpha": 2,
+          "covariance_max": 0.056,
+          "covariance_mean": 0.021,
+          "covariance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_covariance_max": 0.056,
+          "rounding_tolerance_cases_over_2_5_alpha": 0,
+          "rounding_tolerance_changed_scenarios": 0
+        }
+      }
+    ],
+    "power": [
+      {
+        "channel_name": "high symmetric",
+        "effect": "weak",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.106,
+          "0.01": 0.282,
+          "0.05": 0.518
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "weak",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.31,
+          "0.01": 0.586,
+          "0.05": 0.82
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "weak",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 0.766,
+          "0.01": 0.938,
+          "0.05": 0.98
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "weak",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 0.996,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "moderate",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.68,
+          "0.01": 0.882,
+          "0.05": 0.964
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "moderate",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.968,
+          "0.01": 0.996,
+          "0.05": 0.998
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "moderate",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "moderate",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "strong",
+        "sample_size": 250,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "strong",
+        "sample_size": 500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "strong",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "high symmetric",
+        "effect": "strong",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "weak",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.044,
+          "0.01": 0.17,
+          "0.05": 0.364
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "weak",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.122,
+          "0.01": 0.314,
+          "0.05": 0.554
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "weak",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 0.372,
+          "0.01": 0.638,
+          "0.05": 0.856
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "weak",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 0.952,
+          "0.01": 0.992,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "moderate",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.332,
+          "0.01": 0.64,
+          "0.05": 0.832
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "moderate",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.826,
+          "0.01": 0.95,
+          "0.05": 0.982
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "moderate",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 0.992,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "moderate",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "strong",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.96,
+          "0.01": 0.996,
+          "0.05": 0.998
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "strong",
+        "sample_size": 500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "strong",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "moderate symmetric",
+        "effect": "strong",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "weak",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.03,
+          "0.01": 0.112,
+          "0.05": 0.3
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "weak",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.11,
+          "0.01": 0.308,
+          "0.05": 0.544
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "weak",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 0.354,
+          "0.01": 0.636,
+          "0.05": 0.844
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "weak",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 0.938,
+          "0.01": 0.98,
+          "0.05": 0.996
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "moderate",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.294,
+          "0.01": 0.588,
+          "0.05": 0.81
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "moderate",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.744,
+          "0.01": 0.894,
+          "0.05": 0.97
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "moderate",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 0.986,
+          "0.01": 0.996,
+          "0.05": 0.996
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "moderate",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "strong",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.864,
+          "0.01": 0.968,
+          "0.05": 0.996
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "strong",
+        "sample_size": 500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "strong",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "asymmetric",
+        "effect": "strong",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "weak",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.002,
+          "0.01": 0.016,
+          "0.05": 0.114
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "weak",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.012,
+          "0.01": 0.062,
+          "0.05": 0.224
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "weak",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 0.034,
+          "0.01": 0.144,
+          "0.05": 0.358
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "weak",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 0.19,
+          "0.01": 0.422,
+          "0.05": 0.704
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "moderate",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.032,
+          "0.01": 0.154,
+          "0.05": 0.352
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "moderate",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.112,
+          "0.01": 0.348,
+          "0.05": 0.628
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "moderate",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 0.424,
+          "0.01": 0.726,
+          "0.05": 0.866
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "moderate",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 0.96,
+          "0.01": 0.994,
+          "0.05": 0.998
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "strong",
+        "sample_size": 250,
+        "power": {
+          "0.001": 0.17,
+          "0.01": 0.416,
+          "0.05": 0.674
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "strong",
+        "sample_size": 500,
+        "power": {
+          "0.001": 0.592,
+          "0.01": 0.848,
+          "0.05": 0.944
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "strong",
+        "sample_size": 1000,
+        "power": {
+          "0.001": 0.958,
+          "0.01": 0.998,
+          "0.05": 1.0
+        }
+      },
+      {
+        "channel_name": "legal calibration",
+        "effect": "strong",
+        "sample_size": 2500,
+        "power": {
+          "0.001": 1.0,
+          "0.01": 1.0,
+          "0.05": 1.0
+        }
+      }
+    ],
+    "tree_recovery": [
+      {
+        "alpha": 0.001,
+        "channel_name": "high",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 0.13333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9833333333333333,
+          "recall": 1.0,
+          "f1": 0.9911111111111112,
+          "structural_hamming_distance": 0.13333333333333333,
+          "exact_recovery": 0.8666666666666667
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667,
+          "mean_unresolved_test_fraction": 0.03434351102512508
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "high",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 0.9,
+          "false_negative": 0.0,
+          "precision": 0.8955555555555555,
+          "recall": 1.0,
+          "f1": 0.942450980392157,
+          "structural_hamming_distance": 0.9,
+          "exact_recovery": 0.36666666666666664
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0,
+          "mean_unresolved_test_fraction": 0.015956350728660373
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "high",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.433333333333333,
+          "false_negative": 0.0,
+          "precision": 0.6811357161357162,
+          "recall": 1.0,
+          "f1": 0.8073798876275657,
+          "structural_hamming_distance": 3.433333333333333,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0,
+          "mean_unresolved_test_fraction": 0.00492503748125937
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "moderate",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 0.6,
+          "false_negative": 0.0,
+          "precision": 0.9287037037037038,
+          "recall": 1.0,
+          "f1": 0.9611111111111111,
+          "structural_hamming_distance": 0.6,
+          "exact_recovery": 0.5333333333333333
+        },
+        "covariance": {
+          "true_positive": 6.9,
+          "false_positive": 0.13333333333333333,
+          "false_negative": 0.1,
+          "precision": 0.9833333333333333,
+          "recall": 0.9857142857142858,
+          "f1": 0.9834188034188035,
+          "structural_hamming_distance": 0.23333333333333334,
+          "exact_recovery": 0.7666666666666667,
+          "mean_unresolved_test_fraction": 0.09844945895381353
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "moderate",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 2.9,
+          "false_negative": 0.0,
+          "precision": 0.7242501942501942,
+          "recall": 1.0,
+          "f1": 0.8352611512441235,
+          "structural_hamming_distance": 2.9,
+          "exact_recovery": 0.03333333333333333
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0,
+          "mean_unresolved_test_fraction": 0.043495704655353996
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "moderate",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 6.933333333333334,
+          "false_negative": 0.0,
+          "precision": 0.5051282051282052,
+          "recall": 1.0,
+          "f1": 0.6703668261562998,
+          "structural_hamming_distance": 6.933333333333334,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0,
+          "mean_unresolved_test_fraction": 0.020240599809011047
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "asymmetric",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 0.7666666666666667,
+          "false_negative": 0.0,
+          "precision": 0.9122222222222223,
+          "recall": 1.0,
+          "f1": 0.9513398692810459,
+          "structural_hamming_distance": 0.7666666666666667,
+          "exact_recovery": 0.5
+        },
+        "covariance": {
+          "true_positive": 6.2,
+          "false_positive": 0.23333333333333334,
+          "false_negative": 0.8,
+          "precision": 0.9684523809523811,
+          "recall": 0.8857142857142858,
+          "f1": 0.9208669108669109,
+          "structural_hamming_distance": 1.0333333333333334,
+          "exact_recovery": 0.3,
+          "mean_unresolved_test_fraction": 0.12305260987654411
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "asymmetric",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.9,
+          "false_negative": 0.0,
+          "precision": 0.6607957782957783,
+          "recall": 1.0,
+          "f1": 0.7899635936245845,
+          "structural_hamming_distance": 3.9,
+          "exact_recovery": 0.03333333333333333
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.1,
+          "false_negative": 0.0,
+          "precision": 0.9875,
+          "recall": 1.0,
+          "f1": 0.9933333333333334,
+          "structural_hamming_distance": 0.1,
+          "exact_recovery": 0.9,
+          "mean_unresolved_test_fraction": 0.0660040278765806
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "asymmetric",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 7.7,
+          "false_negative": 0.0,
+          "precision": 0.47697649572649575,
+          "recall": 1.0,
+          "f1": 0.6456433904259993,
+          "structural_hamming_distance": 7.7,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0,
+          "mean_unresolved_test_fraction": 0.032819707028126005
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "legal calibration",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 5.933333333333334,
+          "false_positive": 0.13333333333333333,
+          "false_negative": 1.0666666666666667,
+          "precision": 0.9777777777777777,
+          "recall": 0.8476190476190477,
+          "f1": 0.8997125097125096,
+          "structural_hamming_distance": 1.2,
+          "exact_recovery": 0.36666666666666664
+        },
+        "covariance": {
+          "true_positive": 2.966666666666667,
+          "false_positive": 0.1,
+          "false_negative": 4.033333333333333,
+          "precision": 0.9811111111111112,
+          "recall": 0.42380952380952386,
+          "f1": 0.5711124061124061,
+          "structural_hamming_distance": 4.133333333333334,
+          "exact_recovery": 0.0,
+          "mean_unresolved_test_fraction": 0.17672151369912498
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "legal calibration",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 2.033333333333333,
+          "false_negative": 0.0,
+          "precision": 0.7828703703703704,
+          "recall": 1.0,
+          "f1": 0.8759829721362229,
+          "structural_hamming_distance": 2.033333333333333,
+          "exact_recovery": 0.06666666666666667
+        },
+        "covariance": {
+          "true_positive": 6.0,
+          "false_positive": 0.2,
+          "false_negative": 1.0,
+          "precision": 0.970436507936508,
+          "recall": 0.8571428571428573,
+          "f1": 0.9036552336552337,
+          "structural_hamming_distance": 1.2,
+          "exact_recovery": 0.3333333333333333,
+          "mean_unresolved_test_fraction": 0.17164522529395318
+        }
+      },
+      {
+        "alpha": 0.001,
+        "channel_name": "legal calibration",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 6.666666666666667,
+          "false_negative": 0.0,
+          "precision": 0.5182148407148407,
+          "recall": 1.0,
+          "f1": 0.6808260330228293,
+          "structural_hamming_distance": 6.666666666666667,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 6.8,
+          "false_positive": 0.36666666666666664,
+          "false_negative": 0.2,
+          "precision": 0.9550925925925926,
+          "recall": 0.9714285714285715,
+          "f1": 0.9607905982905983,
+          "structural_hamming_distance": 0.5666666666666667,
+          "exact_recovery": 0.5333333333333333,
+          "mean_unresolved_test_fraction": 0.11585992060535284
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "high",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 0.43333333333333335,
+          "false_negative": 0.0,
+          "precision": 0.9458333333333333,
+          "recall": 1.0,
+          "f1": 0.9711111111111113,
+          "structural_hamming_distance": 0.43333333333333335,
+          "exact_recovery": 0.5666666666666667
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667,
+          "mean_unresolved_test_fraction": 0.032727685114676656
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "high",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 2.533333333333333,
+          "false_negative": 0.0,
+          "precision": 0.7547416472416473,
+          "recall": 1.0,
+          "f1": 0.8545800366930398,
+          "structural_hamming_distance": 2.533333333333333,
+          "exact_recovery": 0.06666666666666667
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667,
+          "mean_unresolved_test_fraction": 0.01668049244630715
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "high",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 5.466666666666667,
+          "false_negative": 0.0,
+          "precision": 0.5699753949753951,
+          "recall": 1.0,
+          "f1": 0.7233707039434594,
+          "structural_hamming_distance": 5.466666666666667,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0,
+          "mean_unresolved_test_fraction": 0.004846931373023166
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "moderate",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 1.3333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.8475925925925926,
+          "recall": 1.0,
+          "f1": 0.9154575163398694,
+          "structural_hamming_distance": 1.3333333333333333,
+          "exact_recovery": 0.13333333333333333
+        },
+        "covariance": {
+          "true_positive": 6.966666666666667,
+          "false_positive": 0.2,
+          "false_negative": 0.03333333333333333,
+          "precision": 0.975925925925926,
+          "recall": 0.9952380952380953,
+          "f1": 0.984380341880342,
+          "structural_hamming_distance": 0.23333333333333334,
+          "exact_recovery": 0.8,
+          "mean_unresolved_test_fraction": 0.09370134014453907
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "moderate",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 5.433333333333334,
+          "false_negative": 0.0,
+          "precision": 0.569933954933955,
+          "recall": 1.0,
+          "f1": 0.7239779633278085,
+          "structural_hamming_distance": 5.433333333333334,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667,
+          "mean_unresolved_test_fraction": 0.042158005055846784
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "moderate",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 8.3,
+          "false_negative": 0.0,
+          "precision": 0.45985838779956434,
+          "recall": 1.0,
+          "f1": 0.6292842844925225,
+          "structural_hamming_distance": 8.3,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667,
+          "mean_unresolved_test_fraction": 0.02064152511482865
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "asymmetric",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 1.5333333333333334,
+          "false_negative": 0.0,
+          "precision": 0.8327861952861954,
+          "recall": 1.0,
+          "f1": 0.9054030501089324,
+          "structural_hamming_distance": 1.5333333333333334,
+          "exact_recovery": 0.16666666666666666
+        },
+        "covariance": {
+          "true_positive": 6.833333333333333,
+          "false_positive": 0.43333333333333335,
+          "false_negative": 0.16666666666666666,
+          "precision": 0.9472222222222223,
+          "recall": 0.9761904761904763,
+          "f1": 0.9591880341880343,
+          "structural_hamming_distance": 0.6,
+          "exact_recovery": 0.5,
+          "mean_unresolved_test_fraction": 0.11847690099966765
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "asymmetric",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 5.933333333333334,
+          "false_negative": 0.0,
+          "precision": 0.5465957653457654,
+          "recall": 1.0,
+          "f1": 0.7052102666182625,
+          "structural_hamming_distance": 5.933333333333334,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.2,
+          "false_negative": 0.0,
+          "precision": 0.975,
+          "recall": 1.0,
+          "f1": 0.9866666666666667,
+          "structural_hamming_distance": 0.2,
+          "exact_recovery": 0.8,
+          "mean_unresolved_test_fraction": 0.06474652497613402
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "asymmetric",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 8.333333333333334,
+          "false_negative": 0.0,
+          "precision": 0.4575653594771242,
+          "recall": 1.0,
+          "f1": 0.6275472112428635,
+          "structural_hamming_distance": 8.333333333333334,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0,
+          "mean_unresolved_test_fraction": 0.03229464508161338
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "legal calibration",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.06666666666666667,
+          "false_negative": 0.0,
+          "precision": 0.9916666666666667,
+          "recall": 1.0,
+          "f1": 0.9955555555555555,
+          "structural_hamming_distance": 0.06666666666666667,
+          "exact_recovery": 0.9333333333333333
+        },
+        "observed": {
+          "true_positive": 6.566666666666666,
+          "false_positive": 0.9,
+          "false_negative": 0.43333333333333335,
+          "precision": 0.8898809523809524,
+          "recall": 0.9380952380952382,
+          "f1": 0.9085989010989012,
+          "structural_hamming_distance": 1.3333333333333333,
+          "exact_recovery": 0.2
+        },
+        "covariance": {
+          "true_positive": 4.633333333333334,
+          "false_positive": 0.16666666666666666,
+          "false_negative": 2.3666666666666667,
+          "precision": 0.9721825396825398,
+          "recall": 0.661904761904762,
+          "f1": 0.7736012136012135,
+          "structural_hamming_distance": 2.533333333333333,
+          "exact_recovery": 0.03333333333333333,
+          "mean_unresolved_test_fraction": 0.22717167276263975
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "legal calibration",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 4.133333333333334,
+          "false_negative": 0.0,
+          "precision": 0.6362056462056461,
+          "recall": 1.0,
+          "f1": 0.7755329090700609,
+          "structural_hamming_distance": 4.133333333333334,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 6.333333333333333,
+          "false_positive": 0.43333333333333335,
+          "false_negative": 0.6666666666666666,
+          "precision": 0.942989417989418,
+          "recall": 0.9047619047619049,
+          "f1": 0.9193498168498168,
+          "structural_hamming_distance": 1.1,
+          "exact_recovery": 0.26666666666666666,
+          "mean_unresolved_test_fraction": 0.17450422819227857
+        }
+      },
+      {
+        "alpha": 0.01,
+        "channel_name": "legal calibration",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.06666666666666667,
+          "false_negative": 0.0,
+          "precision": 0.9916666666666667,
+          "recall": 1.0,
+          "f1": 0.9955555555555555,
+          "structural_hamming_distance": 0.06666666666666667,
+          "exact_recovery": 0.9333333333333333
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 8.2,
+          "false_negative": 0.0,
+          "precision": 0.4635798977710743,
+          "recall": 1.0,
+          "f1": 0.632594642072903,
+          "structural_hamming_distance": 8.2,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 6.933333333333334,
+          "false_positive": 0.43333333333333335,
+          "false_negative": 0.06666666666666667,
+          "precision": 0.9470899470899471,
+          "recall": 0.9904761904761905,
+          "f1": 0.9665628815628816,
+          "structural_hamming_distance": 0.5,
+          "exact_recovery": 0.6,
+          "mean_unresolved_test_fraction": 0.11185737116328949
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "high",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.16666666666666666,
+          "false_negative": 0.0,
+          "precision": 0.9800925925925926,
+          "recall": 1.0,
+          "f1": 0.9891666666666666,
+          "structural_hamming_distance": 0.16666666666666666,
+          "exact_recovery": 0.8666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 1.5,
+          "false_negative": 0.0,
+          "precision": 0.8349242424242426,
+          "recall": 1.0,
+          "f1": 0.9070315904139434,
+          "structural_hamming_distance": 1.5,
+          "exact_recovery": 0.13333333333333333
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.26666666666666666,
+          "false_negative": 0.0,
+          "precision": 0.9666666666666667,
+          "recall": 1.0,
+          "f1": 0.9822222222222223,
+          "structural_hamming_distance": 0.26666666666666666,
+          "exact_recovery": 0.7333333333333333,
+          "mean_unresolved_test_fraction": 0.03790282243019861
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "high",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 4.366666666666666,
+          "false_negative": 0.0,
+          "precision": 0.6283236208236207,
+          "recall": 1.0,
+          "f1": 0.767989726991275,
+          "structural_hamming_distance": 4.366666666666666,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.23333333333333334,
+          "false_negative": 0.0,
+          "precision": 0.9708333333333333,
+          "recall": 1.0,
+          "f1": 0.9844444444444445,
+          "structural_hamming_distance": 0.23333333333333334,
+          "exact_recovery": 0.7666666666666667,
+          "mean_unresolved_test_fraction": 0.018442524918968355
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "high",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.1,
+          "false_negative": 0.0,
+          "precision": 0.9875,
+          "recall": 1.0,
+          "f1": 0.9933333333333334,
+          "structural_hamming_distance": 0.1,
+          "exact_recovery": 0.9
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 6.966666666666667,
+          "false_negative": 0.0,
+          "precision": 0.5059236596736596,
+          "recall": 1.0,
+          "f1": 0.6703493770205307,
+          "structural_hamming_distance": 6.966666666666667,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.26666666666666666,
+          "false_negative": 0.0,
+          "precision": 0.9666666666666667,
+          "recall": 1.0,
+          "f1": 0.9822222222222223,
+          "structural_hamming_distance": 0.26666666666666666,
+          "exact_recovery": 0.7333333333333333,
+          "mean_unresolved_test_fraction": 0.005788630995287827
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "moderate",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.23333333333333334,
+          "false_negative": 0.0,
+          "precision": 0.9708333333333333,
+          "recall": 1.0,
+          "f1": 0.9844444444444445,
+          "structural_hamming_distance": 0.23333333333333334,
+          "exact_recovery": 0.7666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 2.7666666666666666,
+          "false_negative": 0.0,
+          "precision": 0.7266919191919191,
+          "recall": 1.0,
+          "f1": 0.8388802889576884,
+          "structural_hamming_distance": 2.7666666666666666,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.36666666666666664,
+          "false_negative": 0.0,
+          "precision": 0.9560185185185186,
+          "recall": 1.0,
+          "f1": 0.9761111111111112,
+          "structural_hamming_distance": 0.36666666666666664,
+          "exact_recovery": 0.7,
+          "mean_unresolved_test_fraction": 0.0921141866360679
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "moderate",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.13333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9833333333333333,
+          "recall": 1.0,
+          "f1": 0.9911111111111112,
+          "structural_hamming_distance": 0.13333333333333333,
+          "exact_recovery": 0.8666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 7.333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.4919920357420357,
+          "recall": 1.0,
+          "f1": 0.6583853022983459,
+          "structural_hamming_distance": 7.333333333333333,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.4,
+          "false_negative": 0.0,
+          "precision": 0.951851851851852,
+          "recall": 1.0,
+          "f1": 0.9738888888888889,
+          "structural_hamming_distance": 0.4,
+          "exact_recovery": 0.6666666666666666,
+          "mean_unresolved_test_fraction": 0.04839289703728682
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "moderate",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.13333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9833333333333333,
+          "recall": 1.0,
+          "f1": 0.9911111111111112,
+          "structural_hamming_distance": 0.13333333333333333,
+          "exact_recovery": 0.8666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 9.333333333333334,
+          "false_negative": 0.0,
+          "precision": 0.43072296754959294,
+          "recall": 1.0,
+          "f1": 0.601496612351685,
+          "structural_hamming_distance": 9.333333333333334,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.26666666666666666,
+          "false_negative": 0.0,
+          "precision": 0.9675925925925927,
+          "recall": 1.0,
+          "f1": 0.9825,
+          "structural_hamming_distance": 0.26666666666666666,
+          "exact_recovery": 0.7666666666666667,
+          "mean_unresolved_test_fraction": 0.023397191790351334
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "asymmetric",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.13333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9833333333333333,
+          "recall": 1.0,
+          "f1": 0.9911111111111112,
+          "structural_hamming_distance": 0.13333333333333333,
+          "exact_recovery": 0.8666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.033333333333333,
+          "false_negative": 0.0,
+          "precision": 0.7102298627298627,
+          "recall": 1.0,
+          "f1": 0.8269467377594314,
+          "structural_hamming_distance": 3.033333333333333,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.6333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9261111111111112,
+          "recall": 1.0,
+          "f1": 0.9593954248366015,
+          "structural_hamming_distance": 0.6333333333333333,
+          "exact_recovery": 0.5333333333333333,
+          "mean_unresolved_test_fraction": 0.12282275780395548
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "asymmetric",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.13333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9833333333333333,
+          "recall": 1.0,
+          "f1": 0.9911111111111112,
+          "structural_hamming_distance": 0.13333333333333333,
+          "exact_recovery": 0.8666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 7.466666666666667,
+          "false_negative": 0.0,
+          "precision": 0.4868024132730015,
+          "recall": 1.0,
+          "f1": 0.6539531470309504,
+          "structural_hamming_distance": 7.466666666666667,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.4666666666666667,
+          "false_negative": 0.0,
+          "precision": 0.9435185185185185,
+          "recall": 1.0,
+          "f1": 0.9694444444444446,
+          "structural_hamming_distance": 0.4666666666666667,
+          "exact_recovery": 0.6,
+          "mean_unresolved_test_fraction": 0.07071921350354007
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "asymmetric",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.9958333333333333,
+          "recall": 1.0,
+          "f1": 0.9977777777777778,
+          "structural_hamming_distance": 0.03333333333333333,
+          "exact_recovery": 0.9666666666666667
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 9.566666666666666,
+          "false_negative": 0.0,
+          "precision": 0.42423603944501775,
+          "recall": 1.0,
+          "f1": 0.595241208067295,
+          "structural_hamming_distance": 9.566666666666666,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.23333333333333334,
+          "false_negative": 0.0,
+          "precision": 0.9708333333333333,
+          "recall": 1.0,
+          "f1": 0.9844444444444445,
+          "structural_hamming_distance": 0.23333333333333334,
+          "exact_recovery": 0.7666666666666667,
+          "mean_unresolved_test_fraction": 0.0365330182601907
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "legal calibration",
+        "sample_size": 1000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.26666666666666666,
+          "false_negative": 0.0,
+          "precision": 0.9675925925925927,
+          "recall": 1.0,
+          "f1": 0.9825,
+          "structural_hamming_distance": 0.26666666666666666,
+          "exact_recovery": 0.7666666666666667
+        },
+        "observed": {
+          "true_positive": 6.866666666666666,
+          "false_positive": 2.2666666666666666,
+          "false_negative": 0.13333333333333333,
+          "precision": 0.7642003367003368,
+          "recall": 0.980952380952381,
+          "f1": 0.8547231263175536,
+          "structural_hamming_distance": 2.4,
+          "exact_recovery": 0.03333333333333333
+        },
+        "covariance": {
+          "true_positive": 5.833333333333333,
+          "false_positive": 0.7333333333333333,
+          "false_negative": 1.1666666666666667,
+          "precision": 0.9064766714766715,
+          "recall": 0.8333333333333335,
+          "f1": 0.8583673733673735,
+          "structural_hamming_distance": 1.9,
+          "exact_recovery": 0.06666666666666667,
+          "mean_unresolved_test_fraction": 0.28192438779413176
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "legal calibration",
+        "sample_size": 2500,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.2,
+          "false_negative": 0.0,
+          "precision": 0.975,
+          "recall": 1.0,
+          "f1": 0.9866666666666667,
+          "structural_hamming_distance": 0.2,
+          "exact_recovery": 0.8
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 6.533333333333333,
+          "false_negative": 0.0,
+          "precision": 0.5213937451437451,
+          "recall": 1.0,
+          "f1": 0.6841743136937645,
+          "structural_hamming_distance": 6.533333333333333,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 6.766666666666667,
+          "false_positive": 0.7666666666666667,
+          "false_negative": 0.23333333333333334,
+          "precision": 0.909968734968735,
+          "recall": 0.9666666666666668,
+          "f1": 0.9336853886853888,
+          "structural_hamming_distance": 1.0,
+          "exact_recovery": 0.3333333333333333,
+          "mean_unresolved_test_fraction": 0.18593635926999472
+        }
+      },
+      {
+        "alpha": 0.05,
+        "channel_name": "legal calibration",
+        "sample_size": 5000,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.2,
+          "false_negative": 0.0,
+          "precision": 0.975,
+          "recall": 1.0,
+          "f1": 0.9866666666666667,
+          "structural_hamming_distance": 0.2,
+          "exact_recovery": 0.8
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 9.6,
+          "false_negative": 0.0,
+          "precision": 0.423702270381837,
+          "recall": 1.0,
+          "f1": 0.5946362697956901,
+          "structural_hamming_distance": 9.6,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.6333333333333333,
+          "false_negative": 0.0,
+          "precision": 0.927962962962963,
+          "recall": 1.0,
+          "f1": 0.959950980392157,
+          "structural_hamming_distance": 0.6333333333333333,
+          "exact_recovery": 0.6,
+          "mean_unresolved_test_fraction": 0.11963371209636238
+        }
+      }
+    ],
+    "calibrated_benchmark": [
+      {
+        "alpha": 0.001,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 1.9,
+          "false_negative": 0.0,
+          "precision": 0.7989646464646465,
+          "recall": 1.0,
+          "f1": 0.8849149466804268,
+          "structural_hamming_distance": 1.9,
+          "exact_recovery": 0.05
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.07,
+          "false_negative": 0.0,
+          "precision": 0.9918055555555556,
+          "recall": 1.0,
+          "f1": 0.9955000000000002,
+          "structural_hamming_distance": 0.07,
+          "exact_recovery": 0.95,
+          "mean_unresolved_test_fraction": 0.03521960261527122
+        }
+      },
+      {
+        "alpha": 0.01,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.03,
+          "false_negative": 0.0,
+          "precision": 0.9965277777777777,
+          "recall": 1.0,
+          "f1": 0.9980833333333333,
+          "structural_hamming_distance": 0.03,
+          "exact_recovery": 0.98
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.67,
+          "false_negative": 0.0,
+          "precision": 0.6676249028749028,
+          "recall": 1.0,
+          "f1": 0.7973449432404539,
+          "structural_hamming_distance": 3.67,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.09,
+          "false_negative": 0.0,
+          "precision": 0.9893055555555555,
+          "recall": 1.0,
+          "f1": 0.9941666666666665,
+          "structural_hamming_distance": 0.09,
+          "exact_recovery": 0.93,
+          "mean_unresolved_test_fraction": 0.034632546875695384
+        }
+      },
+      {
+        "alpha": 0.05,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.14,
+          "false_negative": 0.0,
+          "precision": 0.9830555555555556,
+          "recall": 1.0,
+          "f1": 0.9908333333333335,
+          "structural_hamming_distance": 0.14,
+          "exact_recovery": 0.88
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 5.57,
+          "false_negative": 0.0,
+          "precision": 0.5630777000777001,
+          "recall": 1.0,
+          "f1": 0.7185459079963726,
+          "structural_hamming_distance": 5.57,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.29,
+          "false_negative": 0.0,
+          "precision": 0.9648611111111112,
+          "recall": 1.0,
+          "f1": 0.9810000000000001,
+          "structural_hamming_distance": 0.29,
+          "exact_recovery": 0.75,
+          "mean_unresolved_test_fraction": 0.03753814480575338
+        }
+      }
+    ],
+    "legal_deployment": [
+      {
+        "alpha": 0.001,
+        "cluster_measured_edges": 20,
+        "corrected_retained_edges": 54,
+        "corrected_infeasible_fraction": 0.9945632475534614
+      },
+      {
+        "alpha": 0.01,
+        "cluster_measured_edges": 30,
+        "corrected_retained_edges": 57,
+        "corrected_infeasible_fraction": 0.9928548229944787
+      },
+      {
+        "alpha": 0.05,
+        "cluster_measured_edges": 37,
+        "corrected_retained_edges": 60,
+        "corrected_infeasible_fraction": 0.9933414043583535
+      }
+    ]
+  },
+  "graph_scale": {
+    "channel": [
+      0.9,
+      0.95
+    ],
+    "replicates": 20,
+    "max_parents": 3,
+    "max_conditioning": 3,
+    "rows": [
+      {
+        "nodes": 8,
+        "average_degree": 2.0,
+        "sample_size": 2500,
+        "mean_true_edges": 7.55,
+        "median_node_prevalence": 0.35719999999999996,
+        "oracle": {
+          "true_positive": 7.4,
+          "false_positive": 0.0,
+          "false_negative": 0.15,
+          "precision": 1.0,
+          "recall": 0.9855982905982907,
+          "f1": 0.9924272445820433,
+          "structural_hamming_distance": 0.15,
+          "exact_recovery": 0.85
+        },
+        "observed": {
+          "true_positive": 7.5,
+          "false_positive": 0.15,
+          "false_negative": 0.05,
+          "precision": 0.9855982905982905,
+          "recall": 0.9961538461538462,
+          "f1": 0.9905810907358894,
+          "structural_hamming_distance": 0.2,
+          "exact_recovery": 0.85
+        },
+        "covariance": {
+          "true_positive": 7.4,
+          "false_positive": 0.0,
+          "false_negative": 0.15,
+          "precision": 1.0,
+          "recall": 0.9866083916083916,
+          "f1": 0.9929874686716792,
+          "structural_hamming_distance": 0.15,
+          "exact_recovery": 0.85,
+          "mean_unresolved_test_fraction": 0.08069718045736105
+        }
+      },
+      {
+        "nodes": 8,
+        "average_degree": 2.0,
+        "sample_size": 10000,
+        "mean_true_edges": 7.55,
+        "median_node_prevalence": 0.354325,
+        "oracle": {
+          "true_positive": 7.5,
+          "false_positive": 0.0,
+          "false_negative": 0.05,
+          "precision": 1.0,
+          "recall": 0.9961538461538462,
+          "f1": 0.998,
+          "structural_hamming_distance": 0.05,
+          "exact_recovery": 0.95
+        },
+        "observed": {
+          "true_positive": 7.55,
+          "false_positive": 1.3,
+          "false_negative": 0.0,
+          "precision": 0.8805934914758444,
+          "recall": 1.0,
+          "f1": 0.9332874633106831,
+          "structural_hamming_distance": 1.3,
+          "exact_recovery": 0.4
+        },
+        "covariance": {
+          "true_positive": 7.4,
+          "false_positive": 0.05,
+          "false_negative": 0.15,
+          "precision": 0.99,
+          "recall": 0.9855982905982907,
+          "f1": 0.9868716890264878,
+          "structural_hamming_distance": 0.2,
+          "exact_recovery": 0.8,
+          "mean_unresolved_test_fraction": 0.03710429362192915
+        }
+      },
+      {
+        "nodes": 8,
+        "average_degree": 3.0,
+        "sample_size": 2500,
+        "mean_true_edges": 11.5,
+        "median_node_prevalence": 0.3973,
+        "oracle": {
+          "true_positive": 11.15,
+          "false_positive": 0.05,
+          "false_negative": 0.35,
+          "precision": 0.9954545454545455,
+          "recall": 0.9724200799200802,
+          "f1": 0.9832553881789264,
+          "structural_hamming_distance": 0.4,
+          "exact_recovery": 0.6
+        },
+        "observed": {
+          "true_positive": 11.3,
+          "false_positive": 0.25,
+          "false_negative": 0.2,
+          "precision": 0.9816083916083915,
+          "recall": 0.9837296037296038,
+          "f1": 0.9818374384236452,
+          "structural_hamming_distance": 0.45,
+          "exact_recovery": 0.6
+        },
+        "covariance": {
+          "true_positive": 10.4,
+          "false_positive": 0.1,
+          "false_negative": 1.1,
+          "precision": 0.9923295454545455,
+          "recall": 0.9136685536685537,
+          "f1": 0.9489625701888735,
+          "structural_hamming_distance": 1.2,
+          "exact_recovery": 0.25,
+          "mean_unresolved_test_fraction": 0.18320206279634366
+        }
+      },
+      {
+        "nodes": 8,
+        "average_degree": 3.0,
+        "sample_size": 10000,
+        "mean_true_edges": 11.5,
+        "median_node_prevalence": 0.40154999999999996,
+        "oracle": {
+          "true_positive": 11.35,
+          "false_positive": 0.0,
+          "false_negative": 0.15,
+          "precision": 1.0,
+          "recall": 0.9882750582750583,
+          "f1": 0.9938949096880132,
+          "structural_hamming_distance": 0.15,
+          "exact_recovery": 0.85
+        },
+        "observed": {
+          "true_positive": 11.5,
+          "false_positive": 2.75,
+          "false_negative": 0.0,
+          "precision": 0.8305032074478671,
+          "recall": 1.0,
+          "f1": 0.9049836694309639,
+          "structural_hamming_distance": 2.75,
+          "exact_recovery": 0.15
+        },
+        "covariance": {
+          "true_positive": 11.1,
+          "false_positive": 0.3,
+          "false_negative": 0.4,
+          "precision": 0.9761174242424243,
+          "recall": 0.9688486513486515,
+          "f1": 0.9710642230590686,
+          "structural_hamming_distance": 0.7,
+          "exact_recovery": 0.4,
+          "mean_unresolved_test_fraction": 0.09415988146307548
+        }
+      },
+      {
+        "nodes": 16,
+        "average_degree": 2.0,
+        "sample_size": 2500,
+        "mean_true_edges": 15.15,
+        "median_node_prevalence": 0.378,
+        "oracle": {
+          "true_positive": 15.05,
+          "false_positive": 0.05,
+          "false_negative": 0.1,
+          "precision": 0.996875,
+          "recall": 0.9932126696832579,
+          "f1": 0.9948719452590421,
+          "structural_hamming_distance": 0.15,
+          "exact_recovery": 0.85
+        },
+        "observed": {
+          "true_positive": 15.05,
+          "false_positive": 0.45,
+          "false_negative": 0.1,
+          "precision": 0.9744293024227234,
+          "recall": 0.9942810457516339,
+          "f1": 0.9837244150526884,
+          "structural_hamming_distance": 0.55,
+          "exact_recovery": 0.55
+        },
+        "covariance": {
+          "true_positive": 14.65,
+          "false_positive": 0.05,
+          "false_negative": 0.5,
+          "precision": 0.9966666666666667,
+          "recall": 0.9671647184514832,
+          "f1": 0.9809203228559579,
+          "structural_hamming_distance": 0.55,
+          "exact_recovery": 0.6,
+          "mean_unresolved_test_fraction": 0.0954571315711786
+        }
+      },
+      {
+        "nodes": 16,
+        "average_degree": 2.0,
+        "sample_size": 10000,
+        "mean_true_edges": 15.15,
+        "median_node_prevalence": 0.3837,
+        "oracle": {
+          "true_positive": 15.1,
+          "false_positive": 0.1,
+          "false_negative": 0.05,
+          "precision": 0.9939338235294117,
+          "recall": 0.9970588235294118,
+          "f1": 0.9953567937438905,
+          "structural_hamming_distance": 0.15,
+          "exact_recovery": 0.85
+        },
+        "observed": {
+          "true_positive": 15.15,
+          "false_positive": 2.1,
+          "false_negative": 0.0,
+          "precision": 0.8898852690996655,
+          "recall": 1.0,
+          "f1": 0.9402425782592191,
+          "structural_hamming_distance": 2.1,
+          "exact_recovery": 0.2
+        },
+        "covariance": {
+          "true_positive": 15.05,
+          "false_positive": 0.1,
+          "false_negative": 0.1,
+          "precision": 0.9928205128205129,
+          "recall": 0.9932126696832579,
+          "f1": 0.99291455670766,
+          "structural_hamming_distance": 0.2,
+          "exact_recovery": 0.85,
+          "mean_unresolved_test_fraction": 0.03889263268973768
+        }
+      },
+      {
+        "nodes": 16,
+        "average_degree": 3.0,
+        "sample_size": 2500,
+        "mean_true_edges": 20.4,
+        "median_node_prevalence": 0.386,
+        "oracle": {
+          "true_positive": 19.85,
+          "false_positive": 0.05,
+          "false_negative": 0.55,
+          "precision": 0.9974999999999999,
+          "recall": 0.973854347406979,
+          "f1": 0.9852233067964775,
+          "structural_hamming_distance": 0.6,
+          "exact_recovery": 0.5
+        },
+        "observed": {
+          "true_positive": 20.0,
+          "false_positive": 0.35,
+          "false_negative": 0.4,
+          "precision": 0.982735188937235,
+          "recall": 0.9815628860079662,
+          "f1": 0.981681118629648,
+          "structural_hamming_distance": 0.75,
+          "exact_recovery": 0.55
+        },
+        "covariance": {
+          "true_positive": 19.45,
+          "false_positive": 0.05,
+          "false_negative": 0.95,
+          "precision": 0.9974999999999999,
+          "recall": 0.95433905720519,
+          "f1": 0.9748704955929931,
+          "structural_hamming_distance": 1.0,
+          "exact_recovery": 0.3,
+          "mean_unresolved_test_fraction": 0.1415717669794909
+        }
+      },
+      {
+        "nodes": 16,
+        "average_degree": 3.0,
+        "sample_size": 10000,
+        "mean_true_edges": 20.4,
+        "median_node_prevalence": 0.38180000000000003,
+        "oracle": {
+          "true_positive": 20.05,
+          "false_positive": 0.05,
+          "false_negative": 0.35,
+          "precision": 0.9972222222222221,
+          "recall": 0.98324657798342,
+          "f1": 0.9900237310481212,
+          "structural_hamming_distance": 0.4,
+          "exact_recovery": 0.75
+        },
+        "observed": {
+          "true_positive": 20.4,
+          "false_positive": 4.25,
+          "false_negative": 0.0,
+          "precision": 0.8337468085333134,
+          "recall": 1.0,
+          "f1": 0.9073466147517047,
+          "structural_hamming_distance": 4.25,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 19.95,
+          "false_positive": 0.1,
+          "false_negative": 0.45,
+          "precision": 0.9955533596837945,
+          "recall": 0.9783656256024675,
+          "f1": 0.9865245420384389,
+          "structural_hamming_distance": 0.55,
+          "exact_recovery": 0.55,
+          "mean_unresolved_test_fraction": 0.05372000131919482
+        }
+      },
+      {
+        "nodes": 32,
+        "average_degree": 2.0,
+        "sample_size": 2500,
+        "mean_true_edges": 29.0,
+        "median_node_prevalence": 0.3573,
+        "oracle": {
+          "true_positive": 28.95,
+          "false_positive": 0.2,
+          "false_negative": 0.05,
+          "precision": 0.99175,
+          "recall": 0.9984375,
+          "f1": 0.9949481982123716,
+          "structural_hamming_distance": 0.25,
+          "exact_recovery": 0.8
+        },
+        "observed": {
+          "true_positive": 28.85,
+          "false_positive": 0.6,
+          "false_negative": 0.15,
+          "precision": 0.9779752388798674,
+          "recall": 0.9951366341991342,
+          "f1": 0.9861769980719561,
+          "structural_hamming_distance": 0.75,
+          "exact_recovery": 0.55
+        },
+        "covariance": {
+          "true_positive": 28.55,
+          "false_positive": 0.25,
+          "false_negative": 0.45,
+          "precision": 0.9908388278388278,
+          "recall": 0.9848998121976063,
+          "f1": 0.9876429310288433,
+          "structural_hamming_distance": 0.7,
+          "exact_recovery": 0.55,
+          "mean_unresolved_test_fraction": 0.0946466222964607
+        }
+      },
+      {
+        "nodes": 32,
+        "average_degree": 2.0,
+        "sample_size": 10000,
+        "mean_true_edges": 29.0,
+        "median_node_prevalence": 0.353075,
+        "oracle": {
+          "true_positive": 29.0,
+          "false_positive": 0.15,
+          "false_negative": 0.0,
+          "precision": 0.9947287087912088,
+          "recall": 1.0,
+          "f1": 0.9973168661403957,
+          "structural_hamming_distance": 0.15,
+          "exact_recovery": 0.85
+        },
+        "observed": {
+          "true_positive": 29.0,
+          "false_positive": 4.45,
+          "false_negative": 0.0,
+          "precision": 0.8710678588242962,
+          "recall": 1.0,
+          "f1": 0.9300307620844105,
+          "structural_hamming_distance": 4.45,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 29.0,
+          "false_positive": 0.25,
+          "false_negative": 0.0,
+          "precision": 0.9925205115830117,
+          "recall": 1.0,
+          "f1": 0.99618373172721,
+          "structural_hamming_distance": 0.25,
+          "exact_recovery": 0.8,
+          "mean_unresolved_test_fraction": 0.03513984963159365
+        }
+      },
+      {
+        "nodes": 32,
+        "average_degree": 3.0,
+        "sample_size": 2500,
+        "mean_true_edges": 43.65,
+        "median_node_prevalence": 0.39490000000000003,
+        "oracle": {
+          "true_positive": 43.3,
+          "false_positive": 0.05,
+          "false_negative": 0.35,
+          "precision": 0.9990384615384615,
+          "recall": 0.9921485563636727,
+          "f1": 0.99553518661297,
+          "structural_hamming_distance": 0.4,
+          "exact_recovery": 0.65
+        },
+        "observed": {
+          "true_positive": 43.3,
+          "false_positive": 0.45,
+          "false_negative": 0.35,
+          "precision": 0.9907570370805665,
+          "recall": 0.9920338220641558,
+          "f1": 0.991282883214927,
+          "structural_hamming_distance": 0.8,
+          "exact_recovery": 0.5
+        },
+        "covariance": {
+          "true_positive": 42.2,
+          "false_positive": 0.15,
+          "false_negative": 1.45,
+          "precision": 0.996638888888889,
+          "recall": 0.969357187451479,
+          "f1": 0.9825760085132142,
+          "structural_hamming_distance": 1.6,
+          "exact_recovery": 0.4,
+          "mean_unresolved_test_fraction": 0.14578771044566818
+        }
+      },
+      {
+        "nodes": 32,
+        "average_degree": 3.0,
+        "sample_size": 10000,
+        "mean_true_edges": 43.65,
+        "median_node_prevalence": 0.392675,
+        "oracle": {
+          "true_positive": 43.65,
+          "false_positive": 0.1,
+          "false_negative": 0.0,
+          "precision": 0.9976309921962094,
+          "recall": 1.0,
+          "f1": 0.9988011988011987,
+          "structural_hamming_distance": 0.1,
+          "exact_recovery": 0.9
+        },
+        "observed": {
+          "true_positive": 43.65,
+          "false_positive": 6.35,
+          "false_negative": 0.0,
+          "precision": 0.8783283979415074,
+          "recall": 1.0,
+          "f1": 0.9343192433628591,
+          "structural_hamming_distance": 6.35,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 43.55,
+          "false_positive": 0.25,
+          "false_negative": 0.1,
+          "precision": 0.9949381945042639,
+          "recall": 0.9977557915057915,
+          "f1": 0.9963152129136755,
+          "structural_hamming_distance": 0.35,
+          "exact_recovery": 0.75,
+          "mean_unresolved_test_fraction": 0.04888184708797534
+        }
+      }
+    ]
+  },
+  "correlated_errors": {
+    "channel": [
+      0.9,
+      0.95
+    ],
+    "replicates": 100,
+    "rows": [
+      {
+        "copula_correlation": 0.0,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.06,
+          "false_negative": 0.0,
+          "precision": 0.9925,
+          "recall": 1.0,
+          "f1": 0.996,
+          "structural_hamming_distance": 0.06,
+          "exact_recovery": 0.94
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.49,
+          "false_negative": 0.0,
+          "precision": 0.6791392773892774,
+          "recall": 1.0,
+          "f1": 0.8054152046783628,
+          "structural_hamming_distance": 3.49,
+          "exact_recovery": 0.01
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.07,
+          "false_negative": 0.0,
+          "precision": 0.99125,
+          "recall": 1.0,
+          "f1": 0.9953333333333333,
+          "structural_hamming_distance": 0.07,
+          "exact_recovery": 0.93,
+          "mean_unresolved_test_fraction": 0.029842092309660936
+        }
+      },
+      {
+        "copula_correlation": 0.1,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.01,
+          "false_negative": 0.0,
+          "precision": 0.99875,
+          "recall": 1.0,
+          "f1": 0.9993333333333334,
+          "structural_hamming_distance": 0.01,
+          "exact_recovery": 0.99
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.44,
+          "false_negative": 0.0,
+          "precision": 0.6834106449106448,
+          "recall": 1.0,
+          "f1": 0.8081997216749538,
+          "structural_hamming_distance": 3.44,
+          "exact_recovery": 0.01
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.06,
+          "false_negative": 0.0,
+          "precision": 0.9925,
+          "recall": 1.0,
+          "f1": 0.996,
+          "structural_hamming_distance": 0.06,
+          "exact_recovery": 0.94,
+          "mean_unresolved_test_fraction": 0.03780825802857745
+        }
+      },
+      {
+        "copula_correlation": 0.2,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.01,
+          "false_negative": 0.0,
+          "precision": 0.99875,
+          "recall": 1.0,
+          "f1": 0.9993333333333334,
+          "structural_hamming_distance": 0.01,
+          "exact_recovery": 0.99
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.71,
+          "false_negative": 0.0,
+          "precision": 0.6677519425019425,
+          "recall": 1.0,
+          "f1": 0.7964868421052631,
+          "structural_hamming_distance": 3.71,
+          "exact_recovery": 0.02
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.07,
+          "false_negative": 0.0,
+          "precision": 0.99125,
+          "recall": 1.0,
+          "f1": 0.9953333333333333,
+          "structural_hamming_distance": 0.07,
+          "exact_recovery": 0.93,
+          "mean_unresolved_test_fraction": 0.04429846652399114
+        }
+      },
+      {
+        "copula_correlation": 0.3,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.0,
+          "false_negative": 0.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "structural_hamming_distance": 0.0,
+          "exact_recovery": 1.0
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.82,
+          "false_negative": 0.0,
+          "precision": 0.6593049728049729,
+          "recall": 1.0,
+          "f1": 0.7909688682490541,
+          "structural_hamming_distance": 3.82,
+          "exact_recovery": 0.01
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.1,
+          "false_negative": 0.0,
+          "precision": 0.9875,
+          "recall": 1.0,
+          "f1": 0.9933333333333333,
+          "structural_hamming_distance": 0.1,
+          "exact_recovery": 0.9,
+          "mean_unresolved_test_fraction": 0.058684844286958276
+        }
+      },
+      {
+        "copula_correlation": 0.5,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.01,
+          "false_negative": 0.0,
+          "precision": 0.99875,
+          "recall": 1.0,
+          "f1": 0.9993333333333334,
+          "structural_hamming_distance": 0.01,
+          "exact_recovery": 0.99
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.73,
+          "false_negative": 0.0,
+          "precision": 0.6631571484071483,
+          "recall": 1.0,
+          "f1": 0.7942563639490885,
+          "structural_hamming_distance": 3.73,
+          "exact_recovery": 0.01
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.5,
+          "false_negative": 0.0,
+          "precision": 0.9425858585858586,
+          "recall": 1.0,
+          "f1": 0.968248366013072,
+          "structural_hamming_distance": 0.5,
+          "exact_recovery": 0.65,
+          "mean_unresolved_test_fraction": 0.09713153116155875
+        }
+      }
+    ]
+  },
+  "differential_errors": {
+    "channel": [
+      0.9,
+      0.95
+    ],
+    "replicates": 100,
+    "rows": [
+      {
+        "sensitivity_difference": 0.0,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.04,
+          "false_negative": 0.0,
+          "precision": 0.995,
+          "recall": 1.0,
+          "f1": 0.9973333333333333,
+          "structural_hamming_distance": 0.04,
+          "exact_recovery": 0.96
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.73,
+          "false_negative": 0.0,
+          "precision": 0.6634887334887335,
+          "recall": 1.0,
+          "f1": 0.7944266425868595,
+          "structural_hamming_distance": 3.73,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.08,
+          "false_negative": 0.0,
+          "precision": 0.99,
+          "recall": 1.0,
+          "f1": 0.9946666666666667,
+          "structural_hamming_distance": 0.08,
+          "exact_recovery": 0.92,
+          "mean_unresolved_test_fraction": 0.02587345321706466
+        }
+      },
+      {
+        "sensitivity_difference": 0.05,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.02,
+          "false_negative": 0.0,
+          "precision": 0.9975,
+          "recall": 1.0,
+          "f1": 0.9986666666666667,
+          "structural_hamming_distance": 0.02,
+          "exact_recovery": 0.98
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 4.03,
+          "false_negative": 0.0,
+          "precision": 0.645671717171717,
+          "recall": 1.0,
+          "f1": 0.7814107327141382,
+          "structural_hamming_distance": 4.03,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.18,
+          "false_negative": 0.0,
+          "precision": 0.9775,
+          "recall": 1.0,
+          "f1": 0.9880000000000001,
+          "structural_hamming_distance": 0.18,
+          "exact_recovery": 0.82,
+          "mean_unresolved_test_fraction": 0.05641322523333015
+        }
+      },
+      {
+        "sensitivity_difference": 0.1,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.02,
+          "false_negative": 0.0,
+          "precision": 0.9975,
+          "recall": 1.0,
+          "f1": 0.9986666666666667,
+          "structural_hamming_distance": 0.02,
+          "exact_recovery": 0.98
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 4.28,
+          "false_negative": 0.0,
+          "precision": 0.6351146076146077,
+          "recall": 1.0,
+          "f1": 0.7723968633705478,
+          "structural_hamming_distance": 4.28,
+          "exact_recovery": 0.01
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 1.06,
+          "false_negative": 0.0,
+          "precision": 0.8798914141414141,
+          "recall": 1.0,
+          "f1": 0.9332246302029585,
+          "structural_hamming_distance": 1.06,
+          "exact_recovery": 0.29,
+          "mean_unresolved_test_fraction": 0.11241614828065373
+        }
+      },
+      {
+        "sensitivity_difference": 0.2,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.07,
+          "false_negative": 0.0,
+          "precision": 0.99125,
+          "recall": 1.0,
+          "f1": 0.9953333333333333,
+          "structural_hamming_distance": 0.07,
+          "exact_recovery": 0.93
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 6.04,
+          "false_negative": 0.0,
+          "precision": 0.5431888397550163,
+          "recall": 1.0,
+          "f1": 0.7020239190260393,
+          "structural_hamming_distance": 6.04,
+          "exact_recovery": 0.0
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 6.0,
+          "false_negative": 0.0,
+          "precision": 0.5419090909090909,
+          "recall": 1.0,
+          "f1": 0.7018466710448135,
+          "structural_hamming_distance": 6.0,
+          "exact_recovery": 0.0,
+          "mean_unresolved_test_fraction": 0.37021824037422235
+        }
+      }
+    ]
+  },
+  "reference_label_errors": {
+    "channel": [
+      0.9,
+      0.95
+    ],
+    "replicates": 100,
+    "rows": [
+      {
+        "reference_error": 0.0,
+        "mean_estimated_sensitivity": 0.9003250000000002,
+        "mean_estimated_specificity": 0.9482750000000002,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.01,
+          "false_negative": 0.0,
+          "precision": 0.99875,
+          "recall": 1.0,
+          "f1": 0.9993333333333334,
+          "structural_hamming_distance": 0.01,
+          "exact_recovery": 0.99
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.61,
+          "false_negative": 0.0,
+          "precision": 0.6729498834498835,
+          "recall": 1.0,
+          "f1": 0.8006126590987273,
+          "structural_hamming_distance": 3.61,
+          "exact_recovery": 0.01
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 0.1,
+          "false_negative": 0.0,
+          "precision": 0.9891414141414142,
+          "recall": 1.0,
+          "f1": 0.9938611111111112,
+          "structural_hamming_distance": 0.1,
+          "exact_recovery": 0.94,
+          "mean_unresolved_test_fraction": 0.039132964056379095
+        }
+      },
+      {
+        "reference_error": 0.02,
+        "mean_estimated_sensitivity": 0.8829632241404441,
+        "mean_estimated_specificity": 0.9319696140926991,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.01,
+          "false_negative": 0.0,
+          "precision": 0.99875,
+          "recall": 1.0,
+          "f1": 0.9993333333333334,
+          "structural_hamming_distance": 0.01,
+          "exact_recovery": 0.99
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.53,
+          "false_negative": 0.0,
+          "precision": 0.6813875291375292,
+          "recall": 1.0,
+          "f1": 0.8055720986959378,
+          "structural_hamming_distance": 3.53,
+          "exact_recovery": 0.02
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 1.01,
+          "false_negative": 0.0,
+          "precision": 0.9024182206682206,
+          "recall": 1.0,
+          "f1": 0.9422891296869627,
+          "structural_hamming_distance": 1.01,
+          "exact_recovery": 0.59,
+          "mean_unresolved_test_fraction": 0.13293388557173244
+        }
+      },
+      {
+        "reference_error": 0.05,
+        "mean_estimated_sensitivity": 0.8589859226703627,
+        "mean_estimated_specificity": 0.9079298880288981,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.02,
+          "false_negative": 0.0,
+          "precision": 0.9975,
+          "recall": 1.0,
+          "f1": 0.9986666666666667,
+          "structural_hamming_distance": 0.02,
+          "exact_recovery": 0.98
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.72,
+          "false_negative": 0.0,
+          "precision": 0.6651217948717948,
+          "recall": 1.0,
+          "f1": 0.7952987928823844,
+          "structural_hamming_distance": 3.72,
+          "exact_recovery": 0.01
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 5.86,
+          "false_negative": 0.0,
+          "precision": 0.5686848290598291,
+          "recall": 1.0,
+          "f1": 0.7168373969651198,
+          "structural_hamming_distance": 5.86,
+          "exact_recovery": 0.02,
+          "mean_unresolved_test_fraction": 0.44875153092190945
+        }
+      },
+      {
+        "reference_error": 0.1,
+        "mean_estimated_sensitivity": 0.811099560941297,
+        "mean_estimated_specificity": 0.8636796082341425,
+        "oracle": {
+          "true_positive": 7.0,
+          "false_positive": 0.01,
+          "false_negative": 0.0,
+          "precision": 0.99875,
+          "recall": 1.0,
+          "f1": 0.9993333333333334,
+          "structural_hamming_distance": 0.01,
+          "exact_recovery": 0.99
+        },
+        "observed": {
+          "true_positive": 7.0,
+          "false_positive": 3.34,
+          "false_negative": 0.0,
+          "precision": 0.6891361693861695,
+          "recall": 1.0,
+          "f1": 0.8123971448228411,
+          "structural_hamming_distance": 3.34,
+          "exact_recovery": 0.01
+        },
+        "covariance": {
+          "true_positive": 7.0,
+          "false_positive": 9.3,
+          "false_negative": 0.0,
+          "precision": 0.43295032878198525,
+          "recall": 1.0,
+          "f1": 0.6031964741589456,
+          "structural_hamming_distance": 9.3,
+          "exact_recovery": 0.0,
+          "mean_unresolved_test_fraction": 0.7681132196076732
+        }
+      }
+    ]
+  },
+  "legal_reference_perturbation": [
+    {
+      "label_flip_probability": 0.02,
+      "perturbations": 20,
+      "sensitivity_range": [
+        0.6129032258064516,
+        0.6727272727272727
+      ],
+      "specificity_range": [
+        0.8689655172413793,
+        0.8928571428571429
+      ],
+      "infeasible_fraction_range": [
+        0.9928548229944787,
+        0.9964830011723329
+      ],
+      "minimum_retained_edges": 57,
+      "perturbations_with_marginal_incompatibility": 20
+    },
+    {
+      "label_flip_probability": 0.05,
+      "perturbations": 20,
+      "sensitivity_range": [
+        0.5507246376811594,
+        0.6551724137931034
+      ],
+      "specificity_range": [
+        0.8571428571428572,
+        0.8928571428571429
+      ],
+      "infeasible_fraction_range": [
+        0.9936948297604036,
+        0.9988290398126464
+      ],
+      "minimum_retained_edges": 58,
+      "perturbations_with_marginal_incompatibility": 20
+    },
+    {
+      "label_flip_probability": 0.1,
+      "perturbations": 20,
+      "sensitivity_range": [
+        0.5142857142857142,
+        0.59375
+      ],
+      "specificity_range": [
+        0.841726618705036,
+        0.8939393939393939
+      ],
+      "infeasible_fraction_range": [
+        0.9953760789149199,
+        0.9997253501785224
+      ],
+      "minimum_retained_edges": 59,
+      "perturbations_with_marginal_incompatibility": 20
+    }
+  ],
+  "feasibility_audit": {
+    "null_calibration": {
+      "tests": 53000,
+      "infeasible": 10495,
+      "closest_negative_cell": -3.469446951953614e-18,
+      "infeasible_within_1e-12": 65,
+      "infeasible_within_1e-06": 66
+    },
+    "power": {
+      "tests": 24000,
+      "infeasible": 31,
+      "closest_negative_cell": -0.00025971917863806815,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 0
+    },
+    "tree_recovery": {
+      "tests": 115960,
+      "infeasible": 8726,
+      "closest_negative_cell": -5.0567901234681994e-06,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 0
+    },
+    "calibrated_benchmark": {
+      "tests": 34577,
+      "infeasible": 1280,
+      "closest_negative_cell": -4.282006613628422e-05,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 0
+    },
+    "legal_deployment": {
+      "tests": 14126,
+      "infeasible": 9083,
+      "closest_negative_cell": -0.005560719244005146,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 0
+    },
+    "graph_scale": {
+      "tests": 225973,
+      "infeasible": 21160,
+      "closest_negative_cell": -1.239561448838477e-07,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 14
+    },
+    "correlated_errors": {
+      "tests": 58345,
+      "infeasible": 3229,
+      "closest_negative_cell": -1.8263954320633068e-06,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 0
+    },
+    "differential_errors": {
+      "tests": 57190,
+      "infeasible": 10407,
+      "closest_negative_cell": -3.855723689916461e-06,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 0
+    },
+    "reference_label_errors": {
+      "tests": 76651,
+      "infeasible": 36900,
+      "closest_negative_cell": -1.8671155267158124e-06,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 0
+    },
+    "legal_reference_perturbation": {
+      "tests": 201792,
+      "infeasible": 201142,
+      "closest_negative_cell": -2.5870061870714167e-05,
+      "infeasible_within_1e-12": 0,
+      "infeasible_within_1e-06": 0
+    }
+  }
+}

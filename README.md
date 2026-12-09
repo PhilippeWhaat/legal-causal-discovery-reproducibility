@@ -2,7 +2,8 @@
 
 This is the publication-ready companion to **"Covariance-Aware Causal Skeleton
 Recovery from Classifier-Derived Binary Variables."** It contains the exact legal inputs and archived concept detections,
-the five hypothesis-oriented analyses, figure-generation scripts, and the reference results.
+the five hypothesis-oriented analyses, the sensitivity and robustness analyses, figure-generation
+scripts, and the reference results.
 
 ## Start here
 
@@ -18,7 +19,7 @@ python run_all.py
 ```
 
 The complete run executes the five hypothesis-oriented analyses, the orientation
-diagnostics, and figure generation, then compares every regenerated JSON result with the
+diagnostics, the sensitivity and robustness analyses, and figure generation, then compares every regenerated JSON result with the
 published reference object. Generated artifacts go to ignored `results/generated/` and
 `figures/generated/` directories. On an ordinary laptop, the simulation grid is the
 longest part of the run.
@@ -48,6 +49,7 @@ matches. See `detection_pipeline/README.md` for the optional external re-detecti
 | `src/covariance_test.py` | Proposed full-covariance conditional-independence test |
 | `src/graph_search.py` | Stable-order skeleton search and graph metrics |
 | `src/experiment_01_*.py` … `experiment_05_*.py` | Analyses tied to hypotheses 1–5 |
+| `src/experiment_06_robustness.py` | Significance level, graph size and density, violated error assumptions, and reference-label errors |
 | `src/calibrate_detector.py` | Pooled sensitivity and specificity from the 200 human labels |
 | `src/orientation_*.py` | Three preregistered-style orientation diagnostics reported in the paper |
 | `data/calibration/` | Human reference labels, matching detector outputs, agreement summary, and comparator scores |

@@ -51,6 +51,6 @@ audit and the separate order diagnostics.
 - **Youden index:** sensitivity + specificity − 1.
 - **Candidate node:** concept with observed section prevalence between 0.10 and 0.60.
 - **Cluster:** all section rows with the same parent judgment.
-- **Feasible reconstruction:** every inverse-channel probability cell is nonnegative within numerical tolerance.
+- **Feasible reconstruction:** every inverse-channel probability cell is nonnegative; no numerical tolerance is applied.
 - **Unresolved test:** a corrected table is infeasible, so the test supplies neither independence nor dependence evidence.
 

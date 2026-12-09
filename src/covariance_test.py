@@ -16,7 +16,9 @@ independence of binary X and Y is the determinant constraint
 The delta method propagates Var(p_hat) through these constraints and yields a
 Wald statistic.  No negative cell is clipped: a negative reconstructed cell is
 reported as a finite-sample diagnostic because clipping changes the estimator
-and invalidates its reference distribution.
+and invalidates its reference distribution.  By default no numerical tolerance
+is applied; ``negative_tolerance`` allows cells down to minus that value, for
+example to absorb floating-point rounding of a cell that is exactly zero.
 """
 from __future__ import annotations
 
@@ -64,7 +66,7 @@ def _shared_channel_jacobian(q, channels, epsilon=1e-6):
 
 
 def ci_test(cols, channels, shared_channel_cov=None, groups=None,
-            rank_tolerance=1e-10):
+            rank_tolerance=1e-10, negative_tolerance=0.0):
     """Test X independent of Y given remaining binary columns.
 
     ``channels`` contains (sensitivity, specificity) for every column.  When a
@@ -79,6 +81,7 @@ def ci_test(cols, channels, shared_channel_cov=None, groups=None,
         raise ValueError("measurement channel is numerically singular")
     B = np.linalg.inv(A)
     p = B @ q
+    feasible = bool(p.min() >= -negative_tolerance)
 
     if groups is None:
         cov_q = (np.diag(q) - np.outer(q, q)) / n
@@ -110,9 +113,9 @@ def ci_test(cols, channels, shared_channel_cov=None, groups=None,
     rank = int(np.linalg.matrix_rank(cov_h, tol=rank_tolerance * scale))
     if rank == 0:
         return dict(p_value=1.0, statistic=0.0, dof=0, n=n,
-                    min_latent_cell=float(p.min()), feasible=bool(p.min() >= 0))
+                    min_latent_cell=float(p.min()), feasible=feasible)
     statistic = float(h @ np.linalg.pinv(cov_h, rcond=rank_tolerance) @ h)
     p_value = float(chi2.sf(max(statistic, 0.0), rank))
     return dict(p_value=p_value, statistic=statistic, dof=rank, n=n,
-                min_latent_cell=float(p.min()), feasible=bool(p.min() >= 0),
+                min_latent_cell=float(p.min()), feasible=feasible,
                 latent_probabilities=p)
